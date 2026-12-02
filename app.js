@@ -415,6 +415,7 @@ var TRANSLATED_PAGES = {};
  'blog-pharma-raw-material-id.html',
  'blog-plc-scada-integration.html',
  'blog-pls-calibration-explained.html',
+ 'blog-nir-method-validation-sep-rpd.html',
  'blog-pls-regression-calix.html',
  'blog-polymerization-hydroxyl.html',
  'blog-prochem-measurement-control.html',
@@ -2648,6 +2649,13 @@ document.addEventListener('DOMContentLoaded', () => {
             snippet: "What has to happen between a spectrum leaving an analyzer and a set point changing in the PLC: result validation, control structure, alarm handling and the record that makes the decision traceable."
             },
             {
+            title: "How to Read an NIR Validation Report: SEP, Bias, RMSEP and RPD",
+            url: "blog-nir-method-validation-sep-rpd.html",
+            category: "Knowledge",
+            keywords: "how to read an nir validation report sep bias rmsep and rpd what sec secv sep bias slope rmsep r and rpd in an nir calibration validation report mean how iso 12099 tests them and where rpd falls short",
+            snippet: "What SEC, SECV, SEP, bias, slope, RMSEP, R² and RPD in an NIR calibration validation report mean, how ISO 12099 tests them and where RPD falls short."
+            },
+            {
             title: "How NIR Calibration Works: PLS Explained",
             url: "blog-pls-calibration-explained.html",
             category: "Knowledge",
@@ -3540,6 +3548,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Master blog database
         const BLOG_POSTS = [
+            {
+            url: "blog-nir-method-validation-sep-rpd.html",
+            title: "How to Read an NIR Validation Report: SEP, Bias, RMSEP and RPD",
+            image: "images/blog-nir-method-validation-sep-rpd.webp",
+            industry: "general-tech",
+            type: "GUIDE",
+            snippet: "What SEC, SECV, SEP, bias, slope, RMSEP, R² and RPD in an NIR validation report actually measure, how the feed and cereal standard tests them, and why no single figure tells the whole story."
+            },
             {
             url: "blog-grain-intake-wheat-protein.html",
             title: "NIR for Wheat Protein and Moisture at Grain Intake",

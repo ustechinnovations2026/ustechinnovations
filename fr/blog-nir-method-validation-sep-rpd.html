@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#ffffff" name="theme-color"/>
+<meta content="Ce que mesurent réellement SEC, SECV, SEP, biais, pente, RMSEP, R&sup2; et RPD dans un rapport de validation NIR, comment la norme sur les aliments pour animaux et les céréales les teste, et pourquoi aucun chiffre isolé ne dit tout." name="description"/>
+<meta content="Comment lire un rapport de validation NIR&amp;nbsp;: SEP, biais, RMSEP et RPD" name="keywords"/>
+<title>Comment lire un rapport de validation NIR&nbsp;: SEP, biais, RMSEP et RPD | USTECH Innovations</title>
+<link href="../index.css?v=1.2.1" rel="stylesheet"/>
+<link href="https://www.ustechinnovations.com/fr/blog-nir-method-validation-sep-rpd.html" rel="canonical"/>
+<link rel="alternate" hreflang="x-default" href="https://www.ustechinnovations.com/blog-nir-method-validation-sep-rpd.html" />
+<link rel="alternate" hreflang="en" href="https://www.ustechinnovations.com/blog-nir-method-validation-sep-rpd.html" />
+<link rel="alternate" hreflang="tr" href="https://www.ustechinnovations.com/tr/blog-nir-method-validation-sep-rpd.html" />
+<link rel="alternate" hreflang="fr" href="https://www.ustechinnovations.com/fr/blog-nir-method-validation-sep-rpd.html" />
+<link rel="alternate" hreflang="de" href="https://www.ustechinnovations.com/de/blog-nir-method-validation-sep-rpd.html" />
+<link rel="alternate" hreflang="es" href="https://www.ustechinnovations.com/es/blog-nir-method-validation-sep-rpd.html" />
+<link rel="alternate" hreflang="ar" href="https://www.ustechinnovations.com/ar/blog-nir-method-validation-sep-rpd.html" />
+<link rel="alternate" hreflang="zh" href="https://www.ustechinnovations.com/zh/blog-nir-method-validation-sep-rpd.html" />
+<!-- Organization + WebSite Schema -->
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization", "legalName": "USTECH Innovations LLC",
+      "@id": "https://www.ustechinnovations.com/#org",
+      "name": "USTECH Innovations",
+      "url": "https://www.ustechinnovations.com/",
+      "logo": "https://www.ustechinnovations.com/images/logo.svg",
+      "description": "Fabricant d'analyseurs NIR et FT-NIR en ligne et at-line, de logiciels de chimiométrie et de modèles d'étalonnage pour les industries alimentaire, de l'alimentation animale, laitière et chimique.",
+      "foundingDate": "2023",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "600 Park Offices Dr Ste 300",
+        "addressLocality": "Durham",
+        "addressRegion": "NC",
+        "postalCode": "27713",
+        "addressCountry": "US"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint", "areaServed": "Worldwide", "availableLanguage": ["English", "Turkish", "French", "German", "Spanish", "Arabic", "Chinese"],
+        "email": "info@ustechinnovations.com",
+        "contactType": "sales"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ustech-innovations-llc/"
+      ]
+    },
+    {
+      "@type": "WebSite", "inLanguage": "fr",
+      "@id": "https://www.ustechinnovations.com/#website",
+      "url": "https://www.ustechinnovations.com/",
+      "name": "USTECH Innovations",
+      "publisher": {
+        "@id": "https://www.ustechinnovations.com/#org"
+      }
+    }
+  ]
+}</script>
+<!-- BlogPosting Schema -->
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting", "inLanguage": "fr",
+  "headline": "Comment lire un rapport de validation NIR : SEP, biais, RMSEP et RPD",
+  "description": "Ce que mesurent réellement SEC, SECV, SEP, biais, pente, RMSEP, R² et RPD dans un rapport de validation NIR, comment la norme sur les aliments pour animaux et les céréales les teste, et pourquoi aucun chiffre isolé ne dit tout.",
+  "url": "https://www.ustechinnovations.com/fr/blog-nir-method-validation-sep-rpd.html",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-10-27",
+  "author": {
+    "@type": "Organization", "legalName": "USTECH Innovations LLC",
+    "name": "USTECH Innovations",
+    "@id": "https://www.ustechinnovations.com/#org"
+  },
+  "publisher": {
+    "@id": "https://www.ustechinnovations.com/#org"
+  },
+  "image": "https://www.ustechinnovations.com/images/blog-nir-method-validation-sep-rpd.webp"
+}</script>
+<!-- BreadcrumbList Schema -->
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://www.ustechinnovations.com/fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Connaissances",
+      "item": "https://www.ustechinnovations.com/fr/knowledge.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Blogs",
+      "item": "https://www.ustechinnovations.com/fr/knowledge-blogs.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Comment lire un rapport de validation NI..."
+    }
+  ]
+}</script>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="article" property="og:type"/>
+<meta content="USTECH Innovations" property="og:site_name"/>
+<meta content="Comment lire un rapport de validation NIR&nbsp;: SEP, biais, RMSEP et RPD | USTECH Innovations" property="og:title"/>
+<meta content="Ce que mesurent réellement SEC, SECV, SEP, biais, pente, RMSEP, R&sup2; et RPD dans un rapport de validation NIR, comment la norme sur les aliments pour animaux et les céréales les teste, et pourquoi aucun chiffre isolé ne dit tout." property="og:description"/>
+<meta content="https://www.ustechinnovations.com/fr/blog-nir-method-validation-sep-rpd.html" property="og:url"/>
+<meta content="https://www.ustechinnovations.com/images/og/blog-nir-method-validation-sep-rpd.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Comment lire un rapport de validation NIR&nbsp;: SEP, biais, RMSEP et RPD | USTECH Innovations" property="og:image:alt"/>
+<meta content="fr_FR" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="tr_TR" property="og:locale:alternate"/>
+<meta content="de_DE" property="og:locale:alternate"/>
+<meta content="es_ES" property="og:locale:alternate"/>
+<meta content="ar_SA" property="og:locale:alternate"/>
+<meta content="zh_CN" property="og:locale:alternate"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Comment lire un rapport de validation NIR&nbsp;: SEP, biais, RMSEP et RPD | USTECH Innovations" name="twitter:title"/>
+<meta content="Ce que mesurent réellement SEC, SECV, SEP, biais, pente, RMSEP, R&sup2; et RPD dans un rapport de validation NIR, comment la norme sur les aliments pour animaux et les céréales les teste, et pourquoi aucun chiffre isolé ne dit tout." name="twitter:description"/>
+<meta content="https://www.ustechinnovations.com/images/og/blog-nir-method-validation-sep-rpd.jpg" name="twitter:image"/>
+<link href="../site.webmanifest" rel="manifest"/>
+</head>
+<body>
+<!-- Header / Navigation -->
+<header>
+<div class="nav-container">
+<a class="logo" href="index.html"><img alt="Logo USTECH Innovations" decoding="async" fetchpriority="high" src="../images/logo.svg?v=1.0.5" style="width: auto;"/></a>
+<button aria-label="Basculer la navigation" class="nav-toggle">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<ul class="nav-links">
+<li><a class="nav-link" href="index.html">Accueil</a></li>
+<li class="nav-item has-dropdown">
+<a class="nav-link" href="industries.html">Industries <span style="font-size: 0.7rem; margin-left: 2px;">▼</span></a>
+<div class="dropdown-menu">
+<a class="dropdown-item" href="industry-food-feed.html">Alimentation et Nutrition Animale</a>
+<a class="dropdown-item" href="industry-dairy.html">Produits Laitiers</a>
+<a class="dropdown-item" href="industry-chemical-pharma.html">Chimie et Pharmacie</a>
+</div>
+</li>
+<li class="nav-item has-dropdown">
+<a class="nav-link" href="products.html">Produits <span style="font-size: 0.7rem; margin-left: 2px;">▼</span></a>
+<div class="dropdown-menu">
+<a class="dropdown-item" href="products-devices.html">Appareils</a>
+<a class="dropdown-item" href="products-software.html">Logiciels</a>
+<a class="dropdown-item" href="products-portal.html">Portail</a>
+<a class="dropdown-item" href="products-calibration-models.html">Modèles d'Étalonnage</a>
+</div>
+</li>
+<li class="nav-item has-dropdown">
+<a class="nav-link" href="knowledge.html">Connaissances <span style="font-size: 0.7rem; margin-left: 2px;">▼</span></a>
+<div class="dropdown-menu">
+<a class="dropdown-item" href="knowledge-technology.html">Technologie</a>
+<a class="dropdown-item" href="knowledge-blogs.html">Blogs</a>
+</div>
+</li>
+<li><a class="nav-link" href="about.html">À Propos</a></li>
+<li><a class="nav-link" href="contact.html">Contact</a></li>
+<li><a class="nav-link" href="faq.html">FAQ</a></li>
+<li class="nav-item has-dropdown">
+<a class="nav-link lang-toggle" href="#" onclick="return false;" style="display: flex; align-items: center; padding: 0.25rem 0;">
+<span class="lang-flag-circle" data-lang="fr" style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 19px; border-radius: 3.5px; cursor: pointer; transition: all 0.2s ease; overflow: hidden;">
+<svg height="100%" preserveaspectratio="xMidYMid slice" viewbox="0 0 30 20" width="100%"><rect fill="#002395" height="20" width="10"></rect><rect fill="#fff" height="20" width="10" x="10"></rect><rect fill="#ED2939" height="20" width="10" x="20"></rect></svg>
+</span>
+</a>
+<div class="dropdown-menu">
+<a class="dropdown-item lang-option" data-lang="en" href="../blog-nir-method-validation-sep-rpd.html" style="display: flex; align-items: center; gap: 0.65rem;">
+<svg height="16" preserveaspectratio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);" viewbox="0 0 60 30" width="24"><path d="M0,0 v30 h60 v-30 z" fill="#012169"></path><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"></path><path d="M0,0 L20,10 M40,20 L60,30" stroke="#C8102E" stroke-width="4"></path><path d="M60,0 L40,10 M20,20 L0,30" stroke="#C8102E" stroke-width="4"></path><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"></path><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"></path></svg>
+                            English
+                        </a>
+<a class="dropdown-item lang-option" data-lang="tr" href="../tr/blog-nir-method-validation-sep-rpd.html" style="display: flex; align-items: center; gap: 0.65rem;">
+<svg height="16" preserveaspectratio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);" viewbox="0 0 30 20" width="24"><rect fill="#E30A17" height="20" width="30"></rect><circle cx="14.5" cy="10" fill="#fff" r="6"></circle><circle cx="16" cy="10" fill="#E30A17" r="4.8"></circle><g transform="translate(20,10) rotate(33)"><polygon fill="#fff" points="0,-3.5 0.8,-1 3.3,-1 1.3,0.4 2,2.8 0,1.2 -2,2.8 -1.3,0.4 -3.3,-1 -0.8,-1"></polygon></g></svg>
+                            Türkçe
+                        </a>
+<a class="dropdown-item lang-option" data-lang="de" href="../de/blog-nir-method-validation-sep-rpd.html" style="display: flex; align-items: center; gap: 0.65rem;">
+<svg height="16" preserveaspectratio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);" viewbox="0 0 5 3" width="24"><rect fill="#000" height="1" width="5"></rect><rect fill="#DD0000" height="1" width="5" y="1"></rect><rect fill="#FFCC00" height="1" width="5" y="2"></rect></svg>
+                            Deutsch
+                        </a>
+<a class="dropdown-item lang-option" data-lang="fr" href="blog-nir-method-validation-sep-rpd.html" style="display: flex; align-items: center; gap: 0.65rem;">
+<svg height="16" preserveaspectratio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);" viewbox="0 0 30 20" width="24"><rect fill="#002395" height="20" width="10"></rect><rect fill="#fff" height="20" width="10" x="10"></rect><rect fill="#ED2939" height="20" width="10" x="20"></rect></svg>
+                            Français
+                        </a>
+<a class="dropdown-item lang-option" data-lang="es" href="../es/blog-nir-method-validation-sep-rpd.html" style="display: flex; align-items: center; gap: 0.65rem;">
+<svg height="16" preserveaspectratio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);" viewbox="0 0 30 20" width="24"><rect fill="#AA151B" height="5" width="30"></rect><rect fill="#F1BF00" height="10" width="30" y="5"></rect><rect fill="#AA151B" height="5" width="30" y="15"></rect><g transform="translate(10,10)"><rect fill="#AA151B" height="4.5" rx="0.3" stroke="#7B2D26" stroke-width="0.2" width="4" x="-2" y="-3.5"></rect><rect fill="#F1BF00" height="1.8" rx="0.15" width="1.2" x="-1.5" y="-3"></rect><rect fill="#fff" height="1.8" rx="0.15" width="1.2" x="0.3" y="-3"></rect><rect fill="#fff" height="1.5" rx="0.15" width="1.2" x="-1.5" y="-0.8"></rect><rect fill="#F1BF00" height="1.5" rx="0.15" width="1.2" x="0.3" y="-0.8"></rect><line stroke="#7B2D26" stroke-width="0.4" x1="-3" x2="-3" y1="-3.5" y2="2"></line><line stroke="#7B2D26" stroke-width="0.4" x1="3" x2="3" y1="-3.5" y2="2"></line><ellipse cx="-3" cy="-3.8" fill="#7B2D26" rx="0.6" ry="0.5"></ellipse><ellipse cx="3" cy="-3.8" fill="#7B2D26" rx="0.6" ry="0.5"></ellipse><path d="M-2,-3.5 Q0,-5.5 2,-3.5" fill="none" stroke="#AA151B" stroke-width="0.5"></path></g></svg>
+                            Español
+                        </a>
+<a class="dropdown-item lang-option" data-lang="ar" href="../ar/blog-nir-method-validation-sep-rpd.html" style="display: flex; align-items: center; gap: 0.65rem;">
+<svg height="16" preserveaspectratio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);" viewbox="0 0 30 20" width="24"><rect fill="#006C35" height="20" width="30"></rect><path d="M6,13.5 L24,13.5 M22,11.5 L24.5,13.5 L22,15.5 M7.5,12 L7.5,15" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="0.9"></path><text fill="#fff" font-family="sans-serif" font-size="4.5" font-weight="bold" letter-spacing="0.5" text-anchor="middle" x="15" y="9.5">العربية</text></svg>
+                            العربية
+                        </a>
+<a class="dropdown-item lang-option" data-lang="zh" href="../zh/blog-nir-method-validation-sep-rpd.html" style="display: flex; align-items: center; gap: 0.65rem;">
+<svg height="16" preserveaspectratio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);" viewbox="0 0 30 20" width="24"><rect fill="#DE2910" height="20" width="30"></rect><polygon fill="#FFDE00" points="5,2 6.2,5.7 10,5.7 6.9,8 8.1,11.7 5,9.4 1.9,11.7 3.1,8 0,5.7 3.8,5.7"></polygon><g transform="translate(10,2) rotate(23)"><polygon fill="#FFDE00" points="0,-1 0.3,-0.3 1,-0.3 0.5,0.1 0.7,0.8 0,0.4 -0.7,0.8 -0.5,0.1 -1,-0.3 -0.3,-0.3"></polygon></g><g transform="translate(12,4) rotate(45)"><polygon fill="#FFDE00" points="0,-1 0.3,-0.3 1,-0.3 0.5,0.1 0.7,0.8 0,0.4 -0.7,0.8 -0.5,0.1 -1,-0.3 -0.3,-0.3"></polygon></g><g transform="translate(12,7) rotate(0)"><polygon fill="#FFDE00" points="0,-1 0.3,-0.3 1,-0.3 0.5,0.1 0.7,0.8 0,0.4 -0.7,0.8 -0.5,0.1 -1,-0.3 -0.3,-0.3"></polygon></g><g transform="translate(10,9) rotate(-20)"><polygon fill="#FFDE00" points="0,-1 0.3,-0.3 1,-0.3 0.5,0.1 0.7,0.8 0,0.4 -0.7,0.8 -0.5,0.1 -1,-0.3 -0.3,-0.3"></polygon></g></svg>
+                            简体中文
+                        </a>
+</div>
+</li>
+</ul>
+</div>
+</header>
+<main class="section" style="padding-top: 2rem;">
+<article class="blog-post-container">
+<a class="blog-back-link" href="knowledge-blogs.html">← Retour à Tous les Blogs et Publications</a>
+<img alt="Comment lire un rapport de validation NIR&nbsp;: SEP, biais, RMSEP et RPD" class="blog-post-banner" decoding="async" fetchpriority="high" src="../images/blog-nir-method-validation-sep-rpd.webp?v=1.0.5"/>
+<div class="blog-post-header">
+<span class="blog-post-meta">Guide — 1 décembre 2026 — 5 min de lecture</span>
+<h1 class="blog-post-title">Comment lire un rapport de validation NIR&nbsp;: SEP, biais, RMSEP et RPD</h1>
+<p class="blog-post-author" style="color: var(--text-muted); font-size: 0.95rem; margin: -0.25rem 0 0.75rem 0;">Par l'équipe applications USTECH</p>
+<p style="color: var(--text-secondary); font-size: 1.2rem; line-height: 1.6;">Ce que mesure chaque statistique d'un rapport de validation d'étalonnage NIR (SEC, SECV, SEP, biais, pente, RMSEP, R&sup2; et RPD), comment l'ISO 12099 et les pratiques ASTM les traitent, pourquoi un jeu de validation indépendant est important et ce que dit la littérature sur les limites du RPD et de la méthode de référence, sur la base des normes et de sources évaluées par des pairs.</p>
+</div>
+<div class="blog-post-content">
+<h2>Lire un rapport de validation NIR</h2>
+<p>Un résultat NIR est une prédiction issue d'un étalonnage ajusté sur une méthode de référence de laboratoire. L'ISO 12099, ligne directrice pour l'analyse NIR des aliments pour animaux, des céréales et des produits de mouture des céréales dans l'<a href="industry-food-feed.html" style="color: var(--accent-gold-text); text-decoration: underline; font-weight: 500;">industrie agroalimentaire et de l'alimentation animale</a>, exige que les équations d'étalonnage soient validées localement, avant utilisation, sur un jeu de test indépendant représentatif de la population à analyser <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a>. L'ASTM E1655 comprend des critères de validation des étalonnages infrarouges multivariés <a href="#ref-2" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[2]</a>, et l'ASTM E2617 porte sur la vérification qu'un étalonnage s'applique à l'échantillon analysé et concorde avec une méthode de référence reconnue dans des limites de contrôle, à un niveau de confiance prédéfini <a href="#ref-3" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[3]</a>. Chaque statistique répond à une question différente.</p>
+<h2>Étalonnage, validation croisée et validation indépendante</h2>
+<p>L'erreur standard d'étalonnage (SEC) est calculée sur les échantillons sur lesquels le modèle a été ajusté&nbsp;; elle sert aussi d'échelle à l'incertitude de prédiction d'un nouvel échantillon, qui croît avec le levier de cet échantillon, c'est-à-dire sa distance au centre du jeu d'étalonnage <a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a>. L'erreur standard de validation croisée (SECV) s'obtient en retirant à tour de rôle des échantillons d'étalonnage et en les prédisant. Esbensen et Geladi qualifient la validation croisée de simulation sous-optimale de la validation sur jeu de test, car elle repose sur un seul jeu de données et omet la variance d'échantillonnage des échantillons futurs <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>. Westad et Marini ajoutent qu'une division aléatoire d'un même jeu de données ne se justifie qu'en l'absence de stratification systématique des échantillons <a href="#ref-6" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[6]</a>.</p>
+<p>Dans l'ISO 12099, les échantillons de validation doivent être indépendants du jeu d'étalonnage (nouveaux lots en usine, nouvelle récolte ou nouveau lieu en agriculture), il en faut au moins 20 pour le biais, la pente et le SEP, le protocole NIR doit être celui de l'usage de routine, et l'étalonnage n'est valable que pour les types d'échantillons, la plage et la température validés <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a>.</p>
+<h2>Biais, SEP, RMSEP et pente selon les définitions de l'ISO 12099</h2>
+<p>L'ISO 12099 définit le résidu de chaque échantillon de validation comme la valeur de référence moins la prédiction NIR, de sorte qu'un biais négatif signifie que les prédictions sont trop élevées <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a>. Le biais est la moyenne de ces résidus, et la norme traite le biais, l'erreur quadratique moyenne de prédiction (RMSEP), l'erreur standard de prédiction (SEP) et la pente dans des articles distincts <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a>. Dans la décomposition usuelle, exposée par Bellon-Maurel et al., le carré de l'erreur totale de prédiction (RMSEP) est égal au carré du biais plus le carré de l'erreur corrigée du biais (SEP), et seule cette dernière diminue lorsqu'on fait la moyenne de répétitions <a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a>. La pente s'obtient en régressant les valeurs de référence sur les prédictions&nbsp;; si elle diffère significativement de 1, l'étalonnage est déformé <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a>.</p>
+<p>Si la différence moyenne entre les valeurs NIR et de référence est significativement différente de zéro, l'étalonnage est biaisé, et le biais peut être éliminé en ajustant le terme constant&nbsp;; l'ajustement de la pente n'est généralement pas recommandé, sauf lorsque de nouveaux types d'échantillons ou de nouveaux instruments sont en jeu <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a>. Après correction du biais, les échantillons dont le résidu se situe au-delà de &plusmn;3 SEP sont examinés comme valeurs aberrantes possibles&nbsp;; un échantillon dont les valeurs de référence et NIR sont confirmées par une nouvelle mesure reste dans les statistiques <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a> (voir <a href="blog-outlier-detection-mahalanobis.html" style="color: var(--accent-gold-text); text-decoration: underline; font-weight: 500;">la détection des valeurs aberrantes par la distance de Mahalanobis</a>). Le SEP acceptable n'est pas fixé par la norme&nbsp;; il dépend de la méthode de référence, de la plage et de l'objectif, et il appartient aux parties concernées d'en décider <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a>.</p>
+<table class="doc-table" style="margin-top: 1.5rem;">
+<thead>
+<tr>
+<th>Statistique</th>
+<th>Obtenue à partir de</th>
+<th>Ce qu'elle indique</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SEC</td>
+<td>Résidus des échantillons d'étalonnage</td>
+<td>Ajustement aux seuls échantillons d'étalonnage <a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a></td>
+</tr>
+<tr>
+<td>SECV</td>
+<td>Validation croisée</td>
+<td>Estimation interne&nbsp;; omet la variance d'échantillonnage future <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a></td>
+</tr>
+<tr>
+<td>Biais</td>
+<td>Résidu moyen de validation</td>
+<td>Erreur systématique&nbsp;; significativité testée par rapport à zéro <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a></td>
+</tr>
+<tr>
+<td>SEP</td>
+<td>Dispersion des résidus après élimination du biais</td>
+<td>Erreur aléatoire <a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a></td>
+</tr>
+<tr>
+<td>RMSEP</td>
+<td>Résidu quadratique moyen</td>
+<td>Erreur totale, biais compris <a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a></td>
+</tr>
+<tr>
+<td>Pente</td>
+<td>Régression de la référence sur la prédiction</td>
+<td>Distorsion si significativement différente de 1 <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a></td>
+</tr>
+<tr>
+<td>R&sup2;</td>
+<td>Carré de la corrélation</td>
+<td>Dépend du plan de validation <a href="#ref-6" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[6]</a></td>
+</tr>
+<tr>
+<td>RPD</td>
+<td>Écart-type de référence / SEP</td>
+<td>Erreur rapportée à la dispersion&nbsp;; trompeur pour des données asymétriques <a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a><a href="#ref-7" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[7]</a></td>
+</tr>
+</tbody>
+</table>
+<h2>R&sup2; et RPD&nbsp;: utiles, mais pas isolément</h2>
+<p>Williams et Sobering ont introduit la statistique RPD, qui rapporte l'erreur standard de prédiction à l'écart-type des données d'origine, pour évaluer des étalonnages de grains et de semences <a href="#ref-7" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[7]</a>&nbsp;; Williams en a ensuite réexaminé le raisonnement dans une note didactique <a href="#ref-8" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[8]</a><a href="#ref-9" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[9]</a>. Bellon-Maurel et al. soulignent que les catégories largement utilisées en science du sol (RPD supérieur à 2 excellent, de 1,4 à 2 moyen, inférieur à 1,4 non fiable) ont été fixées sans fondement statistique, et que d'autres auteurs ont proposé des seuils bien plus élevés <a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a>. Comme l'écart-type décrit mal une population asymétrique, ils proposent le rapport de la performance à l'écart interquartile (RPIQ), et ils montrent que le SEP lui-même dépend de la distribution du jeu de validation, puisque la régression PLS attire les prédictions vers la moyenne d'étalonnage <a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a>. Esbensen et al. critiquent la confiance aveugle accordée au RPD comme indice universel de la qualité d'un étalonnage <a href="#ref-9" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[9]</a>, et Westad et Marini montrent que le R&sup2; dépend lui aussi de la façon dont la validation est conçue <a href="#ref-6" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[6]</a>. En pratique&nbsp;:</p>
+<ul>
+<li>Lisez d'abord le biais, le SEP et la pente, dans les unités de la méthode de référence, et vérifiez-les au regard des tests de l'ISO 12099 <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a>.</li>
+<li>Indiquez la distribution du jeu de validation à côté de tout RPD ou R&sup2; <a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a><a href="#ref-6" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[6]</a>.</li>
+<li>Ne comparez des modèles que sur le même jeu de validation indépendant <a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a><a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>.</li>
+</ul>
+<h2>La méthode de référence fixe un plancher</h2>
+<p>L'ISO 12099 attend que la méthode de référence soit sous maîtrise statistique et que sa fidélité soit connue, ce qui importe encore davantage pour les échantillons de validation que pour l'étalonnage <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a>. Faber et Kowalski montrent qu'une erreur de prédiction estimée par rapport à des valeurs de référence mesurées est une erreur apparente, systématiquement supérieure à l'erreur de prédiction réelle, car l'erreur aléatoire de référence ne peut être prédite par aucun modèle mais est pourtant imputée à l'étalonnage <a href="#ref-10" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[10]</a>. DiFoggio donne cependant des contre-exemples à l'idée selon laquelle le NIR ne pourrait jamais faire mieux que sa méthode de référence <a href="#ref-11" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[11]</a>. Un SEP doit donc toujours être lu en regard de la fidélité de la méthode de référence, et c'est pourquoi l'ISO 12099 lie l'acceptabilité d'un SEP aux performances de cette méthode <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a><a href="#ref-10" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[10]</a>.</p>
+<h2>Valider les étalonnages des analyseurs USTECH</h2>
+<p>Les modèles d'étalonnage des analyseurs USTECH, tels que l'analyseur at-line <a href="product-masterline.html" style="color: var(--accent-gold-text); text-decoration: underline; font-weight: 500;">MasterLine17EC</a> et l'analyseur en ligne <a href="product-proline-2550.html" style="color: var(--accent-gold-text); text-decoration: underline; font-weight: 500;">ProLine2550</a>, peuvent être construits et validés dans le logiciel de chimiométrie <a href="product-calix.html" style="color: var(--accent-gold-text); text-decoration: underline; font-weight: 500;">cali<span class="calix-x" style="color: #38b6ff !important;">X</span></a> (la méthode est expliquée dans le guide sur <a href="blog-pls-calibration-explained.html" style="color: var(--accent-gold-text); text-decoration: underline; font-weight: 500;">le fonctionnement de l'étalonnage PLS</a>). Pour un paramètre donné, une étude de faisabilité menée sur vos propres échantillons et confrontée à vos analyses de référence montre si l'exactitude requise par votre procédé est atteignable.</p>
+<div class="blog-post-references">
+<h3>Références</h3>
+<ul>
+<li id="ref-1">[1] ISO 12099:2017. <em>Animal feeding stuffs, cereals and milled cereal products &mdash; Guidelines for the application of near infrared spectrometry.</em> ISO, Geneva. <a href="https://www.iso.org/standard/67352.html" target="_blank" rel="noopener">iso.org/standard/67352.html</a></li>
+<li id="ref-2">[2] ASTM E1655-17(2024). <em>Standard Practices for Infrared Multivariate Quantitative Analysis.</em> ASTM International, West Conshohocken, PA. <a href="https://store.astm.org/e1655-17r24.html" target="_blank" rel="noopener">store.astm.org/e1655-17r24.html</a></li>
+<li id="ref-3">[3] ASTM E2617-17(2024). <em>Standard Practice for Validation of Empirically Derived Multivariate Calibrations.</em> ASTM International, West Conshohocken, PA. <a href="https://store.astm.org/e2617-17r24.html" target="_blank" rel="noopener">store.astm.org/e2617-17r24.html</a></li>
+<li id="ref-4">[4] Bellon-Maurel, V., Fernandez-Ahumada, E., Palagos, B., Roger, J.-M., McBratney, A. (2010). Critical review of chemometric indicators commonly used for assessing the quality of the prediction of soil attributes by NIR spectroscopy. <em>TrAC Trends in Analytical Chemistry</em>, 29(9), 1073&ndash;1081. <a href="https://doi.org/10.1016/j.trac.2010.05.006" target="_blank" rel="noopener">doi:10.1016/j.trac.2010.05.006</a></li>
+<li id="ref-5">[5] Esbensen, K.H., Geladi, P. (2010). Principles of Proper Validation: use and abuse of re-sampling for validation. <em>Journal of Chemometrics</em>, 24(3&ndash;4), 168&ndash;187. <a href="https://doi.org/10.1002/cem.1310" target="_blank" rel="noopener">doi:10.1002/cem.1310</a></li>
+<li id="ref-6">[6] Westad, F., Marini, F. (2015). Validation of chemometric models &ndash; A tutorial. <em>Analytica Chimica Acta</em>, 893, 14&ndash;24. <a href="https://doi.org/10.1016/j.aca.2015.06.056" target="_blank" rel="noopener">doi:10.1016/j.aca.2015.06.056</a></li>
+<li id="ref-7">[7] Williams, P.C., Sobering, D.C. (1993). Comparison of commercial near infrared transmittance and reflectance instruments for analysis of whole grains and seeds. <em>Journal of Near Infrared Spectroscopy</em>, 1(1), 25&ndash;32. <a href="https://doi.org/10.1255/jnirs.3" target="_blank" rel="noopener">doi:10.1255/jnirs.3</a></li>
+<li id="ref-8">[8] Williams, P. (2014). The RPD statistic: a tutorial note. <em>NIR news</em>, 25(1), 22&ndash;26. <a href="https://doi.org/10.1255/nirn.1419" target="_blank" rel="noopener">doi:10.1255/nirn.1419</a></li>
+<li id="ref-9">[9] Esbensen, K.H., Geladi, P., Larsen, A. (2014). The RPD myth&hellip; <em>NIR news</em>, 25(5), 24&ndash;28. <a href="https://doi.org/10.1255/nirn.1462" target="_blank" rel="noopener">doi:10.1255/nirn.1462</a></li>
+<li id="ref-10">[10] Faber, K., Kowalski, B.R. (1997). Improved prediction error estimates for multivariate calibration by correcting for the measurement error in the reference values. <em>Applied Spectroscopy</em>, 51(5), 660&ndash;665. <a href="https://doi.org/10.1366/0003702971941061" target="_blank" rel="noopener">doi:10.1366/0003702971941061</a></li>
+<li id="ref-11">[11] DiFoggio, R. (1995). Examination of some misconceptions about near-infrared analysis. <em>Applied Spectroscopy</em>, 49(1), 67&ndash;75. <a href="https://doi.org/10.1366/0003702953963247" target="_blank" rel="noopener">doi:10.1366/0003702953963247</a></li>
+</ul>
+</div>
+</div>
+<!-- Contact CTA (form kaldirildi 23.10.2026) -->
+<div class="lead-capture-card" style="margin-top: 4rem; position: relative; overflow: hidden; background: url('../images/report-bg.webp?v=1.0.5') center/cover no-repeat; border: 1px solid var(--border-color); border-radius: 12px; padding: 2.5rem; text-align: center; box-shadow: var(--shadow-sm);"><div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(10, 11, 16, 0.82); z-index: 0;"></div><div style="position: relative; z-index: 1; margin-bottom: 1.25rem; display: inline-block; background: #ffffff; padding: 0.5rem 1rem; border-radius: 12px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);"><img src="../images/logo.svg?v=1.0.5" alt="USTECH Innovations Logo" style="height: 110px; width: auto; display: block;" loading="lazy" decoding="async"></div>
+<h3 style="position: relative; z-index: 1; font-family: var(--font-title); font-size: 1.5rem; margin-bottom: 0.75rem; color: #ffffff; letter-spacing: -0.5px;">Évaluez cette application pour votre procédé</h3>
+<p style="position: relative; z-index: 1; color: rgba(255,255,255,0.8); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.6; max-width: 600px; margin-left: auto; margin-right: auto;">Notre équipe applications peut détailler la méthode, partager la littérature de référence et examiner avec vous son application à votre procédé.</p>
+<a href="contact.html" class="btn btn-primary" style="position: relative; z-index: 1; display: inline-block; padding: 0.75rem 1.5rem; font-size: 0.95rem;">Contactez-nous</a>
+</div>
+<!-- Read Next Section -->
+<div style="margin-top: 5rem; border-top: 1px solid var(--border-color); padding-top: 3rem;">
+<h3 style="font-family: var(--font-title); font-size: 1.5rem; margin-bottom: 2rem; color: var(--accent-black);">Lire ensuite</h3>
+<div class="grid grid-2" style="gap: 1.5rem;">
+<div class="card" onclick="window.location.href='blog-pls-regression-calix.html';" style="cursor: pointer; padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;"><img alt="PLS Regression in caliX" decoding="async" loading="lazy" src="../images/blog_pls_regression.webp?v=1.0.5" style="width: 100%; height: 180px; object-fit: cover; border-bottom: 1px solid var(--border-color);"/><div style="padding: 1.75rem; display: flex; flex-direction: column; flex-grow: 1;"><span style="font-size: 0.75rem; font-weight: bold; color: var(--accent-grey); margin-bottom: 0.5rem; display: block;">GUIDE</span><h4 style="font-size: 1.15rem; margin-bottom: 0.75rem; line-height: 1.3; margin-top: 0;"><a href="blog-pls-regression-calix.html" style="color: var(--accent-black); text-decoration: none;">Introduction à la régression PLS en cali<span class="calix-x">X</span>Suite</a></h4><p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.5rem; flex-grow: 1; line-height: 1.5;">Un parcours pratique d'un étalonnage PLS&nbsp;: comment les données sont partagées, comment le prétraitement et le nombre de variables latentes sont choisis par validation, quels diagnostics lire, et comment maintenir le modèle en vie en production.</p><a class="btn-text" href="blog-pls-regression-calix.html" style="font-size: 0.85rem; align-self: flex-start; margin-top: auto;">Lire le guide</a></div></div>
+<div class="card" onclick="window.location.href='blog-what-is-nir-spectroscopy.html';" style="cursor: pointer; padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;"><img alt="Qu'est-ce que la spectroscopie NIR ?" decoding="async" loading="lazy" src="../images/blog_what_is_nir.webp?v=1.0.5" style="width: 100%; height: 180px; object-fit: cover; border-bottom: 1px solid var(--border-color);"/><div style="padding: 1.75rem; display: flex; flex-direction: column; flex-grow: 1;"><span style="font-size: 0.75rem; font-weight: bold; color: var(--accent-grey); margin-bottom: 0.5rem; display: block;">GUIDE</span><h4 style="font-size: 1.15rem; margin-bottom: 0.75rem; line-height: 1.3; margin-top: 0;"><a href="blog-what-is-nir-spectroscopy.html" style="color: var(--accent-black); text-decoration: none;">Qu'est-ce que la spectroscopie NIR ?</a></h4><p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.5rem; flex-grow: 1; line-height: 1.5;">Une introduction à la spectroscopie proche infrarouge&nbsp;: ce qu'est la lumière NIR, où elle a été découverte, ce que révèlent les bandes harmoniques et de combinaison, pourquoi elle dépend de l'étalonnage et où la technique atteint ses limites.</p><a class="btn-text" href="blog-what-is-nir-spectroscopy.html" style="font-size: 0.85rem; align-self: flex-start; margin-top: auto;">Lire le guide</a></div></div>
+</div>
+</div>
+</article>
+</main>
+<!-- Footer -->
+<footer>
+<div class="footer-grid footer-4">
+<!-- Left: Industries + Products -->
+<div class="footer-left">
+                <div class="footer-links-col footer-col-ind">
+                    <h4>Industries</h4>
+                    <ul class="footer-links">
+                        <li><a href="industry-food-feed.html">Alimentation et Nutrition Animale</a></li>
+                        <li><a href="industry-dairy.html">Produits Laitiers</a></li>
+                        <li><a href="industry-chemical-pharma.html">Chimie et Pharmacie</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col footer-col-prod">
+                    <h4>Produits</h4>
+                    <ul class="footer-links">
+                        <li><a href="products-devices.html">Appareils</a></li>
+                        <li><a href="products-software.html">Logiciels</a></li>
+                        <li><a href="products-portal.html">Portail</a></li>
+                        <li><a href="products-calibration-models.html">Modèles d'Étalonnage</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col footer-col-know">
+                    <h4>Connaissances</h4>
+                    <ul class="footer-links">
+                        <li><a href="knowledge-technology.html">Technologie</a></li>
+                        <li><a href="knowledge-blogs.html">Blogs</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col footer-col-comp">
+                    <h4>Entreprise</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+<!-- Center: Logo -->
+<div class="footer-logo-center">
+<a class="logo" href="index.html"><img alt="Logo USTECH Innovations" decoding="async" fetchpriority="high" src="../images/logo.svg?v=1.0.5" style="height: 58px; width: auto;"/></a>
+<p>Fourniture d'appareils de spectroscopie analytique de haute précision et de solutions logicielles depuis 2023.</p>
+</div>
+<!-- Right: Contact -->
+<div class="footer-links-col">
+<h4>Contactez-nous</h4>
+<p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.5rem;">600 Park Offices Dr Ste 300, Durham, NC 27713</p>
+
+<p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">E-mail : <a href="mailto:info@ustechinnovations.com" style="color: inherit; text-decoration: none;">info@ustechinnovations.com</a></p>
+<p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 0.5rem; font-weight: 600;">Suivez-nous sur :</p>
+<div class="footer-socials" style="display: flex; gap: 0.75rem; margin-top: 0; ">
+<a aria-label="LinkedIn" class="social-link" href="https://www.linkedin.com/company/ustech-innovations-llc/about/" rel="noopener noreferrer" target="_blank">
+<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+<rect height="12" width="4" x="2" y="9"></rect>
+<circle cx="4" cy="4" r="2"></circle>
+</svg>
+</a>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 USTECH Innovations LLC. Tous droits réservés. | <a href="privacy-policy.html" style="color: var(--text-muted);">Politique de Confidentialité</a> | <a href="terms-of-service.html" style="color: var(--text-muted);">Conditions d'Utilisation</a></p>
+<p>Conçu pour la précision scientifique et industrielle.</p>
+</div>
+</footer>
+<script src="../app.js?v=1.0.30"></script>
+</body>
+</html>
