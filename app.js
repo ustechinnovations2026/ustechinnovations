@@ -2626,6 +2626,90 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const suggestions = [
                 { title: "cali<span class=\"calix-x\">X</span> AutoML Suite", url: "product-calix.html" },
+            {
+            title: "What Is NIR Spectroscopy?",
+            url: "blog-what-is-nir-spectroscopy.html",
+            category: "Knowledge",
+            keywords: "what is nir spectroscopy an introduction to near infrared spectroscopy what nir light is where it was discovered what overtone and combination bands reveal why it depends on calibration and where the technique reaches its limits",
+            snippet: "An introduction to near-infrared spectroscopy: what NIR light is, where it was discovered, what overtone and combination bands reveal, why it depends on calibration and where the technique reaches its limits."
+            },
+            {
+            title: "Choosing the Near-Infrared Spectral Region",
+            url: "blog-spectral-range-advantage.html",
+            category: "Knowledge",
+            keywords: "choosing the near infrared spectral region what the short wave overtone and combination regions of the near infrared each carry which detectors reach them and why the right region depends on the sample rather than on the widest range",
+            snippet: "What the short-wave, overtone and combination regions of the near-infrared each carry, which detectors reach them, and why the right region depends on the sample rather than on the widest range."
+            },
+            {
+            title: "ProChem: Closing the Loop Between Measurement and Control",
+            url: "blog-prochem-measurement-control.html",
+            category: "Knowledge",
+            keywords: "prochem closing the loop between measurement and control what has to happen between a spectrum leaving an analyzer and a set point changing in the plc result validation control structure alarm handling and the record that makes the decision traceable",
+            snippet: "What has to happen between a spectrum leaving an analyzer and a set point changing in the PLC: result validation, control structure, alarm handling and the record that makes the decision traceable."
+            },
+            {
+            title: "How NIR Calibration Works: PLS Explained",
+            url: "blog-pls-calibration-explained.html",
+            category: "Knowledge",
+            keywords: "how nir calibration works pls explained a plain language guide to how a pls calibration turns nir spectra into composition values latent variables the number of factors validation statistics and the limits set by the reference method",
+            snippet: "A plain-language guide to how a PLS calibration turns NIR spectra into composition values: latent variables, the number of factors, validation statistics and the limits set by the reference method."
+            },
+            {
+            title: "The Power of In-Line Analysis: A Paradigm Shift in Quality Control",
+            url: "blog-inline-ftnir-paradigm.html",
+            category: "Knowledge",
+            keywords: "the power of in line analysis a paradigm shift in quality control what the shift from laboratory based reactive quality control to in line measurement and control actually involves the pat framework ich vocabulary real time release testing and multivariate control loops",
+            snippet: "What the shift from laboratory-based, reactive quality control to in-line measurement and control actually involves: the PAT framework, ICH vocabulary, real-time release testing and multivariate control loops."
+            },
+            {
+            title: "How to Build the Business Case for Inline NIR",
+            url: "blog-business-case-inline-nir.html",
+            category: "Knowledge",
+            keywords: "how to build the business case for inline nir a method for building the business case for inline nir from your own plant data which value levers to quantify how variance reduction becomes a target shift and which costs and risks belong on the other side",
+            snippet: "A method for building the business case for inline NIR from your own plant data: which value levers to quantify, how variance reduction becomes a target shift, and which costs and risks belong on the other side."
+            },
+            {
+            title: "What Is FT-NIR Spectroscopy? A Plain-Language Guide for Food and Feed Manufacturers",
+            url: "blog-what-is-ftnir.html",
+            category: "Knowledge",
+            keywords: "what is ft nir spectroscopy a plain language guide for food and feed manufacturers a plain language introduction to fourier transform nir how an interferometer turns light into a spectrum what the bands say about water protein fat and carbohydrate and why calibration is needed",
+            snippet: "A plain-language introduction to Fourier-transform NIR: how an interferometer turns light into a spectrum, what the bands say about water, protein, fat and carbohydrate, and why calibration is needed."
+            },
+            {
+            title: "NIR vs. FT-NIR: What’s the Difference — and Why It Matters for Inline Process Control",
+            url: "blog-nir-vs-ftnir.html",
+            category: "Knowledge",
+            keywords: "nir vs ft nir what s the difference and why it matters for inline process control how scanning grating diode array and fourier transform nir analyzers produce a spectrum what the throughput multiplex and wavelength axis advantages really buy and which trade offs decide an inline application",
+            snippet: "How scanning-grating, diode-array and Fourier-transform NIR analyzers produce a spectrum, what the throughput, multiplex and wavelength-axis advantages really buy, and which trade-offs decide an inline application."
+            },
+            {
+            title: "Inline vs. At-Line vs. Off-Line Analysis: Which Approach Is Right for Your Production Line?",
+            url: "blog-inline-atline-offline.html",
+            category: "Knowledge",
+            keywords: "inline vs at line vs off line analysis which approach is right for your production line how the fda pat guidance defines at line on line and in line measurement what each location trades away in delay sampling error and validation effort and how to choose the arrangement a production line actually needs",
+            snippet: "How the FDA PAT guidance defines at-line, on-line and in-line measurement, what each location trades away in delay, sampling error and validation effort, and how to choose the arrangement a production line actually needs."
+            },
+            {
+            title: "The Hidden Costs of Lab-Based Quality Control in Food and Feed Manufacturing",
+            url: "blog-hidden-costs-lab-qc.html",
+            category: "Knowledge",
+            keywords: "the hidden costs of lab based quality control in food and feed manufacturing result latency sampling error over formulation and reference method chemistry each carry a cost that never appears on the laboratory budget what the literature says and where process nir fits",
+            snippet: "Result latency, sampling error, over-formulation and reference-method chemistry each carry a cost that never appears on the laboratory budget; what the literature says, and where process NIR fits."
+            },
+            {
+            title: "How NIR Analyzers Integrate with PLC and SCADA Systems: A Practical Overview",
+            url: "blog-plc-scada-integration.html",
+            category: "Knowledge",
+            keywords: "how nir analyzers integrate with plc and scada systems a practical overview the integration options for inline nir results field protocols from the current loop to opc ua the value status timestamp record where latency comes from and how alarms historians and cybersecurity are handled",
+            snippet: "The integration options for inline NIR results: field protocols from the current loop to OPC UA, the value-status-timestamp record, where latency comes from, and how alarms, historians and cybersecurity are handled."
+            },
+            {
+            title: "5 Questions to Ask Before Buying an Inline NIR Analyzer",
+            url: "blog-5-questions-buying-ftnir.html",
+            category: "Knowledge",
+            keywords: "5 questions to ask before buying an inline nir analyzer a vendor neutral checklist for buying an inline nir analyzer measurability and accuracy the sample interface calibration ownership data integration and lifecycle validation",
+            snippet: "A vendor-neutral checklist for buying an inline NIR analyzer: measurability and accuracy, the sample interface, calibration ownership, data integration and lifecycle validation."
+            },
                 { title: "ProLine17EC NIR Analyzer", url: "product-proline-17ec.html" },
                 { title: "Food & Feed Solutions", url: "industry-food-feed.html" },
                 /* "B2B ROI Calculator" -> contact.html#roi KALDIRILDI (07.09.2026):
@@ -3783,6 +3867,102 @@ document.addEventListener('DOMContentLoaded', () => {
             industry: "general-tech",
             type: "GUIDE",
             snippet: "Why a process NIR spectrometer needs reference measurements, which effects make its response drift, and how performance tests and routine checks reveal drift before it reaches the results."
+            },
+            {
+            url: "blog-what-is-nir-spectroscopy.html",
+            title: "What Is NIR Spectroscopy?",
+            image: "images/blog_what_is_nir.webp",
+            industry: "general-tech",
+            type: "GUIDE",
+            snippet: "An introduction to near-infrared spectroscopy: what NIR light is, where it was discovered, what overtone and combination bands reveal, why it depends on calibration and where the technique reaches its limits."
+            },
+            {
+            url: "blog-spectral-range-advantage.html",
+            title: "Choosing the Near-Infrared Spectral Region",
+            image: "images/blog_spectral_advantage.webp",
+            industry: "general-tech",
+            type: "GUIDE",
+            snippet: "What the short-wave, overtone and combination regions of the near-infrared each carry, which detectors reach them, and why the right region depends on the sample rather than on the widest range."
+            },
+            {
+            url: "blog-prochem-measurement-control.html",
+            title: "ProChem: Closing the Loop Between Measurement and Control",
+            image: "images/blog_prochem_control.webp",
+            industry: "general-tech",
+            type: "ARTICLE",
+            snippet: "What has to happen between a spectrum leaving an analyzer and a set point changing in the PLC: result validation, control structure, alarm handling and the record that makes the decision traceable."
+            },
+            {
+            url: "blog-pls-calibration-explained.html",
+            title: "How NIR Calibration Works: PLS Explained",
+            image: "images/blog_pls_explained.webp",
+            industry: "general-tech",
+            type: "GUIDE",
+            snippet: "A plain-language guide to how a PLS calibration turns NIR spectra into composition values: latent variables, the number of factors, validation statistics and the limits set by the reference method."
+            },
+            {
+            url: "blog-inline-ftnir-paradigm.html",
+            title: "The Power of In-Line Analysis: A Paradigm Shift in Quality Control",
+            image: "images/blog_inline_ftnir_paradigm.webp",
+            industry: "food-feed",
+            type: "ARTICLE",
+            snippet: "What the shift from laboratory-based, reactive quality control to in-line measurement and control actually involves: the PAT framework, ICH vocabulary, real-time release testing and multivariate control loops."
+            },
+            {
+            url: "blog-business-case-inline-nir.html",
+            title: "How to Build the Business Case for Inline NIR",
+            image: "images/blog_business_case_nir.webp",
+            industry: "general-tech",
+            type: "GUIDE",
+            snippet: "A method for building the business case for inline NIR from your own plant data: which value levers to quantify, how variance reduction becomes a target shift, and which costs and risks belong on the other side."
+            },
+            {
+            url: "blog-what-is-ftnir.html",
+            title: "What Is FT-NIR Spectroscopy? A Plain-Language Guide for Food and Feed Manufacturers",
+            image: "images/blog_ftnir_guide.webp",
+            industry: "food-feed",
+            type: "GUIDE",
+            snippet: "A plain-language introduction to Fourier-transform NIR: how an interferometer turns light into a spectrum, what the bands say about water, protein, fat and carbohydrate, and why calibration is needed."
+            },
+            {
+            url: "blog-nir-vs-ftnir.html",
+            title: "NIR vs. FT-NIR: What’s the Difference — and Why It Matters for Inline Process Control",
+            image: "images/blog_nir_vs_ftnir.webp",
+            industry: "general-tech",
+            type: "GUIDE",
+            snippet: "How scanning-grating, diode-array and Fourier-transform NIR analyzers produce a spectrum, what the throughput, multiplex and wavelength-axis advantages really buy, and which trade-offs decide an inline application."
+            },
+            {
+            url: "blog-inline-atline-offline.html",
+            title: "Inline vs. At-Line vs. Off-Line Analysis: Which Approach Is Right for Your Production Line?",
+            image: "images/blog_inline_atline.webp",
+            industry: "food-feed",
+            type: "GUIDE",
+            snippet: "How the FDA PAT guidance defines at-line, on-line and in-line measurement, what each location trades away in delay, sampling error and validation effort, and how to choose the arrangement a production line actually needs."
+            },
+            {
+            url: "blog-hidden-costs-lab-qc.html",
+            title: "The Hidden Costs of Lab-Based Quality Control in Food and Feed Manufacturing",
+            image: "images/blog_hidden_costs.webp",
+            industry: "food-feed",
+            type: "ARTICLE",
+            snippet: "Result latency, sampling error, over-formulation and reference-method chemistry each carry a cost that never appears on the laboratory budget; what the literature says, and where process NIR fits."
+            },
+            {
+            url: "blog-plc-scada-integration.html",
+            title: "How NIR Analyzers Integrate with PLC and SCADA Systems: A Practical Overview",
+            image: "images/blog_plc_scada.webp",
+            industry: "general-tech",
+            type: "GUIDE",
+            snippet: "The integration options for inline NIR results: field protocols from the current loop to OPC UA, the value-status-timestamp record, where latency comes from, and how alarms, historians and cybersecurity are handled."
+            },
+            {
+            url: "blog-5-questions-buying-ftnir.html",
+            title: "5 Questions to Ask Before Buying an Inline NIR Analyzer",
+            image: "images/blog_buying_guide.webp",
+            industry: "general-tech",
+            type: "GUIDE",
+            snippet: "A vendor-neutral checklist for buying an inline NIR analyzer: measurability and accuracy, the sample interface, calibration ownership, data integration and lifecycle validation."
             }
         ];
 
