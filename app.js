@@ -423,6 +423,7 @@ var TRANSLATED_PAGES = {};
  'blog-petfood-extrusion-moisture.html',
  'blog-pharma-granulation-moisture.html',
  'blog-pharma-raw-material-id.html',
+ 'blog-plastic-recycling-polymer-id.html',
  'blog-plc-scada-integration.html',
  'blog-pls-calibration-explained.html',
  'blog-nir-method-validation-sep-rpd.html',
@@ -2447,6 +2448,13 @@ document.addEventListener('DOMContentLoaded', () => {
             snippet: "Ensure incoming polymer film barrier properties and density grading using rapid reflectance scans."
             },
             {
+            title: "NIR Polymer Identification in Plastic Recycling and Sorting",
+            url: "blog-plastic-recycling-polymer-id.html",
+            category: "Knowledge",
+            keywords: "nir polymer identification in plastic recycling and sorting how near infrared spectroscopy identifies pe pp pet ps and pvc for plastic recycling why black plastics defeat it and how classifiers are built",
+            snippet: "How near-infrared spectroscopy identifies PE, PP, PET, PS and PVC for plastic recycling, why black plastics defeat it, and how classifiers are built."
+            },
+            {
             title: "Incoming Raw Material Identification in Pharmaceutical Warehouses",
             url: "blog-pharma-raw-material-id.html",
             category: "Knowledge",
@@ -3558,6 +3566,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Master blog database
         const BLOG_POSTS = [
+            {
+            url: "blog-plastic-recycling-polymer-id.html",
+            title: "NIR Polymer Identification in Plastic Recycling and Sorting",
+            image: "images/blog-plastic-recycling-polymer-id.webp",
+            industry: "chemical-pharma",
+            type: "ARTICLE",
+            snippet: "Why polymer purity decides recyclate quality, which plastics near-infrared spectroscopy can tell apart and why, where it fails (black plastics), and how classification models are built."
+            },
             {
             url: "blog-nir-method-validation-sep-rpd.html",
             title: "How to Read an NIR Validation Report: SEP, Bias, RMSEP and RPD",

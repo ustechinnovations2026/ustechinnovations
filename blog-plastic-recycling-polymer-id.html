@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Why polymer purity decides recyclate quality, which plastics near-infrared spectroscopy can tell apart and why, where it fails (black plastics), and how classification models are built.">
+<meta name="keywords" content="NIR Polymer Identification in Plastic Recycling and Sorting">
+<title>NIR Polymer Identification in Plastic Recycling and Sorting | USTECH Innovations</title>
+<link rel="stylesheet" href="index.css?v=1.2.2">
+<link rel="canonical" href="https://www.ustechinnovations.com/blog-plastic-recycling-polymer-id.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.ustechinnovations.com/blog-plastic-recycling-polymer-id.html" />
+<link rel="alternate" hreflang="en" href="https://www.ustechinnovations.com/blog-plastic-recycling-polymer-id.html" />
+<link rel="alternate" hreflang="tr" href="https://www.ustechinnovations.com/tr/blog-plastic-recycling-polymer-id.html" />
+<link rel="alternate" hreflang="fr" href="https://www.ustechinnovations.com/fr/blog-plastic-recycling-polymer-id.html" />
+<link rel="alternate" hreflang="de" href="https://www.ustechinnovations.com/de/blog-plastic-recycling-polymer-id.html" />
+<link rel="alternate" hreflang="es" href="https://www.ustechinnovations.com/es/blog-plastic-recycling-polymer-id.html" />
+<link rel="alternate" hreflang="ar" href="https://www.ustechinnovations.com/ar/blog-plastic-recycling-polymer-id.html" />
+<link rel="alternate" hreflang="zh" href="https://www.ustechinnovations.com/zh/blog-plastic-recycling-polymer-id.html" />
+<!-- Organization + WebSite Schema -->
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Organization", "legalName": "USTECH Innovations LLC",
+"@id": "https://www.ustechinnovations.com/#org",
+"name": "USTECH Innovations",
+"url": "https://www.ustechinnovations.com/",
+"logo": "https://www.ustechinnovations.com/images/logo.svg",
+"description": "Manufacturer of inline and at-line NIR and FT-NIR analyzers, chemometrics software and calibration models for food, feed, dairy and chemical processing.",
+"foundingDate": "2023",
+"address": {
+"@type": "PostalAddress",
+"streetAddress": "600 Park Offices Dr Ste 300",
+"addressLocality": "Durham",
+"addressRegion": "NC",
+"postalCode": "27713",
+"addressCountry": "US"
+},
+"contactPoint": {
+"@type": "ContactPoint", "areaServed": "Worldwide", "availableLanguage": ["English", "Turkish", "French", "German", "Spanish", "Arabic", "Chinese"],
+"email": "info@ustechinnovations.com",
+"contactType": "sales"
+},
+"sameAs": [
+"https://www.linkedin.com/company/ustech-innovations-llc/"
+]
+},
+{
+"@type": "WebSite", "inLanguage": "en",
+"@id": "https://www.ustechinnovations.com/#website",
+"url": "https://www.ustechinnovations.com/",
+"name": "USTECH Innovations",
+"publisher": {
+"@id": "https://www.ustechinnovations.com/#org"
+}
+}
+]
+}
+</script>
+<!-- BlogPosting Schema -->
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "BlogPosting", "inLanguage": "en",
+"headline": "NIR Polymer Identification in Plastic Recycling and Sorting",
+"description": "Why polymer purity decides recyclate quality, which plastics near-infrared spectroscopy can tell apart and why, where it fails (black plastics), and how classification models are built.",
+"url": "https://www.ustechinnovations.com/blog-plastic-recycling-polymer-id.html",
+"datePublished": "2026-12-08",
+"dateModified": "2026-10-27",
+"author": {
+"@type": "Organization", "legalName": "USTECH Innovations LLC",
+"name": "USTECH Innovations",
+"@id": "https://www.ustechinnovations.com/#org"
+},
+"publisher": {
+"@id": "https://www.ustechinnovations.com/#org"
+},
+"image": "https://www.ustechinnovations.com/images/blog-plastic-recycling-polymer-id.webp"
+}
+</script>
+<!-- BreadcrumbList Schema -->
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"name": "Home",
+"item": "https://www.ustechinnovations.com/"
+},
+{
+"@type": "ListItem",
+"position": 2,
+"name": "Knowledge",
+"item": "https://www.ustechinnovations.com/knowledge.html"
+},
+{
+"@type": "ListItem",
+"position": 3,
+"name": "Blogs",
+"item": "https://www.ustechinnovations.com/knowledge-blogs.html"
+},
+{
+"@type": "ListItem",
+"position": 4,
+"name": "NIR Polymer Identification in Plastic Re..."
+}
+]
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="USTECH Innovations">
+    <meta property="og:title" content="NIR Polymer Identification in Plastic Recycling and Sorting | USTECH Innovations">
+    <meta property="og:description" content="Why polymer purity decides recyclate quality, which plastics near-infrared spectroscopy can tell apart and why, where it fails (black plastics), and how classification models are built.">
+    <meta property="og:url" content="https://www.ustechinnovations.com/blog-plastic-recycling-polymer-id.html">
+    <meta property="og:image" content="https://www.ustechinnovations.com/images/og/blog-plastic-recycling-polymer-id.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="NIR Polymer Identification in Plastic Recycling and Sorting | USTECH Innovations">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="tr_TR">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="ar_SA">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NIR Polymer Identification in Plastic Recycling and Sorting | USTECH Innovations">
+    <meta name="twitter:description" content="Why polymer purity decides recyclate quality, which plastics near-infrared spectroscopy can tell apart and why, where it fails (black plastics), and how classification models are built.">
+    <meta name="twitter:image" content="https://www.ustechinnovations.com/images/og/blog-plastic-recycling-polymer-id.jpg">
+    <link rel="manifest" href="site.webmanifest">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img src="images/logo.svg?v=1.0.5" alt="USTECH Innovations Logo" style="width: auto;" fetchpriority="high" decoding="async"></a>
+            <button class="nav-toggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item has-dropdown">
+                    <a href="industries.html" class="nav-link">Industries <span style="font-size: 0.7rem; margin-left: 2px;">&#9660;</span></a>
+                    <div class="dropdown-menu">
+                        <a href="industry-food-feed.html" class="dropdown-item">Food and Feed</a>
+                        <a href="industry-dairy.html" class="dropdown-item">Dairy</a>
+                        <a href="industry-chemical-pharma.html" class="dropdown-item">Chemical and Pharma</a>
+                    </div>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="products.html" class="nav-link">Products <span style="font-size: 0.7rem; margin-left: 2px;">&#9660;</span></a>
+                    <div class="dropdown-menu">
+                        <a href="products-devices.html" class="dropdown-item">Devices</a>
+                        <a href="products-software.html" class="dropdown-item">Software</a>
+                        <a href="products-portal.html" class="dropdown-item">Portal</a>
+                        <a href="products-calibration-models.html" class="dropdown-item">Calibration Models</a>
+                    </div>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="knowledge.html" class="nav-link">Knowledge <span style="font-size: 0.7rem; margin-left: 2px;">&#9660;</span></a>
+                    <div class="dropdown-menu">
+                        <a href="knowledge-technology.html" class="dropdown-item">Technology</a>
+                        <a href="knowledge-blogs.html" class="dropdown-item">Blogs</a>
+                    </div>
+                </li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link lang-toggle" onclick="return false;" style="display: flex; align-items: center; padding: 0.25rem 0;">
+                        <span class="lang-flag-circle" data-lang="en" style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 19px; border-radius: 3.5px; cursor: pointer; transition: all 0.2s ease; overflow: hidden;">
+                            <svg viewBox="0 0 60 30" width="100%" height="100%" preserveAspectRatio="xMidYMid slice"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L20,10 M40,20 L60,30" stroke="#C8102E" stroke-width="4"/><path d="M60,0 L40,10 M20,20 L0,30" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg>
+                        </span>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="blog-plastic-recycling-polymer-id.html" class="dropdown-item lang-option" data-lang="en" style="display: flex; align-items: center; gap: 0.65rem;">
+                            <svg viewBox="0 0 60 30" width="24" height="16" preserveAspectRatio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L20,10 M40,20 L60,30" stroke="#C8102E" stroke-width="4"/><path d="M60,0 L40,10 M20,20 L0,30" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg>
+                            English
+                        </a>
+                        <a href="tr/blog-plastic-recycling-polymer-id.html" class="dropdown-item lang-option" data-lang="tr" style="display: flex; align-items: center; gap: 0.65rem;">
+                            <svg viewBox="0 0 30 20" width="24" height="16" preserveAspectRatio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);"><rect width="30" height="20" fill="#E30A17"/><circle cx="14.5" cy="10" r="6" fill="#fff"/><circle cx="16" cy="10" r="4.8" fill="#E30A17"/><g transform="translate(20,10) rotate(33)"><polygon points="0,-3.5 0.8,-1 3.3,-1 1.3,0.4 2,2.8 0,1.2 -2,2.8 -1.3,0.4 -3.3,-1 -0.8,-1" fill="#fff"/></g></svg>
+                            Türkçe
+                        </a>
+                        <a href="de/blog-plastic-recycling-polymer-id.html" class="dropdown-item lang-option" data-lang="de" style="display: flex; align-items: center; gap: 0.65rem;">
+                            <svg viewBox="0 0 5 3" width="24" height="16" preserveAspectRatio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#DD0000"/><rect y="2" width="5" height="1" fill="#FFCC00"/></svg>
+                            Deutsch
+                        </a>
+                        <a href="fr/blog-plastic-recycling-polymer-id.html" class="dropdown-item lang-option" data-lang="fr" style="display: flex; align-items: center; gap: 0.65rem;">
+                            <svg viewBox="0 0 30 20" width="24" height="16" preserveAspectRatio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);"><rect width="10" height="20" fill="#002395"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ED2939"/></svg>
+                            Français
+                        </a>
+                        <a href="es/blog-plastic-recycling-polymer-id.html" class="dropdown-item lang-option" data-lang="es" style="display: flex; align-items: center; gap: 0.65rem;">
+                            <svg viewBox="0 0 30 20" width="24" height="16" preserveAspectRatio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);"><rect width="30" height="5" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/><rect y="15" width="30" height="5" fill="#AA151B"/><g transform="translate(10,10)"><rect x="-2" y="-3.5" width="4" height="4.5" rx="0.3" fill="#AA151B" stroke="#7B2D26" stroke-width="0.2"/><rect x="-1.5" y="-3" width="1.2" height="1.8" rx="0.15" fill="#F1BF00"/><rect x="0.3" y="-3" width="1.2" height="1.8" rx="0.15" fill="#fff"/><rect x="-1.5" y="-0.8" width="1.2" height="1.5" rx="0.15" fill="#fff"/><rect x="0.3" y="-0.8" width="1.2" height="1.5" rx="0.15" fill="#F1BF00"/><line x1="-3" y1="-3.5" x2="-3" y2="2" stroke="#7B2D26" stroke-width="0.4"/><line x1="3" y1="-3.5" x2="3" y2="2" stroke="#7B2D26" stroke-width="0.4"/><ellipse cx="-3" cy="-3.8" rx="0.6" ry="0.5" fill="#7B2D26"/><ellipse cx="3" cy="-3.8" rx="0.6" ry="0.5" fill="#7B2D26"/><path d="M-2,-3.5 Q0,-5.5 2,-3.5" fill="none" stroke="#AA151B" stroke-width="0.5"/></g></svg>
+                            Español
+                        </a>
+                        <a href="ar/blog-plastic-recycling-polymer-id.html" class="dropdown-item lang-option" data-lang="ar" style="display: flex; align-items: center; gap: 0.65rem;">
+                            <svg aria-hidden="true" focusable="false" viewBox="0 0 30 20" width="24" height="16" preserveAspectRatio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);"><rect width="30" height="20" fill="#006C35"/><path d="M6,13.5 L24,13.5 M22,11.5 L24.5,13.5 L22,15.5 M7.5,12 L7.5,15" stroke="#fff" stroke-width="0.9" fill="none" stroke-linecap="round"/><text x="15" y="9.5" font-family="sans-serif" font-size="4.5" font-weight="bold" fill="#fff" text-anchor="middle" letter-spacing="0.5">العربية</text></svg>
+                            العربية
+                        </a>
+                        <a href="zh/blog-plastic-recycling-polymer-id.html" class="dropdown-item lang-option" data-lang="zh" style="display: flex; align-items: center; gap: 0.65rem;">
+                            <svg viewBox="0 0 30 20" width="24" height="16" preserveAspectRatio="xMidYMid slice" style="border-radius: 3px; flex-shrink: 0; box-shadow: 0 1px 3px rgba(0,0,0,0.12);"><rect width="30" height="20" fill="#DE2910"/><polygon points="5,2 6.2,5.7 10,5.7 6.9,8 8.1,11.7 5,9.4 1.9,11.7 3.1,8 0,5.7 3.8,5.7" fill="#FFDE00"/><g transform="translate(10,2) rotate(23)"><polygon points="0,-1 0.3,-0.3 1,-0.3 0.5,0.1 0.7,0.8 0,0.4 -0.7,0.8 -0.5,0.1 -1,-0.3 -0.3,-0.3" fill="#FFDE00"/></g><g transform="translate(12,4) rotate(45)"><polygon points="0,-1 0.3,-0.3 1,-0.3 0.5,0.1 0.7,0.8 0,0.4 -0.7,0.8 -0.5,0.1 -1,-0.3 -0.3,-0.3" fill="#FFDE00"/></g><g transform="translate(12,7) rotate(0)"><polygon points="0,-1 0.3,-0.3 1,-0.3 0.5,0.1 0.7,0.8 0,0.4 -0.7,0.8 -0.5,0.1 -1,-0.3 -0.3,-0.3" fill="#FFDE00"/></g><g transform="translate(10,9) rotate(-20)"><polygon points="0,-1 0.3,-0.3 1,-0.3 0.5,0.1 0.7,0.8 0,0.4 -0.7,0.8 -0.5,0.1 -1,-0.3 -0.3,-0.3" fill="#FFDE00"/></g></svg>
+                            简体中文
+                        </a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </header>
+<main class="main-content">
+<article class="blog-post-container">
+<a href="knowledge-blogs.html" class="blog-back-link">
+&larr; Back to Blogs & Publications
+</a>
+<img src="images/blog-plastic-recycling-polymer-id.webp?v=1.0.5" alt="NIR Polymer Identification in Plastic Recycling and Sorting" class="blog-post-banner" fetchpriority="high" decoding="async">
+<div class="blog-post-header">
+<span class="blog-post-meta">Article &mdash; December 8, 2026 &mdash; 5 min read</span>
+<h1 class="blog-post-title">NIR Polymer Identification in Plastic Recycling and Sorting</h1>
+<p class="blog-post-author" style="color: var(--text-muted); font-size: 0.95rem; margin: -0.25rem 0 0.75rem 0;">By the USTECH Applications Team</p>
+<p style="color: var(--text-secondary); font-size: 1.2rem; line-height: 1.6;">Why polymer purity decides the quality of recycled plastic, which polymers near-infrared spectroscopy can distinguish and why, where the method reaches its limits, and how classification models for handheld and on-belt sorting are built, based on peer-reviewed studies and EU legislation.</p>
+</div>
+<div class="blog-post-content">
+<h2>Polymer purity and recyclate quality</h2>
+<p>Mechanical recycling turns sorted plastic waste back into raw material by grinding, washing and re-melting it. Ragaert et al. list the immiscibility of polymer blends, together with thermo-mechanical and lifetime degradation, among the specific challenges of mechanical recycling, alongside an overview of current sorting technologies <a href="#ref-1" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[1]</a>. Rani et al. note that recycling pays off only if the separated polymer fractions reach a high purity grade, and that reducing cross-contamination of incompatible polymers is an important step <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>. For plastics processors in the <a href="industry-chemical-pharma.html" style="color: var(--accent-gold-text); text-decoration: underline; font-weight: 500;">chemical and polymer industry</a>, the practical consequence is simple: the value of a recyclate is set by how well the input was separated by polymer type.</p>
+<p>EU legislation also sets targets for recycled content. Under Directive (EU) 2019/904 each Member State must ensure that, from 2025, PET beverage bottles contain at least 25 % recycled plastic and, from 2030, beverage bottles in scope contain at least 30 %, in both cases as an average over the bottles placed on its market <a href="#ref-2" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[2]</a>. Targets of this kind can only be met with recyclate of usable quality, which starts with correctly identified feedstock.</p>
+<h2>Polymer fingerprints in the near infrared</h2>
+<p>Near-infrared absorption arises from overtones and combinations of fundamental vibrations, mainly of C&ndash;H and O&ndash;H bonds; the bands are broad and overlap, so a single peak is rarely diagnostic and the whole spectral shape is used <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>. The common packaging polymers PE, PP, PVC, PET and PS nevertheless have characteristic near-infrared fingerprints that can be used for sorting <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>. In spectra recorded between 900 and 1,700 nm on unwashed post-consumer waste, Rani et al. found the main PET band at 1,660 nm, assigned to the first overtone of C&ndash;H stretching, a dominant PS band around 1,675 nm, PE bands around 1,210 and 1,430 nm and PP bands around 1,190 and 1,400 nm, while the main PVC band lay outside the instrument's window <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>. This is why near-infrared spectroscopy of non-black polymers offers reliable and fast identification and is widely used in polymer sorting plants <a href="#ref-3" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[3]</a>.</p>
+<p>Distinctions within a polymer family are harder. Low- and high-density polyethylene differ in chain branching rather than chemistry; Rani et al. could not separate them in a PCA of all polymers together, but did separate them when the analysis was restricted to the PE samples <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>, and Bonifazi et al. built a hierarchical model specifically to recognise LDPE and HDPE in mixed waste <a href="#ref-6" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[6]</a>.</p>
+<h2>Published results and their limits</h2>
+<p>With a handheld instrument, Rani et al. measured 250 post-consumer items (PET, PE, PP, PVC and PS) taken from a sorting plant without washing, collecting 1,303 spectra <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>. After Savitzky-Golay second-derivative and standard normal variate pre-processing, a PLS-DA model with six latent variables classified every sample of an independent test set of 386 spectra into the correct polymer class, with four spectra left unassigned <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>. Clear, blue, coloured and opaque PET grades fell into one class, and dust or liquid residues did not change the overall shape of the spectra <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>. On the belt, hyperspectral imaging serves the same purpose: Serranti et al. used imaging between 1,000 and 1,700 nm with PCA to identify polyolefins and contaminants for quality control of PE and PP streams <a href="#ref-7" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[7]</a>, and Bonifazi et al. used imaging between 1,000 and 2,500 nm with a hierarchical PLS-DA model to recognise PP, LDPE, HDPE, PS and PVC flakes <a href="#ref-6" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[6]</a>.</p>
+<p>The best-documented limit is black plastic. Black polymers typically contain about 0.5 to 3 mass % of soot or black masterbatch, and even small amounts of carbon black absorb practically all light in the near-infrared region, so NIR cannot identify them <a href="#ref-3" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[3]</a>. Rozenstein et al. confirm that dark, low-reflectance targets are hard to identify with sensors working at 1&ndash;1.7 &micro;m and investigated the mid-infrared at 3&ndash;12 &micro;m instead <a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a>; Becker et al. and Zinchik et al. likewise turned to mid-infrared systems for dark plastics <a href="#ref-3" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[3]</a><a href="#ref-10" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[10]</a>. Rani et al. excluded black samples from their study for this reason <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>.</p>
+<p>Laboratory results also tend to be cleaner than plant reality. A review of chemometric sorting studies concluded that the plastic waste examined should be widened in type, contamination and degradation level to reflect what recycling plants actually receive <a href="#ref-8" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[8]</a>. Contamination, residues and ageing are therefore reasons to validate a model on the plant's own material rather than to rely on published accuracy figures.</p>
+<h2>Building a classification model</h2>
+<p>Polymer identification is a classification problem rather than a calibration against a reference value. Common tools are principal component analysis for exploring the data, SIMCA, which models each class with its own principal component model <a href="#ref-9" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[9]</a>, and PLS-DA, which adapts PLS regression to class membership <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a><a href="#ref-6" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[6]</a>; the review by Neo et al. also covers LDA, k-NN, support vector machines, random forests and neural networks <a href="#ref-8" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[8]</a>. Three practical points follow from the studies above:</p>
+<ul>
+<li>Training samples need a confirmed polymer type; Bonifazi et al. used virgin polymers for calibration <a href="#ref-6" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[6]</a>, and resin codes on waste items are often missing or unreadable <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>.</li>
+<li>Pre-processing deals with thickness and scatter: variations in absorbance between items of the same polymer were ascribed to sample thickness, and derivative plus SNV pre-processing was used to reduce them <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>. See also <a href="blog-msc-snv-preprocessing.html" style="color: var(--accent-gold-text); text-decoration: underline; font-weight: 500;">MSC and SNV pre-processing</a>.</li>
+<li>Models that leave a spectrum unassigned, as the PLS-DA model of Rani et al. did for a few samples <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>, are safer than forcing every item into a class, particularly for black or heavily contaminated pieces that the method cannot read <a href="#ref-3" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[3]</a>.</li>
+</ul>
+<p>Handheld and on-belt systems answer different questions. Belt sorters with hyperspectral cameras process a continuous stream <a href="#ref-6" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[6]</a><a href="#ref-7" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[7]</a>; a handheld spectrometer serves spot checks, manual sorting of items whose resin codes are missing or unreadable, the use case examined by Rani et al. <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>. Classification models for either context are described in more detail in <a href="blog-pca-classification-models.html" style="color: var(--accent-gold-text); text-decoration: underline; font-weight: 500;">PCA-based classification models</a>.</p>
+<h2>Identifying plastics with a handheld NIR analyzer</h2>
+<p>The <a href="product-trueline-17ec.html" style="color: var(--accent-gold-text); text-decoration: underline; font-weight: 500;">USTECH TrueLine 17EC</a> handheld NIR analyzer is intended for measurements at the sampling point, and its applications include plastics and polymers identification, sorting and recycling. Classification models such as PCA-based screening and PLS-DA <a href="#ref-5" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[5]</a>, as well as identification by spectral library matching, can be built and maintained in the <a href="product-calix.html" style="color: var(--accent-gold-text); text-decoration: underline; font-weight: 500;">cali<span class="calix-x" style="color: #38b6ff !important;">X</span></a> chemometrics software. As the literature shows, carbon-black-pigmented plastics fall outside what near-infrared reflectance can identify <a href="#ref-3" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[3]</a><a href="#ref-4" style="font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; color: var(--accent-gold-text); font-weight: 600; margin-left: 0.1em;">[4]</a>, so the polymers and grades that can be separated reliably are determined in a feasibility study on samples taken from your own waste stream.</p>
+<div class="blog-post-references">
+<h3>References</h3>
+<ul>
+<li id="ref-1">[1] Ragaert, K., Delva, L., Van Geem, K. (2017). Mechanical and chemical recycling of solid plastic waste. <em>Waste Management</em>, 69, 24&ndash;58. <a href="https://doi.org/10.1016/j.wasman.2017.07.044" target="_blank" rel="noopener">doi:10.1016/j.wasman.2017.07.044</a></li>
+<li id="ref-2">[2] Directive (EU) 2019/904 of the European Parliament and of the Council of 5 June 2019 on the reduction of the impact of certain plastic products on the environment, Article 6(5). <a href="https://eur-lex.europa.eu/eli/dir/2019/904/oj" target="_blank" rel="noopener">eur-lex.europa.eu/eli/dir/2019/904/oj</a></li>
+<li id="ref-3">[3] Becker, W., Sachsenheimer, K., Klemenz, M. (2017). Detection of black plastics in the middle infrared spectrum (MIR) using photon up-conversion technique for polymer recycling purposes. <em>Polymers</em>, 9(9), 435. <a href="https://doi.org/10.3390/polym9090435" target="_blank" rel="noopener">doi:10.3390/polym9090435</a></li>
+<li id="ref-4">[4] Rozenstein, O., Puckrin, E., Adamowski, J. (2017). Development of a new approach based on midwave infrared spectroscopy for post-consumer black plastic waste sorting in the recycling industry. <em>Waste Management</em>, 68, 38&ndash;44. <a href="https://doi.org/10.1016/j.wasman.2017.07.023" target="_blank" rel="noopener">doi:10.1016/j.wasman.2017.07.023</a></li>
+<li id="ref-5">[5] Rani, M., Marchesi, C., Federici, S., Rovelli, G., Alessandri, I., Vassalini, I., Ducoli, S., Borgese, L., Zacco, A., Bilo, F., Bontempi, E., Depero, L.E. (2019). Miniaturized near-infrared (MicroNIR) spectrometer in plastic waste sorting. <em>Materials</em>, 12(17), 2740. <a href="https://doi.org/10.3390/ma12172740" target="_blank" rel="noopener">doi:10.3390/ma12172740</a></li>
+<li id="ref-6">[6] Bonifazi, G., Capobianco, G., Serranti, S. (2018). A hierarchical classification approach for recognition of low-density (LDPE) and high-density polyethylene (HDPE) in mixed plastic waste based on short-wave infrared (SWIR) hyperspectral imaging. <em>Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy</em>, 198, 115&ndash;122. <a href="https://doi.org/10.1016/j.saa.2018.03.006" target="_blank" rel="noopener">doi:10.1016/j.saa.2018.03.006</a></li>
+<li id="ref-7">[7] Serranti, S., Gargiulo, A., Bonifazi, G. (2011). Characterization of post-consumer polyolefin wastes by hyperspectral imaging for quality control in recycling processes. <em>Waste Management</em>, 31(11), 2217&ndash;2227. <a href="https://doi.org/10.1016/j.wasman.2011.06.007" target="_blank" rel="noopener">doi:10.1016/j.wasman.2011.06.007</a></li>
+<li id="ref-8">[8] Neo, E.R.K., Yeo, Z., Low, J.S.C., Goodship, V., Debattista, K. (2022). A review on chemometric techniques with infrared, Raman and laser-induced breakdown spectroscopy for sorting plastic waste in the recycling industry. <em>Resources, Conservation and Recycling</em>, 180, 106217. <a href="https://doi.org/10.1016/j.resconrec.2022.106217" target="_blank" rel="noopener">doi:10.1016/j.resconrec.2022.106217</a></li>
+<li id="ref-9">[9] Wold, S. (1976). Pattern recognition by means of disjoint principal components models. <em>Pattern Recognition</em>, 8(3), 127&ndash;139. <a href="https://doi.org/10.1016/0031-3203(76)90014-5" target="_blank" rel="noopener">doi:10.1016/0031-3203(76)90014-5</a></li>
+<li id="ref-10">[10] Zinchik, S., Jiang, S., Friis, S., Long, F., H&oslash;gstedt, L., Zavala, V.M., Bar-Ziv, E. (2021). Accurate characterization of mixed plastic waste using machine learning and fast infrared spectroscopy. <em>ACS Sustainable Chemistry &amp; Engineering</em>, 9(42), 14143&ndash;14151. <a href="https://doi.org/10.1021/acssuschemeng.1c04281" target="_blank" rel="noopener">doi:10.1021/acssuschemeng.1c04281</a></li>
+</ul>
+</div>
+</div>
+<!-- Contact CTA (form kaldirildi 23.10.2026) -->
+<div class="lead-capture-card" style="margin-top: 4rem; position: relative; overflow: hidden; background: url('images/report-bg.webp?v=1.0.5') center/cover no-repeat; border: 1px solid var(--border-color); border-radius: 12px; padding: 2.5rem; text-align: center; box-shadow: var(--shadow-sm);"><div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(10, 11, 16, 0.82); z-index: 0;"></div><div style="position: relative; z-index: 1; margin-bottom: 1.25rem; display: inline-block; background: #ffffff; padding: 0.5rem 1rem; border-radius: 12px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);"><img src="images/logo.svg?v=1.0.5" alt="USTECH Innovations Logo" style="height: 110px; width: auto; display: block;" loading="lazy" decoding="async"></div>
+<h3 style="position: relative; z-index: 1; font-family: var(--font-title); font-size: 1.5rem; margin-bottom: 0.75rem; color: #ffffff; letter-spacing: -0.5px;">Discuss this application for your process</h3>
+<p style="position: relative; z-index: 1; color: rgba(255,255,255,0.8); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.6; max-width: 600px; margin-left: auto; margin-right: auto;">Our application team can walk through the method, share the supporting literature and discuss how it applies to your process.</p>
+<a href="contact.html" class="btn btn-primary" style="position: relative; z-index: 1; display: inline-block; padding: 0.75rem 1.5rem; font-size: 0.95rem;">Contact Us</a>
+</div>
+<!-- Read Next Section -->
+<div style="margin-top: 5rem; border-top: 1px solid var(--border-color); padding-top: 3rem;">
+<h3 style="font-family: var(--font-title); font-size: 1.5rem; margin-bottom: 2rem; color: var(--accent-black);">Read Next</h3>
+<div class="grid grid-2" style="gap: 1.5rem;">
+<!-- Placeholders to be replaced dynamically by app.js?v=1.0.31 -->
+</div>
+</div>
+</article>
+</main>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid footer-4">
+            <!-- Left: Industries / Products / Knowledge / Company (03.11.2026: 4 sutun) -->
+            <div class="footer-left">
+                <div class="footer-links-col footer-col-ind">
+                    <h4>Industries</h4>
+                    <ul class="footer-links">
+                        <li><a href="industry-food-feed.html">Food and Feed</a></li>
+                        <li><a href="industry-dairy.html">Dairy</a></li>
+                        <li><a href="industry-chemical-pharma.html">Chemical and Pharma</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col footer-col-prod">
+                    <h4>Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="products-devices.html">Devices</a></li>
+                        <li><a href="products-software.html">Software</a></li>
+                        <li><a href="products-portal.html">Portal</a></li>
+                        <li><a href="products-calibration-models.html">Calibration Models</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col footer-col-know">
+                    <h4>Knowledge</h4>
+                    <ul class="footer-links">
+                        <li><a href="knowledge-technology.html">Technology</a></li>
+                        <li><a href="knowledge-blogs.html">Blogs</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col footer-col-comp">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Center: Logo -->
+            <div class="footer-logo-center">
+                <a href="index.html" class="logo"><img src="images/logo.svg?v=1.0.5" alt="USTECH Innovations Logo" style="height: 58px; width: auto;" fetchpriority="high" decoding="async"></a>
+                <p>Providing high-precision analytical spectroscopy devices and software solutions since 2023.</p>
+            </div>
+            <!-- Right: Contact -->
+            <div class="footer-links-col">
+                <h4>Contact Us</h4>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.5rem;">600 Park Offices Dr Ste 300, Durham, NC 27713</p>
+                
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Email: <a href="mailto:info@ustechinnovations.com" class="footer-email" style="color: inherit; text-decoration: none;">info@<wbr>ustechinnovations.com</a></p>
+                <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 0.5rem; font-weight: 600;">Follow us on:</p>
+                <div class="footer-socials" style="display: flex; gap: 0.75rem; margin-top: 0; ">
+                    <a href="https://www.linkedin.com/company/ustech-innovations-llc/about/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 USTECH Innovations LLC. All rights reserved. | <a href="privacy-policy.html" style="color: var(--text-muted);">Privacy Policy</a> | <a href="terms-of-service.html" style="color: var(--text-muted);">Terms of Service</a></p>
+            <p>Designed for scientific and industrial precision.</p>
+        </div>
+    </footer>
+<script src="app.js?v=1.0.31"></script>
+</body>
+</html>
