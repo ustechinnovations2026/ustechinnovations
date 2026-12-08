@@ -77,6 +77,16 @@ try {
 
         // 9. Bloglar 30.10.2026'da kullanici karariyla yeniden gorunur (gizleme kaldirildi).
 
+        // 10. 08.12.2026 kullanici karari: ProChem indirme bolumunde eski USB'li "MasterLine 17 ES" karti gizli
+        //     (MasterLine artik RJ45/Ethernet ile baglaniyor; guncel kart "MasterLine 17 EC"). Kart sayisi 4 olunca
+        //     son kartin tek basina ortalanmasi kalkar, kartlar 2x2 dizilir.
+        var mlEs = document.querySelector('a[href*="distributionCode=masterline17es"]');
+        if (mlEs) {
+            mlEs.style.display = 'none';
+            var mlEc = document.querySelector('a[href*="distributionCode=masterline17ec"]');
+            if (mlEc) { mlEc.style.gridColumn = 'auto'; mlEc.style.maxWidth = 'none'; mlEc.style.margin = '0'; }
+        }
+
     });
 })();
 

@@ -8618,3 +8618,36 @@ body.ya-isik-acik { overflow: hidden; }
   .ya-sektor-brosur { width: 100%; }
 }
 /* YENI-ALANLAR:SON */
+
+/* 08.12.2026 mobil uyumluluk: (1) blog tablolari (.doc-table) min-width 500px yuzunden ekrani asip butun sayfayi
+ * yana kaydiriyordu (3 yazi x 7 dil). Tablo ekran genisligine sigar; sigmazsa yalniz tablo kendi icinde kayar.
+ * (2) alt bilgi yazilari telefonda 9-11 px idi; okunurluk icin en az 12 px. */
+@media (max-width: 768px) {
+    .doc-table {
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+    .footer-links a {
+        font-size: 0.75rem !important;
+    }
+    .footer-logo-center p,
+    .footer-bottom,
+    .footer-bottom p,
+    .footer-bottom a {
+        font-size: 0.75rem !important;
+    }
+    .hero-device-txt span {
+        font-size: 12px !important;
+    }
+    /* kelimeler satir ortasinda bolunmesin; tablo sigmazsa kendi icinde kayar */
+    .doc-table th,
+    .doc-table td {
+        word-break: normal !important;
+        overflow-wrap: normal !important;
+    }
+    /* iletisim sutunu (adres, e-posta); basliklar (h4) dar sutunda bolunmesin diye 430 px altinda kucuk kalir */
+    .footer-grid > .footer-links-col:last-child p,
+    .footer-grid > .footer-links-col:last-child .footer-email {
+        font-size: 12px !important;
+    }
+}
