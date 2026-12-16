@@ -562,33 +562,33 @@ var SEARCH_I18N = {
   "faq.html": {
     "tr": {
       "t": "NIR ve FT-NIR SSS: Cihaz, Yazılım, Kalibrasyon",
-      "s": "NIR doğruluğu, cihaz donanımı, PLC/SCADA entegrasyonu, kalibrasyon aktarımı, bakım ve yatırım getirisi üzerine USTECH uygulama ekibinden 27 soru-yanıt.",
-      "k": "nir ve ft-nir sss cihaz yazılım kalibrasyon nir doğruluğu cihaz donanımı plc scada entegrasyonu kalibrasyon aktarımı bakım ve yatırım getirisi üzerine ustech uygulama ekibinden 27 soru-yanıt sss sık sorulan sorular soru cevap garanti bakım"
+      "s": "NIR doğruluğu, cihaz donanımı, PLC/SCADA entegrasyonu, kalibrasyon aktarımı, bakım ve yatırım getirisi üzerine USTECH uygulama ekibinden 31 soru-yanıt.",
+      "k": "nir ve ft-nir sss cihaz yazılım kalibrasyon nir doğruluğu cihaz donanımı plc scada entegrasyonu kalibrasyon aktarımı bakım ve yatırım getirisi üzerine ustech uygulama ekibinden 31 soru-yanıt sss sık sorulan sorular soru cevap garanti bakım"
     },
     "fr": {
       "t": "FAQ NIR et FT-NIR : appareils, logiciel, étalonnage",
-      "s": "27 réponses de l'équipe applications USTECH sur la précision NIR, le matériel, l'intégration PLC/SCADA, le transfert d'étalonnage, la maintenance et le ROI.",
-      "k": "faq nir et ft-nir appareils logiciel étalonnage 27 réponses de l équipe applications ustech sur la précision nir le matériel l intégration plc scada le transfert d étalonnage la maintenance et le roi faq questions fréquentes garantie entretien"
+      "s": "31 réponses de l'équipe applications USTECH sur la précision NIR, le matériel, l'intégration PLC/SCADA, le transfert d'étalonnage, la maintenance et le ROI.",
+      "k": "faq nir et ft-nir appareils logiciel étalonnage 31 réponses de l équipe applications ustech sur la précision nir le matériel l intégration plc scada le transfert d étalonnage la maintenance et le roi faq questions fréquentes garantie entretien"
     },
     "de": {
       "t": "NIR- und FT-NIR-FAQ: Geräte, Software, Kalibrierung",
-      "s": "27 Antworten des USTECH-Anwendungsteams zu NIR-Genauigkeit, Hardware, SPS/SCADA-Integration, Kalibrierungsübertragung, Wartung und ROI.",
-      "k": "nir- und ft-nir-faq geräte software kalibrierung 27 antworten des ustech-anwendungsteams zu nir-genauigkeit hardware sps scada-integration kalibrierungsübertragung wartung und roi faq häufige fragen garantie wartung"
+      "s": "31 Antworten des USTECH-Anwendungsteams zu NIR-Genauigkeit, Hardware, SPS/SCADA-Integration, Kalibrierungsübertragung, Wartung und ROI.",
+      "k": "nir- und ft-nir-faq geräte software kalibrierung 31 antworten des ustech-anwendungsteams zu nir-genauigkeit hardware sps scada-integration kalibrierungsübertragung wartung und roi faq häufige fragen garantie wartung"
     },
     "es": {
       "t": "Preguntas frecuentes sobre NIR y FT-NIR",
-      "s": "27 respuestas del equipo de aplicaciones de USTECH sobre precisión NIR, hardware, integración PLC/SCADA, transferencia de calibración, mantenimiento y ROI.",
-      "k": "preguntas frecuentes sobre nir y ft-nir 27 respuestas del equipo de aplicaciones de ustech sobre precisión nir hardware integración plc scada transferencia de calibración mantenimiento y roi preguntas frecuentes garantía mantenimiento"
+      "s": "31 respuestas del equipo de aplicaciones de USTECH sobre precisión NIR, hardware, integración PLC/SCADA, transferencia de calibración, mantenimiento y ROI.",
+      "k": "preguntas frecuentes sobre nir y ft-nir 31 respuestas del equipo de aplicaciones de ustech sobre precisión nir hardware integración plc scada transferencia de calibración mantenimiento y roi preguntas frecuentes garantía mantenimiento"
     },
     "ar": {
       "t": "أسئلة شائعة حول NIR وFT-NIR: الأجهزة والبرامج والمعايرة",
-      "s": "27 إجابة من فريق تطبيقات USTECH حول دقة NIR وعتاد أجهزة التحليل وتكامل PLC/SCADA ونقل المعايرة والصيانة وعائد الاستثمار.",
-      "k": "أسئلة شائعة حول nir وft-nir الأجهزة والبرامج والمعايرة 27 إجابة من فريق تطبيقات ustech حول دقة nir وعتاد أجهزة التحليل وتكامل plc scada ونقل المعايرة والصيانة وعائد الاستثمار الأسئلة الشائعة ضمان صيانة"
+      "s": "31 إجابة من فريق تطبيقات USTECH حول دقة NIR وعتاد أجهزة التحليل وتكامل PLC/SCADA ونقل المعايرة والصيانة وعائد الاستثمار.",
+      "k": "أسئلة شائعة حول nir وft-nir الأجهزة والبرامج والمعايرة 31 إجابة من فريق تطبيقات ustech حول دقة nir وعتاد أجهزة التحليل وتكامل plc scada ونقل المعايرة والصيانة وعائد الاستثمار الأسئلة الشائعة ضمان صيانة"
     },
     "zh": {
       "t": "NIR 与 FT-NIR 常见问题：设备、软件与定标",
-      "s": "USTECH 应用团队关于 NIR 精度、分析仪硬件、PLC/SCADA 集成、定标转移、维护和投资回报的 27 个解答。",
-      "k": "nir 与 ft-nir 常见问题 设备 软件与定标 ustech 应用团队关于 nir 精度 分析仪硬件 plc scada 集成 定标转移 维护和投资回报的 27 个解答 常见问题 问答 质保 维护"
+      "s": "USTECH 应用团队关于 NIR 精度、分析仪硬件、PLC/SCADA 集成、定标转移、维护和投资回报的 31 个解答。",
+      "k": "nir 与 ft-nir 常见问题 设备 软件与定标 ustech 应用团队关于 nir 精度 分析仪硬件 plc scada 集成 定标转移 维护和投资回报的 31 个解答 常见问题 问答 质保 维护"
     }
   },
   "industries.html": {
@@ -625,98 +625,98 @@ var SEARCH_I18N = {
   },
   "industry-food-feed.html": {
     "tr": {
-      "t": "Yem Fabrikaları İçin NIR: Daha Verimli Formülasyon",
+      "t": "Yem Fabrikaları İçin NIR: Protein Fazlasını Azaltın",
       "s": "Hammadde kabulünden bitmiş yeme kadar protein, nem ve yağın gerçek zamanlı NIR analizi. Formülü hedefe göre kurun, her partiyi USTECH ile kayıt altına alın.",
-      "k": "yem fabrikaları i çin nir daha verimli formülasyon hammadde kabulünden bitmiş yeme kadar protein nem ve yağın gerçek zamanlı nir analizi formülü hedefe göre kurun her partiyi ustech ile kayıt altına alın gıda gida yem tahıl un protein nem yağ kül lif nişasta değirmen"
+      "k": "yem fabrikaları i çin nir protein fazlasını azaltın hammadde kabulünden bitmiş yeme kadar protein nem ve yağın gerçek zamanlı nir analizi formülü hedefe göre kurun her partiyi ustech ile kayıt altına alın gıda gida yem tahıl un protein nem yağ kül lif nişasta değirmen"
     },
     "fr": {
-      "t": "NIR en ligne pour l'alimentation animale : formulation optimisée",
+      "t": "NIR en ligne pour l'alimentation animale : moins de surplus protéique",
       "s": "Analyse NIR en temps réel des protéines, de l'humidité et des lipides, de la réception à l'aliment fini. Formulez à la cible et documentez chaque lot.",
-      "k": "nir en ligne pour l alimentation animale formulation optimisée analyse nir en temps réel des protéines de l humidité et des lipides de la réception à l aliment fini formulez à la cible et documentez chaque lot alimentation aliments animaux céréales farine protéine humidité"
+      "k": "nir en ligne pour l alimentation animale moins de surplus protéique analyse nir en temps réel des protéines de l humidité et des lipides de la réception à l aliment fini formulez à la cible et documentez chaque lot alimentation aliments animaux céréales farine protéine humidité"
     },
     "de": {
-      "t": "Inline-NIR für Futtermühlen: Rezepturen optimieren",
+      "t": "Inline-NIR für Futtermühlen: Proteinüberschuss reduzieren",
       "s": "Echtzeit-NIR-Analyse von Protein, Feuchte und Fett vom Rohstoffeingang bis zum Fertigfutter. Zielgenau formulieren und jede Charge mit USTECH dokumentieren.",
-      "k": "inline-nir für futtermühlen rezepturen optimieren echtzeit-nir-analyse von protein feuchte und fett vom rohstoffeingang bis zum fertigfutter zielgenau formulieren und jede charge mit ustech dokumentieren lebensmittel futtermittel getreide mehl protein feuchte"
+      "k": "inline-nir für futtermühlen proteinüberschuss reduzieren echtzeit-nir-analyse von protein feuchte und fett vom rohstoffeingang bis zum fertigfutter zielgenau formulieren und jede charge mit ustech dokumentieren lebensmittel futtermittel getreide mehl protein feuchte"
     },
     "es": {
-      "t": "NIR para fábricas de piensos: formulación optimizada",
+      "t": "NIR para fábricas de piensos: menos exceso de proteína",
       "s": "Análisis NIR en tiempo real de proteína, humedad y grasa desde la recepción hasta el pienso terminado. Formule al objetivo y documente cada lote con USTECH.",
-      "k": "nir para fábricas de piensos formulación optimizada análisis nir en tiempo real de proteína humedad y grasa desde la recepción hasta el pienso terminado formule al objetivo y documente cada lote con ustech alimentos piensos granos harina proteína humedad"
+      "k": "nir para fábricas de piensos menos exceso de proteína análisis nir en tiempo real de proteína humedad y grasa desde la recepción hasta el pienso terminado formule al objetivo y documente cada lote con ustech alimentos piensos granos harina proteína humedad"
     },
     "ar": {
-      "t": "NIR مضمن لمصانع الأعلاف: تحسين التركيبات",
+      "t": "NIR مضمن لمصانع الأعلاف: قلّل هدر البروتين",
       "s": "تحليل NIR في الوقت الفعلي للبروتين والرطوبة والدهون من استلام المواد الخام حتى العلف النهائي. ركّب الخلطات وفق الهدف ووثّق كل دفعة مع USTECH.",
-      "k": "nir مضمن لمصانع الأعلاف تحسين التركيبات تحليل nir في الوقت الفعلي للبروتين والرطوبة والدهون من استلام المواد الخام حتى العلف النهائي ركّب الخلطات وفق الهدف ووثّق كل دفعة مع ustech الأغذية والأعلاف الحبوب الدقيق البروتين الرطوبة"
+      "k": "nir مضمن لمصانع الأعلاف قلّل هدر البروتين تحليل nir في الوقت الفعلي للبروتين والرطوبة والدهون من استلام المواد الخام حتى العلف النهائي ركّب الخلطات وفق الهدف ووثّق كل دفعة مع ustech الأغذية والأعلاف الحبوب الدقيق البروتين الرطوبة"
     },
     "zh": {
-      "t": "饲料厂在线 NIR：优化配方",
+      "t": "饲料厂在线 NIR：减少蛋白质过量",
       "s": "从原料接收到成品饲料，实时 NIR 分析蛋白质、水分和脂肪。按目标配方生产，并借助 USTECH 记录每一批次。",
-      "k": "饲料厂在线 nir 优化配方 从原料接收到成品饲料 实时 nir 分析蛋白质 水分和脂肪 按目标配方生产 并借助 ustech 记录每一批次 食品与饲料 谷物 面粉 蛋白质 水分 脂肪 灰分 纤维 淀粉 磨粉"
+      "k": "饲料厂在线 nir 减少蛋白质过量 从原料接收到成品饲料 实时 nir 分析蛋白质 水分和脂肪 按目标配方生产 并借助 ustech 记录每一批次 食品与饲料 谷物 面粉 蛋白质 水分 脂肪 灰分 纤维 淀粉 磨粉"
     }
   },
   "industry-dairy.html": {
     "tr": {
-      "t": "Süt Sektörü İçin Hat İçi NIR: Yağ Standardizasyonu",
-      "s": "Süt tesisleri için hat içi NIR: her tankeri bileşimine göre değerlendirin, yağı kapalı döngüyle standardize edin, peynir verimi ve süt tozu nemini yönetin.",
-      "k": "süt sektörü i çin hat i çi nir yağ standardizasyonu süt tesisleri için hat içi nir her tankeri bileşimine göre değerlendirin yağı kapalı döngüyle standardize edin peynir verimi ve süt tozu nemini yönetin süt sut peynir tereyağı krema yoğurt süt tozu yağ protein"
+      "t": "Süt ve Süt Ürünleri İçin NIR Bileşim Analizi",
+      "s": "Süt tesisleri için NIR ve FT-NIR bileşim analizi: çiğ süt kabulünden üretim sırasında izlemeye, süt tozuna ve nihai ürünlere kadar yağ, protein, laktoz ve toplam kuru madde.",
+      "k": "süt ve süt ürünleri i çin nir bileşim analizi süt tesisleri için nir ve ft-nir bileşim analizi çiğ süt kabulünden üretim sırasında izlemeye süt tozuna ve nihai ürünlere kadar yağ protein laktoz ve toplam kuru madde süt sut peynir tereyağı krema yoğurt süt tozu yağ protein"
     },
     "fr": {
-      "t": "NIR en ligne pour la laiterie : matière grasse",
-      "s": "NIR en ligne pour laiteries : évaluez chaque citerne, standardisez la matière grasse en boucle fermée, améliorez rendement fromager et humidité des poudres.",
-      "k": "nir en ligne pour la laiterie matière grasse nir en ligne pour laiteries évaluez chaque citerne standardisez la matière grasse en boucle fermée améliorez rendement fromager et humidité des poudres produits laitiers lait fromage beurre crème yaourt"
+      "t": "Analyse de composition NIR pour l'industrie laitière",
+      "s": "Analyse NIR et FT-NIR en laiterie : matière grasse, protéines, lactose et matières solides totales, du lait cru au suivi en cours de procédé et aux poudres.",
+      "k": "analyse de composition nir pour l industrie laitière analyse nir et ft-nir en laiterie matière grasse protéines lactose et matières solides totales du lait cru au suivi en cours de procédé et aux poudres produits laitiers lait fromage beurre crème yaourt"
     },
     "de": {
-      "t": "Inline-NIR für Molkereien: Fettstandardisierung",
-      "s": "Inline-NIR für Molkereien: jeden Milchtankwagen bewerten, Fett im geschlossenen Regelkreis standardisieren, Käseausbeute steigern, Pulverfeuchte im Ziel halten.",
-      "k": "inline-nir für molkereien fettstandardisierung inline-nir für molkereien jeden milchtankwagen bewerten fett im geschlossenen regelkreis standardisieren käseausbeute steigern pulverfeuchte im ziel halten molkerei milch käse butter sahne joghurt"
+      "t": "NIR-Analyse der Zusammensetzung in Molkereien",
+      "s": "NIR- und FT-NIR-Analyse für Molkereien: Fett, Protein, Laktose und Gesamttrockenmasse von der Rohmilchannahme bis zu Prozess, Milchpulver und Endprodukt.",
+      "k": "nir-analyse der zusammensetzung in molkereien nir- und ft-nir-analyse für molkereien fett protein laktose und gesamttrockenmasse von der rohmilchannahme bis zu prozess milchpulver und endprodukt molkerei milch käse butter sahne joghurt"
     },
     "es": {
-      "t": "NIR en línea para lácteos: estandarización de grasa",
-      "s": "NIR en línea para lácteas: evalúe cada cisterna, estandarice la grasa en lazo cerrado, suba el rendimiento quesero y controle la humedad de la leche en polvo.",
-      "k": "nir en línea para lácteos estandarización de grasa nir en línea para lácteas evalúe cada cisterna estandarice la grasa en lazo cerrado suba el rendimiento quesero y controle la humedad de la leche en polvo lácteos leche queso mantequilla crema yogur"
+      "t": "Análisis NIR de composición para la industria láctea",
+      "s": "Análisis de composición NIR y FT-NIR para plantas lácteas: grasa, proteína, lactosa y sólidos totales, de la recepción de leche cruda al producto terminado.",
+      "k": "análisis nir de composición para la industria láctea análisis de composición nir y ft-nir para plantas lácteas grasa proteína lactosa y sólidos totales de la recepción de leche cruda al producto terminado lácteos leche queso mantequilla crema yogur"
     },
     "ar": {
-      "t": "NIR مضمن للألبان: توحيد نسبة الدهن والمردود",
-      "s": "NIR مضمن لمصانع الألبان: تقييم كل صهريج حليب، وتوحيد نسبة الدهن بتحكم مغلق الحلقة، ورفع مردود الخثارة، وضبط رطوبة الحليب المجفف على الهدف.",
-      "k": "nir مضمن للألبان توحيد نسبة الدهن والمردود nir مضمن لمصانع الألبان تقييم كل صهريج حليب، وتوحيد نسبة الدهن بتحكم مغلق الحلقة، ورفع مردود الخثارة، وضبط رطوبة الحليب المجفف على الهدف الألبان الحليب الجبن الزبدة الزبادي مسحوق الحليب"
+      "t": "تحليل تركيب الألبان باستخدام NIR",
+      "s": "تحليل التركيب بتقنيتي NIR وFT-NIR لمصانع الألبان: الدهون والبروتين واللاكتوز والمواد الصلبة الكلية، من استقبال الحليب الخام إلى المسحوق والمنتج النهائي.",
+      "k": "تحليل تركيب الألبان باستخدام nir تحليل التركيب بتقنيتي nir وft-nir لمصانع الألبان الدهون والبروتين واللاكتوز والمواد الصلبة الكلية، من استقبال الحليب الخام إلى المسحوق والمنتج النهائي الألبان الحليب الجبن الزبدة الزبادي مسحوق الحليب"
     },
     "zh": {
-      "t": "乳品在线 NIR：脂肪标准化与得率",
-      "s": "面向乳品厂的在线 NIR：评估每一辆奶罐车、以闭环控制标准化脂肪、提高凝乳得率，并将奶粉水分保持在目标范围内。",
-      "k": "乳品在线 nir 脂肪标准化与得率 面向乳品厂的在线 nir 评估每一辆奶罐车 以闭环控制标准化脂肪 提高凝乳得率 并将奶粉水分保持在目标范围内 乳制品 牛奶 奶酪 黄油 稀奶油 酸奶 乳粉 脂肪 蛋白质"
+      "t": "乳制品加工 NIR 成分分析",
+      "s": "面向乳品厂的 NIR 和 FT-NIR 成分分析：从原奶接收到过程监测、乳粉和成品，测定脂肪、蛋白质、乳糖和总固体。",
+      "k": "乳制品加工 nir 成分分析 面向乳品厂的 nir 和 ft-nir 成分分析 从原奶接收到过程监测 乳粉和成品 测定脂肪 蛋白质 乳糖和总固体 乳制品 牛奶 奶酪 黄油 稀奶油 酸奶 乳粉 脂肪 蛋白质"
     }
   },
   "industry-chemical-pharma.html": {
     "tr": {
-      "t": "Kimya ve İlaç İçin NIR Proses Analitiği (PAT)",
-      "s": "Kimya ve ilaç tesisleri için hat içi NIR proses analitik teknolojisi (PAT): hammadde doğrulama, karışım homojenliği ve reaksiyon son noktası takibi.",
-      "k": "kimya ve i laç i çin nir proses analitiği pat kimya ve ilaç tesisleri için hat içi nir proses analitik teknolojisi pat hammadde doğrulama karışım homojenliği ve reaksiyon son noktası takibi kimya ilaç ilac farma polimer reçine hidroksil karışım"
+      "t": "İlaç ve Kimya Üretimi İçin NIR Analiz Çözümleri (PAT)",
+      "s": "İlaç ve kimya üretimi için NIR ve FT-NIR analiz çözümleri: hammadde tanımlama, karışım homojenliği, nem ve kurutma ile reaksiyon takibi (PAT).",
+      "k": "i laç ve kimya üretimi i çin nir analiz çözümleri pat i laç ve kimya üretimi için nir ve ft-nir analiz çözümleri hammadde tanımlama karışım homojenliği nem ve kurutma ile reaksiyon takibi pat kimya ilaç ilac farma polimer reçine hidroksil karışım"
     },
     "fr": {
-      "t": "NIR et analyse de procédé chimie-pharma (PAT)",
-      "s": "PAT par NIR en ligne pour la chimie et la pharmacie : vérification des matières premières, homogénéité des mélanges, fin de réaction.",
-      "k": "nir et analyse de procédé chimie-pharma pat pat par nir en ligne pour la chimie et la pharmacie vérification des matières premières homogénéité des mélanges fin de réaction chimie pharmacie pharma polymère résine"
+      "t": "NIR pour la fabrication pharmaceutique et chimique (PAT)",
+      "s": "NIR et FT-NIR pour la pharmacie et la chimie : identification des matières premières, uniformité du mélange, humidité, séchage, suivi de réaction (PAT).",
+      "k": "nir pour la fabrication pharmaceutique et chimique pat nir et ft-nir pour la pharmacie et la chimie identification des matières premières uniformité du mélange humidité séchage suivi de réaction pat chimie pharmacie pharma polymère résine"
     },
     "de": {
-      "t": "NIR für Prozessanalytik in Chemie und Pharma (PAT)",
-      "s": "Inline-NIR als Prozessanalysetechnik (PAT) für Chemie- und Pharmawerke: Rohstoffprüfung, Mischungshomogenität und Erkennung von Reaktionsendpunkten.",
-      "k": "nir für prozessanalytik in chemie und pharma pat inline-nir als prozessanalysetechnik pat für chemie- und pharmawerke rohstoffprüfung mischungshomogenität und erkennung von reaktionsendpunkten chemie pharma polymer harz"
+      "t": "NIR für Pharma- und Chemieproduktion (PAT)",
+      "s": "NIR- und FT-NIR-Lösungen für Pharma und Chemie: Rohstoffidentifizierung, Mischungsgleichmäßigkeit, Feuchte und Trocknung sowie Reaktionsüberwachung (PAT).",
+      "k": "nir für pharma- und chemieproduktion pat nir- und ft-nir-lösungen für pharma und chemie rohstoffidentifizierung mischungsgleichmäßigkeit feuchte und trocknung sowie reaktionsüberwachung pat chemie pharma polymer harz"
     },
     "es": {
-      "t": "NIR para procesos químicos y farmacéuticos (PAT)",
-      "s": "PAT con NIR en línea para plantas químicas y farmacéuticas: verificación de materias primas, homogeneidad de mezcla y fin de reacción.",
-      "k": "nir para procesos químicos y farmacéuticos pat pat con nir en línea para plantas químicas y farmacéuticas verificación de materias primas homogeneidad de mezcla y fin de reacción química farmacéutica farma polímero resina"
+      "t": "NIR para fabricación farmacéutica y química (PAT)",
+      "s": "Soluciones NIR y FT-NIR para la industria farmacéutica y química: identificación de materias primas, uniformidad de mezcla, humedad, secado y reacciones (PAT).",
+      "k": "nir para fabricación farmacéutica y química pat soluciones nir y ft-nir para la industria farmacéutica y química identificación de materias primas uniformidad de mezcla humedad secado y reacciones pat química farmacéutica farma polímero resina"
     },
     "ar": {
-      "t": "NIR لتحليلات العمليات الكيميائية والدوائية (PAT)",
-      "s": "تقنية تحليل العمليات (PAT) المضمنة بتقنية NIR للمصانع الكيميائية والدوائية: التحقق من المواد الخام وتجانس الخلطات وتحديد نقاط نهاية التفاعل.",
-      "k": "nir لتحليلات العمليات الكيميائية والدوائية pat تقنية تحليل العمليات pat المضمنة بتقنية nir للمصانع الكيميائية والدوائية التحقق من المواد الخام وتجانس الخلطات وتحديد نقاط نهاية التفاعل الكيمياء والصيدلة الأدوية البوليمر الراتنج"
+      "t": "NIR لتصنيع الأدوية والكيماويات (PAT)",
+      "s": "حلول تحليلية بتقنيتي NIR وFT-NIR لتصنيع الأدوية والكيماويات: تحديد المواد الخام، وتجانس المزيج، والرطوبة والتجفيف، ومراقبة التفاعلات (PAT).",
+      "k": "nir لتصنيع الأدوية والكيماويات pat حلول تحليلية بتقنيتي nir وft-nir لتصنيع الأدوية والكيماويات تحديد المواد الخام، وتجانس المزيج، والرطوبة والتجفيف، ومراقبة التفاعلات pat الكيمياء والصيدلة الأدوية البوليمر الراتنج"
     },
     "zh": {
-      "t": "用于化工与制药过程分析 (PAT) 的 NIR",
-      "s": "面向化工和制药工厂的在线 NIR 过程分析技术 (PAT)：原料验证、混合均匀度和反应终点监测。",
-      "k": "用于化工与制药过程分析 pat 的 nir 面向化工和制药工厂的在线 nir 过程分析技术 pat 原料验证 混合均匀度和反应终点监测 化工与制药 聚合物 树脂 羟基值 反应监测 结晶 干燥"
+      "t": "面向制药与化工生产的 NIR (PAT)",
+      "s": "面向制药和化工生产的 NIR 和 FT-NIR 分析解决方案：原材料识别、混合均匀度、水分与干燥以及反应监测 (PAT)。",
+      "k": "面向制药与化工生产的 nir pat 面向制药和化工生产的 nir 和 ft-nir 分析解决方案 原材料识别 混合均匀度 水分与干燥以及反应监测 pat 化工与制药 聚合物 树脂 羟基值 反应监测 结晶 干燥"
     }
   },
   "products.html": {
@@ -1283,7 +1283,7 @@ document.addEventListener('click', function (e) {
     var kok = (s && s.src) ? s.src.replace(/[^\/]*(\?.*)?$/, '') : '/';
     var css = document.createElement('link');
     css.rel = 'stylesheet';
-    var surum = '1.0.2'; // ASISTAN_SURUM
+    var surum = '1.0.3'; // ASISTAN_SURUM
     css.href = kok + 'assistant.css?v=' + surum;
     document.head.appendChild(css);
     var js = document.createElement('script');
@@ -2050,84 +2050,84 @@ document.addEventListener('DOMContentLoaded', () => {
             url: "index.html",
             category: "General",
             keywords: "home homepage nir ft-nir spectroscopy process analytics main welcome index",
-            snippet: "Advanced spectroscopy solutions. Next-generation inline NIR and FT-NIR analytical instruments for process control."
+            snippet: "USTECH builds inline and at-line NIR & FT-NIR analyzers, caliX chemometrics and ProChem software for real-time quality control in food, feed and chemicals."
             },
             {
             title: "About Us | USTECH Innovations",
             url: "about.html",
             category: "General",
             keywords: "about us team mission history company leaders quality",
-            snippet: "Learn about our mission, history, and the team behind our industry-leading process spectroscopy solutions."
+            snippet: "USTECH Innovations LLC, based in Durham, NC and founded in 2023, develops NIR & FT-NIR process analyzers, caliX chemometrics software and ProChem automation."
             },
             {
             title: "Contact Us & Request Quote",
             url: "contact.html",
             category: "General",
             keywords: "contact support quote sales location map address form phone email",
-            snippet: "Get in touch with USTECH. Request a custom quote, get technical support, or find our office location."
+            snippet: "Contact USTECH application specialists for a quote, technical support or partnership on NIR analyzers, chemometrics software and calibrations."
             },
             {
             title: "Frequently Asked Questions (FAQ)",
             url: "faq.html",
             category: "General",
             keywords: "faq support questions calibration service maintenance warranty help",
-            snippet: "Find answers about NIR technology, calibration models, hardware maintenance, and support services."
+            snippet: "31 answers on NIR accuracy, analyzer hardware, PLC/SCADA integration, calibration transfer, maintenance and ROI from the USTECH application team."
             },
             {
             title: "Industries Overview",
             url: "industries.html",
             category: "Industries",
             keywords: "industries overview sectors food feed dairy chemical pharma processing applications",
-            snippet: "Overview of the industrial processing sectors we serve: Food & Feed, Dairy, and Chemical & Pharma."
+            snippet: "See how inline NIR analysis supports food and feed milling, dairy processing and chemical or pharmaceutical production. Explore USTECH industry solutions."
             },
             {
             title: "Food & Feed Industry Solutions",
             url: "industry-food-feed.html",
             category: "Industries",
             keywords: "food feed grain agriculture animal feed protein moisture fat fiber starch ash",
-            snippet: "Optimize ingredient formulation and prevent raw material giveaway with real-time inline analysis."
+            snippet: "Real-time NIR analysis of protein, moisture and fat from raw material intake to finished feed. Formulate to target and document every batch with USTECH."
             },
             {
             title: "Dairy Industry Solutions",
             url: "industry-dairy.html",
             category: "Industries",
             keywords: "dairy milk cheese cream whey butter fat lactose protein solids yogurt concentration",
-            snippet: "Ensure consistent product quality and maximize process yield with inline dairy standardization."
+            snippet: "NIR and FT-NIR composition analysis for dairy plants: fat, protein, lactose and total solids from raw milk reception to in-process monitoring, milk powder and finished products."
             },
             {
             title: "Chemical & Pharmaceutical Solutions",
             url: "industry-chemical-pharma.html",
             category: "Industries",
             keywords: "chemical pharmaceutical pharma hydroxyl moisture active ingredient API reaction blend polymer",
-            snippet: "Monitor critical reactions, blend uniformity, and constituent concentration in harsh process environments."
+            snippet: "NIR and FT-NIR analytical solutions for pharmaceutical and chemical manufacturing: raw material identification, blend uniformity, moisture and drying, and reaction monitoring (PAT)."
             },
             {
             title: "Products Overview",
             url: "products.html",
             category: "Products",
             keywords: "products overview catalog devices hardware software suites calibrators",
-            snippet: "Overview of USTECH products: high-performance NIR and FT-NIR devices and process-control software solutions."
+            snippet: "Explore USTECH devices and software: inline and at-line NIR & FT-NIR analyzers, a starch damage analyzer, a lab mill, caliX chemometrics and ProChem."
             },
             {
             title: "Analytical Devices & Hardware",
             url: "products-devices.html",
             category: "Products",
             keywords: "devices hardware proline2550 proline17ec proline17ecs masterline tornado analyzer sensor probes inline at-line",
-            snippet: "Explore our rugged industrial NIR and FT-NIR spectrometer systems, fiber-optic probes, and process interfaces."
+            snippet: "Compare USTECH devices: ProLine17EC and 17ECS inline NIR, ProLine2550 FT-NIR, MasterLine17EC at-line NIR, StarchQC starch damage analyzer, Tornado+ mill."
             },
             {
             title: "Spectroscopy Software Suite",
             url: "products-software.html",
             category: "Products",
             keywords: "software prochem viewer calix chemometrics solo eigen vector model converter",
-            snippet: "Explore our calibration, process control, and real-time monitoring software suites."
+            snippet: "Build NIR calibrations with caliX AutoML chemometrics, then run them on the line with ProChem: live results, reports and PLC links."
             },
             {
             title: "caliX Spectral Intelligence System",
             url: "product-calix.html",
             category: "Products",
             keywords: "calix automl machine learning calibration classification prediction data engine",
-            snippet: "Advanced chemometric modeling software featuring automated calibration (AutoML) and data engineering."
+            snippet: "Build, validate and deploy NIR calibration models in minutes. caliX combines PLS, PCA and AutoML in an eight-module workspace for NIR, FTIR and Raman data."
             },
             /* StarchQC: HOLD_LOCAL -- kullanici karari, yayinlanana kadar arama dizininde yok (18.08.2026) */
             {
@@ -2135,7 +2135,7 @@ document.addEventListener('DOMContentLoaded', () => {
             url: "product-masterline.html",
             category: "Products",
             keywords: "USTECH MasterLine17EC grain animal feed moisture protein fat ash fiber at-line cup",
-            snippet: "Robust at-line analyzer designed for quality control of grains, meals, and finished animal feeds."
+            snippet: "MasterLine17EC benchtop NIR analyzer: fast, non-destructive at-line QC of grain, feed ingredients and forage, with a rotating sample cup and motorized lid."
             },
             /* ProLine17ES: emekli (07.09.2026), canlidan kaldirildi -> yerine 17EC ve 17ECS */
             {
@@ -2143,7 +2143,7 @@ document.addEventListener('DOMContentLoaded', () => {
             url: "product-starchqc.html",
             category: "Products",
             keywords: "StarchQC damaged starch analyzer flour mill amperometric wet milling extraction at-line nisasta",
-            snippet: "Amperometric damaged starch analyzer for flour mills: fast, accurate measurement without wet chemistry."
+            snippet: "StarchQC measures damaged starch in flour by amperometric iodine absorption in 8 minutes, reporting AI %, NDS, UCDC, AACC and Farrand units on a printer."
             },
             /* TrueLine 17EC: 10.11.2026 yayina alindi (brosure gore) */
             {
@@ -2151,28 +2151,28 @@ document.addEventListener('DOMContentLoaded', () => {
             url: "product-trueline-17ec.html",
             category: "Products",
             keywords: "TrueLine 17EC TrueLine17EC handheld portable field on-site NIR analyzer mobile app ProChem Mobile Bluetooth cloud portal feed polymer plastic recycling textile chemical",
-            snippet: "Handheld NIR analyzer for on-site measurements with the ProChem Mobile app: 908–1676 nm, 1.4 kg, Bluetooth."
+            snippet: "The USTECH TrueLine 17EC brings fast, reliable handheld NIR analysis to the field: 908–1676 nm, 1.4 kg, Bluetooth and the ProChem Mobile app with a cloud-based portal."
             },
             {
             title: "ProLine17EC NIR Analyzer",
             url: "product-proline-17ec.html",
             category: "Products",
             keywords: "ProLine17EC ProLine 17EC 17EC ProLine17ES 17ES legacy replacement inline NIR analyzer sensor InGaAs sapphire window IP65 stainless steel pipe chute conveyor moisture protein fat ash starch fiber PLC SCADA",
-            snippet: "Compact inline NIR analyzer with InGaAs array and food-grade sapphire window for continuous, real-time process control."
+            snippet: "ProLine17EC inline NIR analyzer: 908-1676 nm InGaAs array, sapphire window and IP65 316 stainless housing, with real-time results every 2 to 20 seconds."
             },
             {
             title: "ProLine17ECS Inline NIR Analyzer",
             url: "product-proline-17ecs.html",
             category: "Products",
             keywords: "ProLine17ECS ProLine 17ECS 17ECS split dual-chassis inline NIR analyzer high sensitivity probe head controller junction box InGaAs sapphire IP65 stainless steel",
-            snippet: "Split dual-chassis inline NIR analyzer built for demanding process lines that need maximum sensitivity."
+            snippet: "ProLine17ECS inline NIR analyzer with split probe and controller: 23,000:1 SNR, 2,000 spectra per sample, sapphire window and IP65 316 stainless head."
             },
             {
             title: "ProLine2550 Inline Process Analyzer",
             url: "product-proline-2550.html",
             category: "Products",
             keywords: "ProLine2550 inline process analyzer pipeline reactor liquid slurry powder FT-NIR",
-            snippet: "Inline FT-NIR process analyzer for pipes, reactors and powder streams with closed-loop PLC integration."
+            snippet: "ProLine2550 inline FT-NIR process analyzer, Essential or Advanced, for pipes, chutes and conveyors: 1,350–2,550 nm, IP65 and Ethernet TCP/IP."
             },
             /* SamplePrep: HOLD_LOCAL -- kullanici karari, yayinlanana kadar arama dizininde yok (18.08.2026) */
             {
@@ -2180,35 +2180,35 @@ document.addEventListener('DOMContentLoaded', () => {
             url: "product-tornado.html",
             category: "Products",
             keywords: "tornado mill grinder grinding water-cooled sample preparation grain feed seed laboratory",
-            snippet: "Water-cooled high-performance laboratory mill for fast, uniform grinding of grain, seed and feed samples."
+            snippet: "Tornado+ water-cooled laboratory mill with a 9,000 rpm rotor and ring sieves for fast, uniform grinding of grain, seed and feed samples before analysis."
             },
             {
             title: "ProChem Process Control Software",
             url: "product-prochem.html",
             category: "Products",
             keywords: "prochem prochem viewer plc control closed loop ethernet integration database csv",
-            snippet: "Centralized process control software integrating spectroscopy hardware directly with factory PLCs."
+            snippet: "ProChem shows USTECH analyzer results in real time, exports reports and passes results to your plant PLC over an Ethernet-based interface."
             },
             {
             title: "Knowledge Base Overview",
             url: "knowledge.html",
             category: "Knowledge",
             keywords: "knowledge base overview technology theory blogs articles whitepapers guides",
-            snippet: "Access USTECH Innovations' knowledge base: learn about spectroscopy physics and read articles and guides."
+            snippet: "Learn NIR spectroscopy from the ground up: how the technology works, the science of calibration, and referenced articles on process control and ROI."
             },
             {
             title: "NIR Technology & Theory",
             url: "knowledge-technology.html",
             category: "Knowledge",
             keywords: "technology nir ft-nir theory diode-array interferometer reflectance transmission chemometrics calibration",
-            snippet: "Learn the scientific principles behind NIR and FT-NIR spectroscopy, spectrometer design, and chemometrics."
+            snippet: "How NIR spectroscopy works, from light to prediction: the measurement path, calibration science and how caliX and ProChem work with USTECH analyzers."
             },
             {
             title: "Blogs & Application Notes",
             url: "knowledge-blogs.html",
             category: "Knowledge",
             keywords: "blog articles guides application notes papers news",
-            snippet: "Read articles and guides on NIR applications, calibration and process integration."
+            snippet: "Articles and technical papers on NIR calibration, PLS modeling, inline process control and ROI: practical reading for QC and process engineers."
             },
             {
             title: "Calibration Transfer Between NIR Spectrometers: Methods and Feasibility",

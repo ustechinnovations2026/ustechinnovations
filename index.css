@@ -8651,3 +8651,23 @@ body.ya-isik-acik { overflow: hidden; }
         font-size: 12px !important;
     }
 }
+
+/* 16.12.2026: en dar telefonlarda (<=360 px) capraz "DOWNLOAD SOFTWARE" seridi kart etiketinin son harfini ortuyordu */
+@media (max-width: 360px) {
+    .download-ribbon { width: 270px; right: -76px; top: 46px; padding: 9px 0; font-size: 0.68rem; }
+    .product-detail-info { padding-top: 9rem; }
+}
+
+/* 16.12.2026: telefonda menu acikken yuzen dugmeler (cerez, yukari-cik, asistan) menunun son maddelerini (FAQ, dil secici) ortuyordu.
+ * :has() desteklemeyen eski tarayicida kural yok sayilir (davranis eskisi gibi). */
+@media (max-width: 768px) {
+    body:has(.nav-links.active) .cookie-settings-btn,
+    body:has(.nav-links.active) .back-to-top-btn,
+    body:has(.nav-links.active) .ua { display: none !important; }
+}
+
+/* 16.12.2026: Urunler sayfasi kartlarinda fotografin ustundeki gri kucuk etiketler telefonda okunmuyordu (7 dil) */
+@media (max-width: 768px) {
+    .product-column-subtitle { color: rgba(255, 255, 255, 0.82) !important; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65); }
+    .product-column-desc { text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); }
+}

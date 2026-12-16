@@ -24,7 +24,9 @@
 .ua *, .ua *::before, .ua *::after { box-sizing: border-box; }
 /* Arapca: sitenin cerez ve yukari-cik dugmeleri saga gecer -> asistan sol altta */
 .ua.ua-rtl { right: auto; left: 20px; }
-html[dir="rtl"] body.ua-var .back-to-top-btn { bottom: 20px !important; }
+/* 16.12.2026: Arapca/RTL sayfalarda cerez ayar dugmesi de sagda; yukari-cik dugmesi 20 px'te ONUN USTUNE biniyordu (cerez ayarlarina
+   ulasilamiyordu). Artik cerez dugmesinin (48 px, 20 px altta) uzerinde. */
+html[dir="rtl"] body.ua-var .back-to-top-btn { bottom: 78px !important; }
 
 /* Yukari cik dugmesi asistanin ustune tasinir */
 body.ua-var .back-to-top-btn { bottom: 86px !important; }
@@ -202,7 +204,7 @@ html.ua-kilit .back-to-top-btn { display: none !important; }
 @media (max-width: 600px) {
     .ua { right: 12px; bottom: 14px; }
     .ua.ua-rtl { right: auto; left: 12px; }
-    html[dir="rtl"] body.ua-var .back-to-top-btn { bottom: 16px !important; }
+    html[dir="rtl"] body.ua-var .back-to-top-btn { bottom: 76px !important; }
     body.ua-var .back-to-top-btn { bottom: 76px !important; right: 16px !important; }
     .ua-baslatici { height: 48px; font-size: 0.86rem; padding-right: 16px; }
     .ua-baslatici-ikon { width: 34px; height: 34px; }
@@ -217,5 +219,14 @@ html.ua-kilit .back-to-top-btn { display: none !important; }
 @media (max-width: 360px) {
     .ua-baslatici-yazi { display: none; }
     .ua-baslatici { padding-right: 8px; }
+}
+/* 16.12.2026: telefon yatay (kisa ekran): panel tum yuksekligi kullanir, baslik kompakt; konusma alani okunur kalir */
+@media (max-height: 520px) and (min-width: 601px) {
+    .ua.ua-acik { top: 8px; bottom: 8px; }
+    .ua-acik .ua-baslatici { display: none; }
+    .ua-panel { height: 100%; }
+    .ua-bas { padding-top: 8px !important; padding-bottom: 8px !important; }
+    .ua-alt { display: none; }
+    .ua-logo { width: 30px; height: 30px; }
 }
 @media print { .ua { display: none !important; } }

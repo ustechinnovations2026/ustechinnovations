@@ -78,6 +78,7 @@
             found_faq: 'From our frequently asked questions:', found_pages: 'Related pages:',
             none: "I couldn't find a ready answer to this on our website. Shall I pass your question to our experts?",
             helped: 'Did this help? If not, I can pass your question to our experts.',
+            mobile_txt: "ProChem Mobile is the app for the TrueLine 17EC handheld analyzer. Support, privacy and account deletion information is available here (these pages are in English):",
             yes_send: 'Yes, pass it to an expert', price: 'Prices depend on the application and instrument configuration, so they are not listed on our website. I can pass your quote request to our experts:', intent: 'I can take you to the right place for this:', fwd: 'Pass my question to an expert', to_expert: 'Ask an expert', menu: 'Main menu', skip: 'Skip',
             restart: 'New conversation', close: 'Close', input: 'Type your question…', send_aria: 'Send',
             foot: 'Answers are based on the information on our website.',
@@ -123,6 +124,7 @@
             found_faq: 'Sık sorulan sorulardan:', found_pages: 'İlgili sayfalar:',
             none: 'Bu konuda sitemizde hazır bir yanıt bulamadım. Sorunuzu uzmanlarımıza iletmemi ister misiniz?',
             helped: 'Bu bilgiler işinize yaradı mı? Yaramadıysa sorunuzu uzmanlarımıza iletebilirim.',
+            mobile_txt: "ProChem Mobile, TrueLine 17EC el tipi analizörünün uygulamasıdır. Destek, gizlilik ve hesap silme bilgilerine buradan ulaşabilirsiniz (bu sayfalar İngilizcedir):",
             yes_send: 'Evet, uzmana ilet', price: 'Fiyatlar uygulamaya ve cihaz yapılandırmasına göre belirlendiği için sitemizde yer almıyor. Teklif talebinizi uzmanlarımıza iletebilirim:', intent: 'Bu konuda sizi doğru yere yönlendirebilirim:', fwd: 'Sorumu uzmana ilet', to_expert: 'Uzmana sorun', menu: 'Ana menü', skip: 'Atla',
             restart: 'Yeni konuşma', close: 'Kapat', input: 'Sorunuzu yazın…', send_aria: 'Gönder',
             foot: 'Yanıtlar sitemizdeki bilgilere dayanır.',
@@ -168,6 +170,7 @@
             found_faq: 'Dans nos questions fréquentes :', found_pages: 'Pages associées :',
             none: 'Je n’ai pas trouvé de réponse toute faite sur notre site. Voulez-vous que je transmette votre question à nos experts ?',
             helped: 'Ces informations vous ont-elles été utiles ? Sinon, je peux transmettre votre question à nos experts.',
+            mobile_txt: "ProChem Mobile est l’application de l’analyseur portable TrueLine 17EC. Vous trouverez ici les informations sur le support, la confidentialité et la suppression de compte (ces pages sont en anglais) :",
             yes_send: 'Oui, transmettre à un expert', price: 'Les prix dépendent de l’application et de la configuration de l’appareil ; ils ne figurent donc pas sur notre site. Je peux transmettre votre demande de devis à nos experts :', intent: 'Je peux vous orienter vers la bonne démarche :', fwd: 'Transmettre ma question à un expert', to_expert: 'Demander à un expert', menu: 'Menu principal', skip: 'Passer',
             restart: 'Nouvelle conversation', close: 'Fermer', input: 'Saisissez votre question…', send_aria: 'Envoyer',
             foot: 'Les réponses reposent sur les informations de notre site.',
@@ -213,6 +216,7 @@
             found_faq: 'Aus unseren häufigen Fragen:', found_pages: 'Passende Seiten:',
             none: 'Dazu habe ich auf unserer Website keine fertige Antwort gefunden. Soll ich Ihre Frage an unsere Experten weiterleiten?',
             helped: 'Hat Ihnen das geholfen? Falls nicht, leite ich Ihre Frage gern an unsere Experten weiter.',
+            mobile_txt: "ProChem Mobile ist die App für den Handanalysator TrueLine 17EC. Informationen zu Support, Datenschutz und Kontolöschung finden Sie hier (diese Seiten sind auf Englisch):",
             yes_send: 'Ja, an einen Experten weiterleiten', price: 'Die Preise hängen von der Anwendung und der Gerätekonfiguration ab und werden daher nicht auf unserer Website genannt. Ich kann Ihre Angebotsanfrage an unsere Experten weiterleiten:', intent: 'Dafür kann ich Sie an die richtige Stelle weiterleiten:', fwd: 'Frage an einen Experten weiterleiten', to_expert: 'Einen Experten fragen', menu: 'Hauptmenü', skip: 'Überspringen',
             restart: 'Neues Gespräch', close: 'Schließen', input: 'Ihre Frage eingeben…', send_aria: 'Senden',
             foot: 'Die Antworten beruhen auf den Informationen unserer Website.',
@@ -258,6 +262,7 @@
             found_faq: 'De nuestras preguntas frecuentes:', found_pages: 'Páginas relacionadas:',
             none: 'No he encontrado una respuesta en nuestro sitio. ¿Quiere que envíe su pregunta a nuestros expertos?',
             helped: '¿Le ha resultado útil? Si no, puedo enviar su pregunta a nuestros expertos.',
+            mobile_txt: "ProChem Mobile es la aplicación del analizador portátil TrueLine 17EC. Aquí encontrará información sobre soporte, privacidad y eliminación de cuenta (estas páginas están en inglés):",
             yes_send: 'Sí, enviar a un experto', price: 'Los precios dependen de la aplicación y de la configuración del equipo, por lo que no figuran en nuestro sitio. Puedo enviar su solicitud de presupuesto a nuestros expertos:', intent: 'Puedo orientarle hacia la opción adecuada:', fwd: 'Enviar mi pregunta a un experto', to_expert: 'Preguntar a un experto', menu: 'Menú principal', skip: 'Omitir',
             restart: 'Nueva conversación', close: 'Cerrar', input: 'Escriba su pregunta…', send_aria: 'Enviar',
             foot: 'Las respuestas se basan en la información de nuestro sitio.',
@@ -303,6 +308,7 @@
             found_faq: 'من أسئلتنا الشائعة:', found_pages: 'صفحات ذات صلة:',
             none: 'لم أجد إجابة جاهزة لهذا في موقعنا. هل تريد أن أرسل سؤالك إلى خبرائنا؟',
             helped: 'هل كانت هذه المعلومات مفيدة؟ إن لم تكن كذلك، يمكنني إرسال سؤالك إلى خبرائنا.',
+            mobile_txt: "ProChem Mobile هو تطبيق المحلل المحمول TrueLine 17EC. تجد هنا معلومات الدعم والخصوصية وحذف الحساب (هذه الصفحات باللغة الإنجليزية):",
             yes_send: 'نعم، أرسله إلى خبير', price: 'تعتمد الأسعار على التطبيق وتكوين الجهاز، لذلك لا تُنشر على موقعنا. يمكنني إرسال طلب عرض السعر إلى خبرائنا:', intent: 'يمكنني توجيهك إلى الخيار المناسب:', fwd: 'أرسل سؤالي إلى خبير', to_expert: 'اسأل خبيراً', menu: 'القائمة الرئيسية', skip: 'تخطٍّ',
             restart: 'محادثة جديدة', close: 'إغلاق', input: 'اكتب سؤالك…', send_aria: 'إرسال',
             foot: 'تستند الإجابات إلى المعلومات المنشورة في موقعنا.',
@@ -348,6 +354,7 @@
             found_faq: '来自常见问题：', found_pages: '相关页面：',
             none: '我没有在网站上找到现成的答案。需要我把您的问题转交给我们的专家吗？',
             helped: '这些信息对您有帮助吗？如果没有，我可以把您的问题转交给我们的专家。',
+            mobile_txt: "ProChem Mobile 是 TrueLine 17EC 手持式分析仪的配套应用。支持、隐私和账户删除信息见下方（这些页面为英文）：",
             yes_send: '好的，转交专家', price: '价格取决于具体应用和仪器配置，因此未在网站上列出。我可以将您的报价请求转交给我们的专家：', intent: '我可以为您引导到合适的选项：', fwd: '把我的问题转交专家', to_expert: '咨询专家', menu: '主菜单', skip: '跳过',
             restart: '新对话', close: '关闭', input: '请输入您的问题…', send_aria: '发送',
             foot: '回答基于我们网站上的信息。',
@@ -367,7 +374,7 @@
     /* ------------------------------------------------------------------ */
     var URUNLER = {
         p17ec: { ad: 'ProLine17EC', sayfa: 'product-proline-17ec.html', form: 'ProLine 17EC',
-            en: 'Inline NIR analyzer: 950-1650 nm InGaAs array, sapphire window and IP65 316 stainless housing, with real-time results every 2 to 20 seconds.' },
+            en: 'Inline NIR analyzer: 908–1676 nm InGaAs array, sapphire window and IP65 316 stainless housing, with real-time results every 2 to 20 seconds.' },
         p17ecs: { ad: 'ProLine17ECS', sayfa: 'product-proline-17ecs.html', form: 'ProLine 17ECS',
             en: 'Inline NIR analyzer with split probe and controller: 23,000:1 SNR, 2,000 spectra per sample, sapphire window and IP65 316 stainless head.' },
         p2550: { ad: 'ProLine2550', sayfa: 'product-proline-2550.html', form: 'ProLine 2550',
@@ -833,16 +840,23 @@
     /* Esleme: Latin kelimeler alan kelimelerinin BASINDAN eslesir (nem -> nemi, nem olcumu;
        ama "hava" -> "havalandirma" gibi ic eslesme yok sayilmaz, kapsam kurali eler).
        Sorudaki kelimelerin en az yarisi bulunmazsa sonuc 0. */
+    // 16.12.2026: sik sorularda ayni anlama gelen birkac kelime (sure/time, sertifika/certified); yalniz eslesme icin, sorgu kelime sayisini degistirmez
+    var ESANLAM = { time: ['long', 'duration', 'seconds'], duration: ['long', 'seconds'], certificate: ['certified', 'certification'], certificates: ['certified', 'certification'],
+        sure: ['surer', 'suresi'], suresi: ['surer', 'sure'], sertifika: ['sertifikali', 'sertifikasi'], sertifikasi: ['sertifikali', 'sertifika'] };
     function puan(parcalar, alanlar) {
         if (!parcalar.length) return 0;
         var toplam = 0, eslesen = 0;
         parcalar.forEach(function (w) {
             var cjk = /[一-鿿]/.test(w), bulundu = false;
+            var adaylar = [w].concat(ESANLAM[w] || []);
             alanlar.forEach(function (a) {
                 if (!a.m) return;
                 if (!a.k) a.k = kelimeler(a.m);
                 var var_ = cjk ? a.m.indexOf(w) >= 0
-                    : a.k.some(function (k) { return k === w || (w.length >= 3 && k.indexOf(w) === 0) || (k.length >= 4 && w.indexOf(k) === 0 && w.length - k.length <= 3); });
+                    : a.k.some(function (k) { return adaylar.some(function (x) {
+                        // 16.12.2026: ayni kokten uzun kelimeler (sertifikasi/sertifikali, baglarim/baglanir) de eslesir
+                        return k === x || (x.length >= 3 && k.indexOf(x) === 0) || (k.length >= 4 && x.indexOf(k) === 0 && x.length - k.length <= 3) ||
+                            (x.length >= 7 && k.length >= 7 && x.slice(0, 5) === k.slice(0, 5)); }); });
                 if (var_) { toplam += a.w * (w.length > 4 ? 1.5 : 1); bulundu = true; }
             });
             if (bulundu) eslesen++;
@@ -857,6 +871,18 @@
        geciyorsa o urun on secili gelir. */
     var NIYET_TEKLIF = /(fiyat|ucret|teklif|kac para|price|pricing|cost|quote|quotation|prix|tarif|devis|preis|angebot|kosten|precio|presupuesto|cotizacion|how much|was kostet|wie viel kostet|combien|cuanto cuesta|cuanto vale|سعر|اسعار|عرض سعر|价格|报价|多少钱)/;
     var NIYET_DESTEK = /(ariza|bozuk|bozul|hata|calismiyor|servis|tamir|destek|support|repair|broken|error|not working|fault|panne|reparation|assistance|defekt|reparatur|fehler|averia|reparacion|soporte|عطل|اصلاح|دعم|故障|维修|支持|坏了|损坏)/;
+    /* 16.12.2026: yeni niyetler. ProChem Mobile (destek / gizlilik / hesap silme sayfalari yalniz Ingilizce), yazilim indirme, cihaz acilmiyor. */
+    var NIYET_MOBIL = /(prochem ?mobile|mobile app|mobil uygulama|application mobile|mobile anwendung|aplicacion movil|تطبيق|移动应用|手机应用|delete (my )?account|account deletion|hesab\w* (sil|kapat)|supprimer.{0,20}compte|konto l.schen|eliminar.{0,20}cuenta|حذف الحساب|删除账)/;
+    var NIYET_INDIR = /(download|installer|setup file|software update|indir(?!im)|yazilim.{0,14}(yukle|kur)|telecharg|herunterlad|descarg|تنزيل|تحميل|下载)/;
+    var NIYET_ACILMIYOR = /(turn(s|ing)? on|power(s|ing)? on|start(s|ing)? up|(does|do|did|is|are|was|has)(n.?t| not) (work|start|turn|respond|power|boot)|won.?t (start|turn|boot|work)|no power|not respond|acilmiyor|calismiyor|ne fonctionne pas|ne demarre pas|funktioniert nicht|startet nicht|no funciona|no enciende|لا يعمل|不工作|无法开机|打不开)/;
+    function mobilBilgi() {
+        bot(t('mobile_txt'), { k: [
+            { t: 'ProChem Mobile Support', u: BASE + 'prochem-mobile-support.html', d: 'Contact, access, Bluetooth connection and account questions for the ProChem Mobile app.' },
+            { t: 'ProChem Mobile Privacy Policy', u: BASE + 'prochem-mobile-privacy.html', d: 'How the app processes information: data collected, device permissions, storage and account deletion.' },
+            { t: 'Delete Your ProChem Mobile Account', u: BASE + 'prochem-mobile-delete-account.html', d: 'How to request deletion of your account, in the app or by email.' }
+        ] });
+        secenekler([uzmanSecenegi(), menuSecenegi()]);
+    }
     function urunBul(n) {
         // uzun ad once: "proline17ecs" icinde "proline17ec" de gecer
         var bitisik = n.replace(/\s+/g, '');
@@ -869,7 +895,8 @@
     function niyetSecenekleri(x, bas) {
         var n = normal(x), liste = [], urun = urunBul(n);
         if (NIYET_TEKLIF.test(n)) liste.push({ t: t('m_quote'), f: function () { teklifAkisi(urun || undefined, bas); } });
-        if (NIYET_DESTEK.test(n)) liste.push({ t: t('m_support'), f: function () { destekAkisi(bas); } });
+        if (NIYET_DESTEK.test(n) || NIYET_ACILMIYOR.test(n)) liste.push({ t: t('m_support'), f: function () { destekAkisi(bas); } });
+        if (NIYET_INDIR.test(n)) liste.push({ t: t('m_software'), f: function () { yazilim(); } });
         return liste;
     }
 
@@ -879,6 +906,9 @@
         var niyet = niyetSecenekleri(x, bas);
         // Fiyat sitede yazmiyor: aramada zayif eslesmeler ("kac" -> "kacinir") yerine dogrudan teklif yolu
         if (NIYET_TEKLIF.test(normal(x))) { bot(t('price')); secenekler(niyet.concat([menuSecenegi()])); return; }
+        if (NIYET_MOBIL.test(normal(x))) { mobilBilgi(); return; }
+        // "cihaz acilmiyor / does not turn on": belirsiz SSS eslesmeleri yerine dogrudan destek yolu
+        if (NIYET_ACILMIYOR.test(normal(x))) { bot(t('intent')); secenekler(niyet.concat([uzmanSecenegi(), menuSecenegi()])); return; }
         var benim = nesil;
         sssYukle(function (liste) {
             if (benim !== nesil) return;   // bu arada baska bir akis baslatildi
@@ -891,14 +921,14 @@
             if (LANG === 'en') {
                 (window.__ustechSearchDb || []).forEach(function (r) {
                     if (!IZINLI_SAYFALAR.test(r.url)) return;
-                    sayfalar.push({ url: r.url, t: r.title, s: r.snippet, p: puan(p, [{ m: normal(r.title), w: 3 }, { m: normal(r.keywords), w: 2 }, { m: normal(r.snippet), w: 1 }]) });
+                    sayfalar.push({ url: r.url, t: r.title, s: r.snippet, p: puan(p, [{ m: normal(r.title), w: 3 }, { m: normal(r.keywords), w: 2 }, { m: normal(r.snippet), w: 1 }]) * (r.url.indexOf('blog-') === 0 ? 1 : 1.6) });
                 });
             } else {
                 var d = dizin();
                 Object.keys(d).forEach(function (u) {
                     if (!IZINLI_SAYFALAR.test(u) || !d[u][LANG]) return;
                     var r = d[u][LANG];
-                    sayfalar.push({ url: u, t: r.t, s: r.s, p: puan(p, [{ m: normal(r.t), w: 3 }, { m: normal(r.k), w: 2 }, { m: normal(r.s), w: 1 }]) });
+                    sayfalar.push({ url: u, t: r.t, s: r.s, p: puan(p, [{ m: normal(r.t), w: 3 }, { m: normal(r.k), w: 2 }, { m: normal(r.s), w: 1 }]) * (u.indexOf('blog-') === 0 ? 1 : 1.6) });
                 });
             }
             var gorulen = {};
