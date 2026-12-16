@@ -412,6 +412,7 @@ var TRANSLATED_PAGES = {};
  'blog-mems-durability-industrial.html',
  'blog-milk-adulteration-receiving.html',
  'blog-milk-powder-analysis.html',
+ 'blog-whey-protein-infant-powders.html',
  'blog-moisture-milk-powder.html',
  'blog-msc-snv-preprocessing.html',
  'blog-nir-vs-ftnir.html',
@@ -2301,6 +2302,13 @@ document.addEventListener('DOMContentLoaded', () => {
             snippet: "Industrial automation guide outlining OPC UA tag mappings to feed spectrometer outputs into closed-loop control systems."
             },
             {
+            title: "NIR for Protein, Fat and Moisture in Whey Protein and Infant Formula",
+            url: "blog-whey-protein-infant-powders.html",
+            category: "Knowledge",
+            keywords: "nir for protein fat and moisture in whey protein and infant formula how whey protein concentrates and infant formula powders are specified which iso idf methods define protein fat and moisture and what nir studies show",
+            snippet: "How whey protein concentrates and infant formula powders are specified, which ISO/IDF methods define protein, fat and moisture, and what NIR studies show."
+            },
+            {
             title: "Moisture and Protein Analysis in Milk Powder by NIR Spectroscopy",
             url: "blog-milk-powder-analysis.html",
             category: "Knowledge",
@@ -3566,6 +3574,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Master blog database
         const BLOG_POSTS = [
+            {
+            url: "blog-whey-protein-infant-powders.html",
+            title: "NIR for Protein, Fat and Moisture in Whey Protein and Infant Formula",
+            image: "images/blog-whey-protein-infant-powders.webp",
+            industry: "dairy",
+            type: "ARTICLE",
+            snippet: "Why protein, fat and moisture are tightly specified in whey protein concentrates and infant formula powders, which reference methods define them, and what published NIR studies show."
+            },
             {
             url: "blog-plastic-recycling-polymer-id.html",
             title: "NIR Polymer Identification in Plastic Recycling and Sorting",
