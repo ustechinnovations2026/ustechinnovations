@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="Contact USTECH application specialists for a quote, technical support or partnership on NIR analyzers, chemometrics software and calibrations.">
 <title>Contact Us: NIR Analyzer Quotes & Support | USTECH</title>
-<link rel="stylesheet" href="index.css?v=1.2.3">
+<link rel="stylesheet" href="index.css?v=1.2.4">
 <!-- Organization + WebSite Schema -->
 <script type="application/ld+json">
 {
@@ -212,15 +212,15 @@
 <input type="hidden" id="form-type" name="inquiry_type" value="sales">
 <div class="form-group">
 <label for="form-name">Full Name</label>
-<input type="text" id="form-name" name="name" class="form-input" placeholder="Jane Smith" required>
+<input type="text" id="form-name" name="name" autocomplete="name" class="form-input" placeholder="Jane Smith" required>
 </div>
 <div class="form-group">
 <label for="form-email">Work Email</label>
-<input type="email" id="form-email" name="email" class="form-input" placeholder="jane@company.com" required>
+<input type="email" id="form-email" name="email" autocomplete="email" class="form-input" placeholder="jane@company.com" required>
 </div>
 <div class="form-group">
 <label for="form-company">Company Name</label>
-<input type="text" id="form-company" name="company" class="form-input" placeholder="Acme Processing" required>
+<input type="text" id="form-company" name="company" autocomplete="organization" class="form-input" placeholder="Acme Processing" required>
 </div>
 <!-- Sales Only Fields -->
 <div class="form-group sales-field">
@@ -560,7 +560,7 @@ Follow us on LinkedIn
             <p>Designed for scientific and industrial precision.</p>
         </div>
     </footer>
-<script src="app.js?v=1.0.33"></script>
+<script src="app.js?v=1.0.34"></script>
 <script>
 // Contact Page ROI Calculator (mirrors homepage logic with c- prefixed IDs)
 (function() {

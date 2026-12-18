@@ -79,6 +79,7 @@
             none: "I couldn't find a ready answer to this on our website. Shall I pass your question to our experts?",
             helped: 'Did this help? If not, I can pass your question to our experts.',
             mobile_txt: "ProChem Mobile is the app for the TrueLine 17EC handheld analyzer. Support, privacy and account deletion information is available here (these pages are in English):",
+            improve: "Send my question to help improve the assistant", improve_thanks: "Thank you! Your question was sent to our team, without your contact details, so we can improve the answers.", sec_where: "Where would you measure?", sec_hand: "Handheld measurement on site", sec_lab: "Laboratory or at-line analysis", sec_lab_expert: "For laboratory or at-line measurement in this industry, our experts will recommend the right model for your samples:", sec_hand_dairy: "TrueLine 17EC is used for rapid spot checks, for example of finished milk powder.", sec_hand_chem: "TrueLine 17EC is used for raw material identification, together with caliX calibration models.",
             yes_send: 'Yes, pass it to an expert', price: 'Prices depend on the application and instrument configuration, so they are not listed on our website. I can pass your quote request to our experts:', intent: 'I can take you to the right place for this:', fwd: 'Pass my question to an expert', to_expert: 'Ask an expert', menu: 'Main menu', skip: 'Skip',
             restart: 'New conversation', close: 'Close', input: 'Type your question…', send_aria: 'Send',
             foot: 'Answers are based on the information on our website.',
@@ -125,6 +126,7 @@
             none: 'Bu konuda sitemizde hazır bir yanıt bulamadım. Sorunuzu uzmanlarımıza iletmemi ister misiniz?',
             helped: 'Bu bilgiler işinize yaradı mı? Yaramadıysa sorunuzu uzmanlarımıza iletebilirim.',
             mobile_txt: "ProChem Mobile, TrueLine 17EC el tipi analizörünün uygulamasıdır. Destek, gizlilik ve hesap silme bilgilerine buradan ulaşabilirsiniz (bu sayfalar İngilizcedir):",
+            improve: "Sorumu asistanı geliştirmek için gönder", improve_thanks: "Teşekkürler! Sorunuz, yanıtlarımızı geliştirebilmemiz için iletişim bilgileriniz olmadan ekibimize iletildi.", sec_where: "Ölçümü nerede yapardınız?", sec_hand: "Sahada el tipi ölçüm", sec_lab: "Laboratuvarda veya hat başında analiz", sec_lab_expert: "Bu sektörde laboratuvar veya hat kenarı ölçüm için uzmanlarımız numuneleriniz için doğru modeli önerecektir:", sec_hand_dairy: "TrueLine 17EC, örneğin hazır süt tozunun hızlı kontrollerinde kullanılır.", sec_hand_chem: "TrueLine 17EC, caliX kalibrasyon modelleriyle birlikte hammadde tanımlamada kullanılır.",
             yes_send: 'Evet, uzmana ilet', price: 'Fiyatlar uygulamaya ve cihaz yapılandırmasına göre belirlendiği için sitemizde yer almıyor. Teklif talebinizi uzmanlarımıza iletebilirim:', intent: 'Bu konuda sizi doğru yere yönlendirebilirim:', fwd: 'Sorumu uzmana ilet', to_expert: 'Uzmana sorun', menu: 'Ana menü', skip: 'Atla',
             restart: 'Yeni konuşma', close: 'Kapat', input: 'Sorunuzu yazın…', send_aria: 'Gönder',
             foot: 'Yanıtlar sitemizdeki bilgilere dayanır.',
@@ -171,6 +173,7 @@
             none: 'Je n’ai pas trouvé de réponse toute faite sur notre site. Voulez-vous que je transmette votre question à nos experts ?',
             helped: 'Ces informations vous ont-elles été utiles ? Sinon, je peux transmettre votre question à nos experts.',
             mobile_txt: "ProChem Mobile est l’application de l’analyseur portable TrueLine 17EC. Vous trouverez ici les informations sur le support, la confidentialité et la suppression de compte (ces pages sont en anglais) :",
+            improve: "Envoyer ma question pour aider à améliorer l’assistant", improve_thanks: "Merci ! Votre question a été transmise à notre équipe, sans vos coordonnées, afin que nous puissions améliorer les réponses.", sec_where: "Où effectueriez-vous la mesure ?", sec_hand: "Mesure portable sur site", sec_lab: "Analyse en laboratoire ou à proximité de la ligne (at-line)", sec_lab_expert: "Pour la mesure en laboratoire ou at-line dans ce secteur, nos experts vous recommanderont le modèle adapté à vos échantillons :", sec_hand_dairy: "Le TrueLine 17EC sert aux contrôles ponctuels rapides, par exemple du lait en poudre fini.", sec_hand_chem: "Le TrueLine 17EC sert à l’identification des matières premières, avec les modèles d’étalonnage caliX.",
             yes_send: 'Oui, transmettre à un expert', price: 'Les prix dépendent de l’application et de la configuration de l’appareil ; ils ne figurent donc pas sur notre site. Je peux transmettre votre demande de devis à nos experts :', intent: 'Je peux vous orienter vers la bonne démarche :', fwd: 'Transmettre ma question à un expert', to_expert: 'Demander à un expert', menu: 'Menu principal', skip: 'Passer',
             restart: 'Nouvelle conversation', close: 'Fermer', input: 'Saisissez votre question…', send_aria: 'Envoyer',
             foot: 'Les réponses reposent sur les informations de notre site.',
@@ -217,6 +220,7 @@
             none: 'Dazu habe ich auf unserer Website keine fertige Antwort gefunden. Soll ich Ihre Frage an unsere Experten weiterleiten?',
             helped: 'Hat Ihnen das geholfen? Falls nicht, leite ich Ihre Frage gern an unsere Experten weiter.',
             mobile_txt: "ProChem Mobile ist die App für den Handanalysator TrueLine 17EC. Informationen zu Support, Datenschutz und Kontolöschung finden Sie hier (diese Seiten sind auf Englisch):",
+            improve: "Meine Frage senden, um den Assistenten zu verbessern", improve_thanks: "Vielen Dank! Ihre Frage wurde ohne Ihre Kontaktdaten an unser Team gesendet, damit wir die Antworten verbessern können.", sec_where: "Wo würden Sie messen?", sec_hand: "Mobile Messung vor Ort mit dem Handgerät", sec_lab: "Labor- oder At-line-Analyse", sec_lab_expert: "Für die Labor- oder At-line-Messung in dieser Branche empfehlen Ihnen unsere Experten das passende Modell für Ihre Proben:", sec_hand_dairy: "Der TrueLine 17EC wird für schnelle Stichprobenkontrollen eingesetzt, zum Beispiel von fertigem Milchpulver.", sec_hand_chem: "Der TrueLine 17EC wird zur Identifizierung von Rohstoffen zusammen mit caliX-Kalibrationsmodellen eingesetzt.",
             yes_send: 'Ja, an einen Experten weiterleiten', price: 'Die Preise hängen von der Anwendung und der Gerätekonfiguration ab und werden daher nicht auf unserer Website genannt. Ich kann Ihre Angebotsanfrage an unsere Experten weiterleiten:', intent: 'Dafür kann ich Sie an die richtige Stelle weiterleiten:', fwd: 'Frage an einen Experten weiterleiten', to_expert: 'Einen Experten fragen', menu: 'Hauptmenü', skip: 'Überspringen',
             restart: 'Neues Gespräch', close: 'Schließen', input: 'Ihre Frage eingeben…', send_aria: 'Senden',
             foot: 'Die Antworten beruhen auf den Informationen unserer Website.',
@@ -263,6 +267,7 @@
             none: 'No he encontrado una respuesta en nuestro sitio. ¿Quiere que envíe su pregunta a nuestros expertos?',
             helped: '¿Le ha resultado útil? Si no, puedo enviar su pregunta a nuestros expertos.',
             mobile_txt: "ProChem Mobile es la aplicación del analizador portátil TrueLine 17EC. Aquí encontrará información sobre soporte, privacidad y eliminación de cuenta (estas páginas están en inglés):",
+            improve: "Enviar mi pregunta para ayudar a mejorar el asistente", improve_thanks: "¡Gracias! Su pregunta se ha enviado a nuestro equipo, sin sus datos de contacto, para que podamos mejorar las respuestas.", sec_where: "¿Dónde realizaría la medición?", sec_hand: "Medición portátil in situ", sec_lab: "Análisis en laboratorio o at-line", sec_lab_expert: "Para la medición en laboratorio o at-line en este sector, nuestros expertos le recomendarán el modelo adecuado para sus muestras:", sec_hand_dairy: "El TrueLine 17EC se utiliza para controles puntuales rápidos, por ejemplo de leche en polvo terminada.", sec_hand_chem: "El TrueLine 17EC se utiliza para la identificación de materias primas, junto con los modelos de calibración caliX.",
             yes_send: 'Sí, enviar a un experto', price: 'Los precios dependen de la aplicación y de la configuración del equipo, por lo que no figuran en nuestro sitio. Puedo enviar su solicitud de presupuesto a nuestros expertos:', intent: 'Puedo orientarle hacia la opción adecuada:', fwd: 'Enviar mi pregunta a un experto', to_expert: 'Preguntar a un experto', menu: 'Menú principal', skip: 'Omitir',
             restart: 'Nueva conversación', close: 'Cerrar', input: 'Escriba su pregunta…', send_aria: 'Enviar',
             foot: 'Las respuestas se basan en la información de nuestro sitio.',
@@ -309,6 +314,7 @@
             none: 'لم أجد إجابة جاهزة لهذا في موقعنا. هل تريد أن أرسل سؤالك إلى خبرائنا؟',
             helped: 'هل كانت هذه المعلومات مفيدة؟ إن لم تكن كذلك، يمكنني إرسال سؤالك إلى خبرائنا.',
             mobile_txt: "ProChem Mobile هو تطبيق المحلل المحمول TrueLine 17EC. تجد هنا معلومات الدعم والخصوصية وحذف الحساب (هذه الصفحات باللغة الإنجليزية):",
+            improve: "أرسل سؤالي للمساعدة في تحسين المساعد", improve_thanks: "شكراً لك! تم إرسال سؤالك إلى فريقنا دون بيانات التواصل الخاصة بك، لنتمكن من تحسين الإجابات.", sec_where: "أين تريد إجراء القياس؟", sec_hand: "قياس ميداني بجهاز محمول باليد", sec_lab: "تحليل في المختبر أو بجوار خط الإنتاج (at-line)", sec_lab_expert: "للقياس في المختبر أو بجوار خط الإنتاج (at-line) في هذا القطاع، سيوصي خبراؤنا بالطراز المناسب لعيناتك:", sec_hand_dairy: "يُستخدم TrueLine 17EC لإجراء فحوصات سريعة موضعية، مثل فحص مسحوق الحليب الجاهز.", sec_hand_chem: "يُستخدم TrueLine 17EC لتحديد هوية المواد الخام، مع نماذج المعايرة caliX.",
             yes_send: 'نعم، أرسله إلى خبير', price: 'تعتمد الأسعار على التطبيق وتكوين الجهاز، لذلك لا تُنشر على موقعنا. يمكنني إرسال طلب عرض السعر إلى خبرائنا:', intent: 'يمكنني توجيهك إلى الخيار المناسب:', fwd: 'أرسل سؤالي إلى خبير', to_expert: 'اسأل خبيراً', menu: 'القائمة الرئيسية', skip: 'تخطٍّ',
             restart: 'محادثة جديدة', close: 'إغلاق', input: 'اكتب سؤالك…', send_aria: 'إرسال',
             foot: 'تستند الإجابات إلى المعلومات المنشورة في موقعنا.',
@@ -355,6 +361,7 @@
             none: '我没有在网站上找到现成的答案。需要我把您的问题转交给我们的专家吗？',
             helped: '这些信息对您有帮助吗？如果没有，我可以把您的问题转交给我们的专家。',
             mobile_txt: "ProChem Mobile 是 TrueLine 17EC 手持式分析仪的配套应用。支持、隐私和账户删除信息见下方（这些页面为英文）：",
+            improve: "发送我的问题，帮助改进助手", improve_thanks: "谢谢！您的问题已发送给我们的团队（不含您的联系方式），以便我们改进回答。", sec_where: "您打算在哪里测量？", sec_hand: "现场手持式测量", sec_lab: "实验室或线旁（at-line）分析", sec_lab_expert: "对于该行业的实验室或线旁（at-line）测量，我们的专家将为您的样品推荐合适的型号：", sec_hand_dairy: "TrueLine 17EC 用于快速抽检，例如成品奶粉的检测。", sec_hand_chem: "TrueLine 17EC 与 caliX 校准模型配合，用于原料鉴别。",
             yes_send: '好的，转交专家', price: '价格取决于具体应用和仪器配置，因此未在网站上列出。我可以将您的报价请求转交给我们的专家：', intent: '我可以为您引导到合适的选项：', fwd: '把我的问题转交专家', to_expert: '咨询专家', menu: '主菜单', skip: '跳过',
             restart: '新对话', close: '关闭', input: '请输入您的问题…', send_aria: '发送',
             foot: '回答基于我们网站上的信息。',
@@ -597,6 +604,33 @@
     function asagi() { var g = logEl.parentNode; g.scrollTop = g.scrollHeight; }
 
     /* Mesaj modeli: { w: 'b'|'u', x: metin, k: [ {t, u, d} kart/baglanti ], f: [{q,a}] } */
+    /* 18.12.2026: cevaplanamayan soruyu, ziyaretci ISTERSE, asistani gelistirmek icin ekibe gonderir. Iletisim bilgisi yok: yalniz soru metni,
+       sayfa dili ve adresi. Kisisel veri sizmasin diye e-posta, baglanti ve telefon/uzun rakam dizileri silinir. Oturum basina en fazla 5 soru. */
+    function soruTemizle(x) {
+        return (x || '').replace(/[^\s@]+@[^\s@]+\.[^\s@]+/g, '[e-mail removed]').replace(/https?:\/\/\S+/g, '[link removed]')
+            .replace(/\+?\d[\d\s().-]{6,}\d/g, '[number removed]').trim().slice(0, 300);
+    }
+    function soruGonder(x) {
+        var hak = 0;
+        try { hak = parseInt(sessionStorage.getItem(DEPO + '_geri') || '0', 10) || 0; } catch (e) {}
+        if (hak >= 5) { bot(t('improve_thanks')); secenekler([uzmanSecenegi(), menuSecenegi()]); return; }
+        try { sessionStorage.setItem(DEPO + '_geri', String(hak + 1)); } catch (e) {}
+        var govde = { access_key: WEB3FORMS_KEY, subject: 'USTECH Assistant – question for improvement (' + LANG + ')', from_name: 'USTECH Website Assistant',
+            inquiry_type: 'assistant-improve', botcheck: '',
+            message: 'Language: ' + LANG + '\nPage: ' + location.pathname + '\nQuestion: ' + soruTemizle(x) };
+        function bitir(ok) {
+            if (ok) { bot(t('improve_thanks')); secenekler([uzmanSecenegi(), menuSecenegi()]); }
+            else { bot(t('fail')); secenekler([uzmanSecenegi(), menuSecenegi()]); }
+        }
+        if (!GERCEK_GONDER) { if (window.console) console.info('[USTECH Asistan] yerel deneme, gonderilmedi:', govde); return bitir(true); }
+        var bitti = false, iptal = (typeof AbortController === 'function') ? new AbortController() : null;
+        var zaman = setTimeout(function () { if (iptal) iptal.abort(); if (!bitti) { bitti = true; bitir(false); } }, 15000);
+        fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(govde), signal: iptal ? iptal.signal : undefined })
+            .then(function (r) { return r.json().then(function (j) { return r.status === 200 && j && j.success !== false; }); })
+            .then(function (ok) { if (!bitti) { bitti = true; clearTimeout(zaman); bitir(!!ok); } })
+            .catch(function () { if (!bitti) { bitti = true; clearTimeout(zaman); bitir(false); } });
+    }
     function mesaj(m) { durum.log.push(m); kaydet(); ciz(m); }
     function ciz(m, eski) {
         var balon = el('div', { cls: 'ua-mesaj ' + (m.w === 'u' ? 'ua-kullanici' : 'ua-bot') });
@@ -689,13 +723,27 @@
             menuSecenegi()
         ]);
     }
+    /* 18.12.2026: sektor secildikten sonra "nerede olcum yapacaksiniz?"; oneriler sektor sayfalarindaki cihaz onerileriyle ayni:
+       hat ici = ProLine17EC/17ECS/2550 (3 sektorde de); el tipi = TrueLine 17EC; laboratuvar = Gida ve Yem'de MasterLine17EC + Tornado+, Sut ve Kimya'da uzmana. */
+    function sektorNerede(k) {
+        bot(t('sec_where'));
+        secenekler([
+            { t: t('pf_inline'), f: function () { sonuc(['p17ec', 'p17ecs', 'p2550'], t('pf_inline_note')); } },
+            { t: t('sec_hand'), f: function () { sonuc(['trueline'], k === 'sec_dairy' ? t('sec_hand_dairy') : (k === 'sec_chem' ? t('sec_hand_chem') : ''), 'trueline'); } },
+            { t: t('sec_lab'), f: function () {
+                if (k === 'sec_food') sonuc(['master', 'tornado'], t('pf_lab_note'), 'master');
+                else { bot(t('sec_lab_expert')); secenekler([{ t: t('m_quote'), f: function () { teklifAkisi(); } }, uzmanSecenegi(), menuSecenegi()]); }
+            } },
+            { t: t('m_quote'), f: function () { teklifAkisi(); } }, uzmanSecenegi(), menuSecenegi()
+        ]);
+    }
     function sektor() {
         bot(t('sec_q'));
         var liste = Object.keys(SEKTORLER).map(function (k) {
             return { t: t(k), f: function () {
                 var b = sayfaBilgi(SEKTORLER[k]);
                 bot(t('sec_res'), { k: [{ t: b.t, u: sayfaUrl(SEKTORLER[k]), d: b.s }] });
-                secenekler([{ t: t('m_quote'), f: function () { teklifAkisi(); } }, uzmanSecenegi(), menuSecenegi()]);
+                sektorNerede(k);
             } };
         });
         liste.push({ t: t('sec_other'), f: function () { bot(t('sec_other_txt')); uzmanAkisi(); } });
@@ -940,6 +988,7 @@
                 bot(t('none'));
                 secenekler([
                     { t: t('yes_send'), f: function () { akisBaslat('expert', { mesaj: x }, bas); formGoster(); } },
+                    { t: t('improve'), f: function () { soruGonder(x); } },
                     menuSecenegi()
                 ]);
                 return;

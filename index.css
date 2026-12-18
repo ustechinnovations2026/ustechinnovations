@@ -8671,3 +8671,25 @@ body.ya-isik-acik { overflow: hidden; }
     .product-column-subtitle { color: rgba(255, 255, 255, 0.82) !important; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65); }
     .product-column-desc { text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); }
 }
+
+/* 18.12.2026: Mobil denetim raporu duzeltmeleri (hero kartlari, butonlar, etiketler, blog govdesi, alt bilgi, tablo, caliX karti) */
+html { scroll-padding-top: 90px; }
+@media (max-width: 480px) {
+    .hero-metric-card > div:nth-child(2) { font-size: 0.72rem !important; line-height: 1.25 !important; letter-spacing: -0.2px !important; }
+    .hero-metric-card > div:not(:first-child) { overflow-wrap: normal !important; word-break: normal !important; hyphens: auto; }
+    .hero-cta-container .btn-hero-primary, .hero-cta-container .btn-hero-secondary { white-space: normal !important; text-align: center; }
+    .hero-device-txt strong, .hero-device-txt span { overflow-wrap: normal; word-break: normal; hyphens: auto; }
+    .ua-baslatici-yazi { display: none !important; }
+}
+@media (max-width: 360px) {
+    .hero-cta-container .btn-hero-primary, .hero-cta-container .btn-hero-secondary { flex: 1 1 100%; }
+}
+@media (max-width: 768px) {
+    .card-subtitle { color: rgba(255, 255, 255, 0.92) !important; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); }
+    .blog-post-content p, .blog-post-content li { font-size: 16px; line-height: 1.7; }
+    footer a { display: inline-block; padding: 6px 0; }
+    footer { padding-bottom: 90px; }
+    .comparison-table { min-width: 440px !important; }
+    a[href*="softwareCode=calix"] > div { flex-direction: column !important; align-items: flex-start !important; gap: 1rem !important; }
+    form button[type="submit"].btn-primary { min-height: 48px; }
+}

@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="Kontaktieren Sie die Anwendungsspezialisten von USTECH für Angebote, technischen Support oder Partnerschaften zu NIR-Analysatoren, Chemometrie-Software und Kalibrierungen.">
 <title>Kontakt: Angebote für NIR-Analysatoren & Support | USTECH</title>
-<link rel="stylesheet" href="../index.css?v=1.2.3">
+<link rel="stylesheet" href="../index.css?v=1.2.4">
 <!-- Organization + WebSite Schema -->
 <script type="application/ld+json">
 {
@@ -212,15 +212,15 @@
 <input type="hidden" id="form-type" name="inquiry_type" value="sales">
 <div class="form-group">
 <label for="form-name">Vollständiger Name</label>
-<input type="text" id="form-name" name="name" class="form-input" placeholder="Max Mustermann" required>
+<input type="text" id="form-name" name="name" autocomplete="name" class="form-input" placeholder="Max Mustermann" required>
 </div>
 <div class="form-group">
 <label for="form-email">Arbeits-E-Mail</label>
-<input type="email" id="form-email" name="email" class="form-input" placeholder="max@firma.de" required>
+<input type="email" id="form-email" name="email" autocomplete="email" class="form-input" placeholder="max@firma.de" required>
 </div>
 <div class="form-group">
 <label for="form-company">Name der Firma</label>
-<input type="text" id="form-company" name="company" class="form-input" placeholder="Acme-Verarbeitung" required>
+<input type="text" id="form-company" name="company" autocomplete="organization" class="form-input" placeholder="Acme-Verarbeitung" required>
 </div>
 <!-- Sales Only Fields -->
 <div class="form-group sales-field">
@@ -560,7 +560,7 @@ Folgen Sie uns auf LinkedIn
             <p>Entwickelt für wissenschaftliche und industrielle Präzision.</p>
         </div>
     </footer>
-<script src="../app.js?v=1.0.33"></script>
+<script src="../app.js?v=1.0.34"></script>
 <script>
 // Kontakt Page ROI Calculator (mirrors homepage logic with c- prefixed IDs)
 (function() {
