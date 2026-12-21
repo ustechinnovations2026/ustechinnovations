@@ -8478,7 +8478,7 @@ main:focus { outline: none; }
     .calix-workflow-container .calix-step-card .calix-step-desc p { font-size: 0.85rem !important; }
 }
 @media (max-width: 430px) {
-    .calix-workflow-container .calix-step-card h3 { font-size: 0.8rem !important; }
+    .calix-workflow-container .calix-step-card h3 { font-size: 0.68rem !important; }
 }
 @media (max-width: 360px) {
     .calix-workflow-container .calix-step-card { padding: 0.85rem 0.15rem !important; }
@@ -8697,4 +8697,20 @@ html { scroll-padding-top: 90px; }
 /* 21.12.2026: 320 px telefonda hero metrik etiketleri (Measurement, Entegrasyonu) tasiyordu */
 @media (max-width: 340px) {
     .hero-metric-card > div:not(:first-child) { font-size: 0.64rem !important; overflow-wrap: anywhere !important; }
+}
+
+/* 21.12.2026: Mobil denetim raporu - kalan kucuk maddeler (arama kutusu zoom, footer, atif linkleri, onay kutulari, breadcrumb, tablo, TR adim karti) */
+@media (max-width: 768px) {
+    #header-search-input { font-size: 16px !important; }
+    footer .footer-socials a, footer a.social-link { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+    footer a[href^="mailto:"] { white-space: nowrap; }
+    footer .footer-4 .footer-left > .footer-links-col h4, footer .footer-links-col h4 { font-size: 12px !important; }
+    footer a { padding: 8px 0; }
+    .blog-post-content a[href^="#"][style*="margin-left"], .blog-post-content a[href*="#ref"] { display: inline-block; padding: 4px 3px; margin-top: -4px; margin-bottom: -4px; }
+    #lead-form input[type="checkbox"] { width: 20px !important; height: 20px !important; flex-shrink: 0; }
+    section > .container[style*="font-size: 0.85rem"] a { display: inline-block; padding: 8px 2px; }
+    .comparison-table td:first-child, .comparison-table th:first-child { position: sticky; left: 0; z-index: 1; background: var(--bg-secondary, #fff); box-shadow: 2px 0 4px rgba(0, 0, 0, 0.08); }
+}
+@media (max-width: 360px) {
+    .calix-workflow-container .calix-step-card h3 { font-size: 0.62rem !important; overflow-wrap: break-word; hyphens: auto; }
 }
