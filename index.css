@@ -8693,3 +8693,8 @@ html { scroll-padding-top: 90px; }
     a[href*="softwareCode=calix"] > div { flex-direction: column !important; align-items: flex-start !important; gap: 1rem !important; }
     form button[type="submit"].btn-primary { min-height: 48px; }
 }
+
+/* 21.12.2026: 320 px telefonda hero metrik etiketleri (Measurement, Entegrasyonu) tasiyordu */
+@media (max-width: 340px) {
+    .hero-metric-card > div:not(:first-child) { font-size: 0.64rem !important; overflow-wrap: anywhere !important; }
+}
