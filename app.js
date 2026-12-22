@@ -108,6 +108,7 @@ var UI_I18N = {
     cookie_text: "With your permission, we use Google Analytics to see how our website is used. It stays off unless you accept. You can change your choice at any time with the cookie button at the bottom of the page.",
     cookie_ess: 'Essential Cookies', cookie_ess_d: 'Necessary for the website to function properly. Cannot be disabled.',
     cookie_ana: 'Analytical Cookies', cookie_ana_d: "Google Analytics: pages viewed, approximate location and device type. Google may process this data in the United States. Cookies last up to 13 months.",
+    load_more: "Load more", show_more: "Show more",
     cookie_reject: "Reject All", cookie_rejected: "Analytical cookies rejected.", cookie_close: "Close without accepting", cookie_policy: "Privacy Policy",
     map_btn: "Show map", map_note: "The map is loaded from Google. Google receives your IP address and may set cookies.",
     cookie_save: 'Save Settings', cookie_accept: 'Accept All', back_top: 'Back to Top',
@@ -143,6 +144,7 @@ var UI_I18N = {
     cookie_text: "İzin verirseniz sitemizin nasıl kullanıldığını görmek için Google Analytics kullanırız. Kabul etmediğiniz sürece kapalıdır. Tercihinizi sayfanın altındaki çerez düğmesiyle istediğiniz zaman değiştirebilirsiniz.",
     cookie_ess: 'Zorunlu Çerezler', cookie_ess_d: 'Sitenin düzgün çalışması için gereklidir. Kapatılamaz.',
     cookie_ana: 'Analitik Çerezler', cookie_ana_d: "Google Analytics: görüntülenen sayfalar, yaklaşık konum ve cihaz türü. Google bu verileri ABD'de işleyebilir. Çerezlerin süresi en fazla 13 aydır.",
+    load_more: "Daha fazla yükle", show_more: "Devamını göster",
     cookie_reject: "Tümünü Reddet", cookie_rejected: "Analitik çerezler reddedildi.", cookie_close: "Kabul etmeden kapat", cookie_policy: "Gizlilik Politikası",
     map_btn: "Haritayı göster", map_note: "Harita Google'dan yüklenir. Google IP adresinizi alır ve çerez yerleştirebilir.",
     cookie_save: 'Ayarları Kaydet', cookie_accept: 'Tümünü Kabul Et', back_top: 'Başa Dön',
@@ -178,6 +180,7 @@ var UI_I18N = {
     cookie_text: "Avec votre accord, nous utilisons Google Analytics pour comprendre comment notre site est utilisé. Il reste désactivé tant que vous n'acceptez pas. Vous pouvez modifier votre choix à tout moment avec le bouton cookies en bas de la page.",
     cookie_ess: 'Cookies essentiels', cookie_ess_d: 'Nécessaires au bon fonctionnement du site. Ne peuvent pas être désactivés.',
     cookie_ana: 'Cookies analytiques', cookie_ana_d: "Google Analytics : pages consultées, localisation approximative et type d'appareil. Google peut traiter ces données aux États-Unis. Les cookies durent 13 mois au maximum.",
+    load_more: "Charger plus", show_more: "Afficher la suite",
     cookie_reject: "Tout refuser", cookie_rejected: "Cookies analytiques refusés.", cookie_close: "Fermer sans accepter", cookie_policy: "Politique de confidentialité",
     map_btn: "Afficher la carte", map_note: "La carte est chargée depuis Google. Google reçoit votre adresse IP et peut déposer des cookies.",
     cookie_save: 'Enregistrer', cookie_accept: 'Tout accepter', back_top: 'Retour en haut',
@@ -213,6 +216,7 @@ var UI_I18N = {
     cookie_text: "Mit Ihrer Einwilligung nutzen wir Google Analytics, um zu sehen, wie unsere Website verwendet wird. Ohne Ihre Zustimmung bleibt es ausgeschaltet. Sie können Ihre Auswahl jederzeit über die Cookie-Schaltfläche unten auf der Seite ändern.",
     cookie_ess: 'Notwendige Cookies', cookie_ess_d: 'Für die Funktion der Website erforderlich. Können nicht deaktiviert werden.',
     cookie_ana: 'Analyse-Cookies', cookie_ana_d: "Google Analytics: aufgerufene Seiten, ungefährer Standort und Gerätetyp. Google kann diese Daten in den USA verarbeiten. Die Cookies werden höchstens 13 Monate gespeichert.",
+    load_more: "Mehr laden", show_more: "Mehr anzeigen",
     cookie_reject: "Alle ablehnen", cookie_rejected: "Analyse-Cookies abgelehnt.", cookie_close: "Schließen ohne Zustimmung", cookie_policy: "Datenschutzerklärung",
     map_btn: "Karte anzeigen", map_note: "Die Karte wird von Google geladen. Google erhält Ihre IP-Adresse und kann Cookies setzen.",
     cookie_save: 'Einstellungen speichern', cookie_accept: 'Alle akzeptieren', back_top: 'Nach oben',
@@ -248,6 +252,7 @@ var UI_I18N = {
     cookie_text: "Con su permiso, utilizamos Google Analytics para saber cómo se usa nuestro sitio web. Permanece desactivado si no lo acepta. Puede cambiar su elección en cualquier momento con el botón de cookies de la parte inferior de la página.",
     cookie_ess: 'Cookies esenciales', cookie_ess_d: 'Necesarias para el funcionamiento del sitio. No se pueden desactivar.',
     cookie_ana: 'Cookies analíticas', cookie_ana_d: "Google Analytics: páginas vistas, ubicación aproximada y tipo de dispositivo. Google puede tratar estos datos en Estados Unidos. Las cookies duran 13 meses como máximo.",
+    load_more: "Cargar más", show_more: "Mostrar más",
     cookie_reject: "Rechazar todo", cookie_rejected: "Cookies analíticas rechazadas.", cookie_close: "Cerrar sin aceptar", cookie_policy: "Política de privacidad",
     map_btn: "Mostrar el mapa", map_note: "El mapa se carga desde Google. Google recibe su dirección IP y puede instalar cookies.",
     cookie_save: 'Guardar configuración', cookie_accept: 'Aceptar todo', back_top: 'Volver arriba',
@@ -283,6 +288,7 @@ var UI_I18N = {
     cookie_text: "بعد موافقتك، نستخدم Google Analytics لمعرفة كيفية استخدام موقعنا. وتبقى الخدمة متوقفة ما لم توافق. يمكنك تغيير اختيارك في أي وقت من خلال زر ملفات تعريف الارتباط أسفل الصفحة.",
     cookie_ess: 'ملفات تعريف الارتباط الأساسية', cookie_ess_d: 'ضرورية لعمل الموقع بشكل صحيح. لا يمكن تعطيلها.',
     cookie_ana: 'ملفات تعريف الارتباط التحليلية', cookie_ana_d: "Google Analytics: الصفحات التي تمت زيارتها والموقع التقريبي ونوع الجهاز. قد تعالج Google هذه البيانات في الولايات المتحدة. مدة ملفات تعريف الارتباط 13 شهرًا كحد أقصى.",
+    load_more: "تحميل المزيد", show_more: "عرض المزيد",
     cookie_reject: "رفض الكل", cookie_rejected: "تم رفض ملفات تعريف الارتباط التحليلية.", cookie_close: "إغلاق دون موافقة", cookie_policy: "سياسة الخصوصية",
     map_btn: "عرض الخريطة", map_note: "يتم تحميل الخريطة من Google. تتلقى Google عنوان IP الخاص بك وقد تضع ملفات تعريف ارتباط.",
     cookie_save: 'حفظ الإعدادات', cookie_accept: 'قبول الكل', back_top: 'العودة إلى الأعلى',
@@ -318,6 +324,7 @@ var UI_I18N = {
     cookie_text: "经您同意后，我们使用 Google Analytics 了解网站的使用情况。未经您接受，该功能保持关闭。您可以随时通过页面底部的 Cookie 按钮更改选择。",
     cookie_ess: '必要 Cookie', cookie_ess_d: '网站正常运行所必需的 Cookie，无法禁用。',
     cookie_ana: '分析 Cookie', cookie_ana_d: "Google Analytics：浏览的页面、大致位置和设备类型。Google 可能在美国处理这些数据。Cookie 最长保留 13 个月。",
+    load_more: "加载更多", show_more: "显示更多",
     cookie_reject: "全部拒绝", cookie_rejected: "已拒绝分析 Cookie。", cookie_close: "关闭且不接受", cookie_policy: "隐私政策",
     map_btn: "显示地图", map_note: "地图由 Google 加载。Google 会获取您的 IP 地址，并可能设置 Cookie。",
     cookie_save: '保存设置', cookie_accept: '接受全部', back_top: '返回顶部',
@@ -1869,6 +1876,68 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // Initialize
         drawSpectrum();
+    }
+
+    // 22.12.2026: telefonda uzun sayfalar (mobil denetim md. 10). Icerik HTML'de durur, yalniz gorunum kisalir.
+    mobilUzunSayfalar();
+    function mobilUzunSayfalar() {
+        const dar = window.matchMedia('(max-width: 768px)');
+        const dugme = (metin) => {
+            const b = document.createElement('button');
+            b.type = 'button'; b.className = 'btn btn-secondary devam-btn'; b.textContent = metin;
+            return b;
+        };
+        // a) blog listesi: 9'ar 9'ar
+        const izgara = document.getElementById('blog-grid');
+        if (izgara) {
+            const ADIM = 9;
+            let sinir = ADIM, bekle = 0;
+            const b = dugme(ui('load_more'));
+            izgara.after(b);
+            const uygula = () => {
+                bekle = 0;
+                const uygun = [...izgara.querySelectorAll('.blog-card')].filter((k) => k.style.display !== 'none');
+                uygun.forEach((k, i) => k.classList.toggle('devam-gizli', dar.matches && i >= sinir));
+                b.hidden = !dar.matches || uygun.length <= sinir;
+            };
+            b.addEventListener('click', () => {
+                const ilk = izgara.querySelector('.devam-gizli');
+                sinir += ADIM; uygula();
+                const bag = ilk && ilk.querySelector('a[href]');
+                if (bag) bag.focus({ preventScroll: true });
+            });
+            // filtre ve siralama kartlarin stilini/sirasini degistirir
+            new MutationObserver(() => { if (!bekle) bekle = requestAnimationFrame(uygula); })
+                .observe(izgara, { childList: true, subtree: true, attributes: true, attributeFilter: ['style'] });
+            dar.addEventListener('change', uygula);
+            uygula();
+        }
+        // b) urun ve teknoloji sayfalari: cok uzun bolumler kisaltilir, dugmeyle acilir. Ilk bolum, teknik ozellikler ve indirmeler hep acik.
+        if (!dar.matches || !/\/(product-|knowledge-technology)[^/]*$/.test(location.pathname)) return;
+        const kisalt = () => {
+            [...document.querySelectorAll('main > section')].slice(1).forEach((s) => {
+                if (s.matches('#specifications, #software-portal') || s.offsetHeight < 1000 || s.getBoundingClientRect().top < window.innerHeight) return;
+                const b = dugme(ui('show_more'));
+                const kap = document.createElement('div');
+                kap.className = 'devam-perde'; kap.appendChild(b);
+                s.classList.add('devam-kapali'); s.appendChild(kap);
+                const ac = () => { s.classList.remove('devam-kapali'); kap.remove(); };
+                b.addEventListener('click', ac);
+                s.addEventListener('focusin', (e) => { if (!kap.contains(e.target)) ac(); });
+                s.devamAc = ac;
+            });
+        };
+        const hedef = () => {
+            try { return location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) { return null; }
+        };
+        const hedefAc = () => {
+            const h = hedef(), s = h && h.closest('.devam-kapali');
+            if (s) { s.devamAc(); h.scrollIntoView(); }
+        };
+        // Belirli bir bolume (or. #software-portal) gelen ziyaretcide kisaltma yapilmaz, yoksa sayfa altindan kayar.
+        const basla = () => { if (!hedef()) kisalt(); };
+        if (document.readyState === 'complete') basla(); else window.addEventListener('load', basla);
+        window.addEventListener('hashchange', hedefAc);
     }
 
     // 9. Floating Cookie Settings & Back-to-Top Widget injection
