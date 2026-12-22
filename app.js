@@ -400,6 +400,7 @@ var TRANSLATED_PAGES = {};
  'blog-corn-gluten-dryer.html',
  'blog-dairy-receiving-total-solids.html',
  'blog-feed-fiber-ash.html',
+ 'blog-oilseed-oil-content.html',
  'blog-grain-intake-wheat-protein.html',
  'blog-fiber-interface-reactors.html',
  'blog-flour-ash-milling.html',
@@ -2335,6 +2336,13 @@ document.addEventListener('DOMContentLoaded', () => {
             snippet: "How NIR measures protein and moisture in whole wheat at grain intake: reference methods, standards, published accuracy, limits and a practical workflow."
             },
             {
+            title: "NIR for Oil and Moisture Content in Oilseeds at Receiving",
+            url: "blog-oilseed-oil-content.html",
+            category: "Knowledge",
+            keywords: "nir for oil and moisture content in oilseeds at receiving how nir measures oil and moisture in sunflower rapeseed and soybean iso reference methods intact versus ground seed studies hull effects and workflow",
+            snippet: "How NIR measures oil and moisture in sunflower, rapeseed and soybean: ISO reference methods, intact versus ground seed studies, hull effects and workflow."
+            },
+            {
             title: "Crude Fiber and Ash Content Determination in Feed Rations by NIR Spectroscopy",
             url: "blog-feed-fiber-ash.html",
             category: "Knowledge",
@@ -3579,6 +3587,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Master blog database
         const BLOG_POSTS = [
+            {
+            url: "blog-oilseed-oil-content.html",
+            title: "NIR for Oil and Moisture Content in Oilseeds at Receiving",
+            image: "images/blog-oilseed-oil-content.webp",
+            industry: "food-feed",
+            type: "ARTICLE",
+            snippet: "Why oil content sets the value of sunflower, rapeseed and soybean lots, which reference methods NIR is calibrated against, and what intact-seed studies report about its limits."
+            },
             {
             url: "blog-whey-protein-infant-powders.html",
             title: "NIR for Protein, Fat and Moisture in Whey Protein and Infant Formula",
