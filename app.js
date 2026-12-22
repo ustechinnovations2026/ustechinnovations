@@ -1916,7 +1916,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!dar.matches || !/\/(product-|knowledge-technology)[^/]*$/.test(location.pathname)) return;
         const kisalt = () => {
             [...document.querySelectorAll('main > section')].slice(1).forEach((s) => {
-                if (s.matches('#specifications, #software-portal') || s.offsetHeight < 1000 || s.getBoundingClientRect().top < window.innerHeight) return;
+                if (s.matches('#specifications, #software-portal') || s.querySelector('h1') || s.offsetHeight < 1000 || s.getBoundingClientRect().top + 660 < window.innerHeight) return;
                 const b = dugme(ui('show_more'));
                 const kap = document.createElement('div');
                 kap.className = 'devam-perde'; kap.appendChild(b);
