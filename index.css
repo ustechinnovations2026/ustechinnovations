@@ -8714,3 +8714,36 @@ html { scroll-padding-top: 90px; }
 @media (max-width: 360px) {
     .calix-workflow-container .calix-step-card h3 { font-size: 0.62rem !important; overflow-wrap: break-word; hyphens: auto; }
 }
+
+/* 22.12.2026: cerez penceresi (reddet = kabul: ayni boyut/renk; kapatma dugmesi) + tiklayinca yuklenen harita */
+.cookie-modal { visibility: hidden; }
+.cookie-modal.open { visibility: visible; }
+.cookie-modal-content { position: relative; max-height: calc(100vh - 32px); overflow-y: auto; }
+.cookie-modal-title { padding-inline-end: 2.5rem; }
+.cookie-modal-text a { color: inherit; text-decoration: underline; }
+.cookie-modal-close { position: absolute; top: 0.75rem; inset-inline-end: 0.75rem; width: 44px; height: 44px; border: 0; background: none; color: var(--text-secondary); font-size: 1.75rem; line-height: 1; cursor: pointer; }
+.cookie-modal-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.cookie-modal-buttons .btn { width: 100%; min-height: 44px; margin: 0; padding: 0.6rem 0.75rem; font-size: 0.85rem; justify-content: center; text-align: center; white-space: normal; }
+.cookie-modal-buttons .btn:last-child { grid-column: 1 / -1; }
+.cookie-modal-content { padding-bottom: 0; }
+.cookie-options { margin-bottom: 0.75rem; }
+.cookie-modal-buttons { position: sticky; bottom: 0; z-index: 1; padding: 0.75rem 0 1.5rem; background-color: var(--bg-primary); }
+@media (max-width: 480px) {
+    .cookie-modal-content { padding: 1.25rem 1.25rem 0; }
+    .cookie-modal-buttons { gap: 0.5rem; padding-bottom: 1.25rem; }
+    .cookie-modal-text { margin-bottom: 1rem; }
+}
+.harita-onay { box-sizing: border-box; width: 100%; height: 100%; min-height: 220px; padding: 1.25rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem; background: var(--bg-secondary); text-align: center; line-height: 1.5; }
+.harita-onay a { direction: ltr; unicode-bidi: isolate; color: var(--text-primary); font-weight: 600; text-decoration: underline; }
+.harita-onay small { max-width: 34rem; color: var(--text-secondary); font-size: 0.8rem; }
+.harita-onay.acik { padding: 0; display: block; }
+.harita-onay iframe { display: block; width: 100%; height: 100%; min-height: 220px; border: 0; }
+
+/* 22.12.2026: telefonda cerez ayari alt bilgide baglanti, yuvarlak dugme yalniz genis ekranda */
+.cerez-alt-link, .cerez-alt-ayrac { display: none; }
+@media (max-width: 768px) {
+    .cerez-altta .cookie-settings-btn { display: none !important; }
+    body footer { padding-bottom: 125px !important; } /* sohbet balonu ve yukari dugmesi son satirlari ortmesin */
+    .cerez-alt-ayrac { display: inline; }
+    .cerez-alt-link { display: inline-block; padding: 8px 0; border: 0; background: none; color: var(--text-muted); font: inherit; text-decoration: underline; cursor: pointer; }
+}

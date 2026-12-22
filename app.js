@@ -105,10 +105,11 @@ var UI_I18N = {
     no_suggestions: 'No suggestions found for', no_results: 'No results found matching your query.',
     cat_Products: 'Products', cat_Industries: 'Industries', cat_Knowledge: 'Knowledge', cat_General: 'General',
     cookie_settings: 'Cookie Settings', cookie_title: 'Cookie Preferences',
-    cookie_text: 'We use cookies to optimize your experience, analyze site usage, and support our marketing efforts. Customize your settings below.',
+    cookie_text: "With your permission, we use Google Analytics to see how our website is used. It stays off unless you accept. You can change your choice at any time with the cookie button at the bottom of the page.",
     cookie_ess: 'Essential Cookies', cookie_ess_d: 'Necessary for the website to function properly. Cannot be disabled.',
-    cookie_ana: 'Analytical Cookies', cookie_ana_d: 'Help us measure traffic and analyze user behavior to improve site features.',
-    cookie_mkt: 'Marketing Cookies', cookie_mkt_d: 'Used to deliver targeted content and monitor advertising performance.',
+    cookie_ana: 'Analytical Cookies', cookie_ana_d: "Google Analytics: pages viewed, approximate location and device type. Google may process this data in the United States. Cookies last up to 13 months.",
+    cookie_reject: "Reject All", cookie_rejected: "Analytical cookies rejected.", cookie_close: "Close without accepting", cookie_policy: "Privacy Policy",
+    map_btn: "Show map", map_note: "The map is loaded from Google. Google receives your IP address and may set cookies.",
     cookie_save: 'Save Settings', cookie_accept: 'Accept All', back_top: 'Back to Top',
     spec_tab: 'Talk to a Specialist', spec_close: 'Close',
     spec_text: 'Our NIR spectroscopy experts are ready to help you find the right solution for your process. Reach out through any channel below.',
@@ -139,10 +140,11 @@ var UI_I18N = {
     no_suggestions: 'Öneri bulunamadı:', no_results: 'Aramanızla eşleşen sonuç bulunamadı.',
     cat_Products: 'Ürünler', cat_Industries: 'Sektörler', cat_Knowledge: 'Bilgi Bankası', cat_General: 'Genel',
     cookie_settings: 'Çerez Ayarları', cookie_title: 'Çerez Tercihleri',
-    cookie_text: 'Deneyiminizi iyileştirmek, site kullanımını analiz etmek ve pazarlama çalışmalarımızı desteklemek için çerezler kullanıyoruz. Tercihlerinizi aşağıdan belirleyin.',
+    cookie_text: "İzin verirseniz sitemizin nasıl kullanıldığını görmek için Google Analytics kullanırız. Kabul etmediğiniz sürece kapalıdır. Tercihinizi sayfanın altındaki çerez düğmesiyle istediğiniz zaman değiştirebilirsiniz.",
     cookie_ess: 'Zorunlu Çerezler', cookie_ess_d: 'Sitenin düzgün çalışması için gereklidir. Kapatılamaz.',
-    cookie_ana: 'Analitik Çerezler', cookie_ana_d: 'Trafiği ölçmemize ve site özelliklerini iyileştirmek için kullanıcı davranışını analiz etmemize yardımcı olur.',
-    cookie_mkt: 'Pazarlama Çerezleri', cookie_mkt_d: 'Hedefli içerik sunmak ve reklam performansını izlemek için kullanılır.',
+    cookie_ana: 'Analitik Çerezler', cookie_ana_d: "Google Analytics: görüntülenen sayfalar, yaklaşık konum ve cihaz türü. Google bu verileri ABD'de işleyebilir. Çerezlerin süresi en fazla 13 aydır.",
+    cookie_reject: "Tümünü Reddet", cookie_rejected: "Analitik çerezler reddedildi.", cookie_close: "Kabul etmeden kapat", cookie_policy: "Gizlilik Politikası",
+    map_btn: "Haritayı göster", map_note: "Harita Google'dan yüklenir. Google IP adresinizi alır ve çerez yerleştirebilir.",
     cookie_save: 'Ayarları Kaydet', cookie_accept: 'Tümünü Kabul Et', back_top: 'Başa Dön',
     spec_tab: 'Bir Uzmanla Görüşün', spec_close: 'Kapat',
     spec_text: 'NIR spektroskopi uzmanlarımız prosesiniz için doğru çözümü bulmanıza yardımcı olmaya hazır. Aşağıdaki kanallardan bize ulaşın.',
@@ -173,10 +175,11 @@ var UI_I18N = {
     no_suggestions: 'Aucune suggestion pour', no_results: 'Aucun résultat ne correspond à votre recherche.',
     cat_Products: 'Produits', cat_Industries: 'Secteurs', cat_Knowledge: 'Connaissances', cat_General: 'Général',
     cookie_settings: 'Paramètres des cookies', cookie_title: 'Préférences de cookies',
-    cookie_text: "Nous utilisons des cookies pour optimiser votre expérience, analyser l'utilisation du site et soutenir nos actions marketing. Personnalisez vos paramètres ci-dessous.",
+    cookie_text: "Avec votre accord, nous utilisons Google Analytics pour comprendre comment notre site est utilisé. Il reste désactivé tant que vous n'acceptez pas. Vous pouvez modifier votre choix à tout moment avec le bouton cookies en bas de la page.",
     cookie_ess: 'Cookies essentiels', cookie_ess_d: 'Nécessaires au bon fonctionnement du site. Ne peuvent pas être désactivés.',
-    cookie_ana: 'Cookies analytiques', cookie_ana_d: "Nous aident à mesurer le trafic et à analyser le comportement des utilisateurs pour améliorer le site.",
-    cookie_mkt: 'Cookies marketing', cookie_mkt_d: 'Utilisés pour diffuser du contenu ciblé et mesurer les performances publicitaires.',
+    cookie_ana: 'Cookies analytiques', cookie_ana_d: "Google Analytics : pages consultées, localisation approximative et type d'appareil. Google peut traiter ces données aux États-Unis. Les cookies durent 13 mois au maximum.",
+    cookie_reject: "Tout refuser", cookie_rejected: "Cookies analytiques refusés.", cookie_close: "Fermer sans accepter", cookie_policy: "Politique de confidentialité",
+    map_btn: "Afficher la carte", map_note: "La carte est chargée depuis Google. Google reçoit votre adresse IP et peut déposer des cookies.",
     cookie_save: 'Enregistrer', cookie_accept: 'Tout accepter', back_top: 'Retour en haut',
     spec_tab: 'Parler à un spécialiste', spec_close: 'Fermer',
     spec_text: 'Nos experts en spectroscopie NIR sont prêts à vous aider à trouver la solution adaptée à votre procédé. Contactez-nous par le canal de votre choix.',
@@ -207,10 +210,11 @@ var UI_I18N = {
     no_suggestions: 'Keine Vorschläge für', no_results: 'Keine Ergebnisse für Ihre Suche gefunden.',
     cat_Products: 'Produkte', cat_Industries: 'Branchen', cat_Knowledge: 'Wissen', cat_General: 'Allgemein',
     cookie_settings: 'Cookie-Einstellungen', cookie_title: 'Cookie-Einstellungen',
-    cookie_text: 'Wir verwenden Cookies, um Ihr Erlebnis zu optimieren, die Nutzung der Website zu analysieren und unser Marketing zu unterstützen. Passen Sie Ihre Einstellungen unten an.',
+    cookie_text: "Mit Ihrer Einwilligung nutzen wir Google Analytics, um zu sehen, wie unsere Website verwendet wird. Ohne Ihre Zustimmung bleibt es ausgeschaltet. Sie können Ihre Auswahl jederzeit über die Cookie-Schaltfläche unten auf der Seite ändern.",
     cookie_ess: 'Notwendige Cookies', cookie_ess_d: 'Für die Funktion der Website erforderlich. Können nicht deaktiviert werden.',
-    cookie_ana: 'Analyse-Cookies', cookie_ana_d: 'Helfen uns, den Traffic zu messen und das Nutzerverhalten zu analysieren, um die Website zu verbessern.',
-    cookie_mkt: 'Marketing-Cookies', cookie_mkt_d: 'Dienen der Bereitstellung zielgerichteter Inhalte und der Messung der Werbeleistung.',
+    cookie_ana: 'Analyse-Cookies', cookie_ana_d: "Google Analytics: aufgerufene Seiten, ungefährer Standort und Gerätetyp. Google kann diese Daten in den USA verarbeiten. Die Cookies werden höchstens 13 Monate gespeichert.",
+    cookie_reject: "Alle ablehnen", cookie_rejected: "Analyse-Cookies abgelehnt.", cookie_close: "Schließen ohne Zustimmung", cookie_policy: "Datenschutzerklärung",
+    map_btn: "Karte anzeigen", map_note: "Die Karte wird von Google geladen. Google erhält Ihre IP-Adresse und kann Cookies setzen.",
     cookie_save: 'Einstellungen speichern', cookie_accept: 'Alle akzeptieren', back_top: 'Nach oben',
     spec_tab: 'Mit einem Experten sprechen', spec_close: 'Schließen',
     spec_text: 'Unsere NIR-Spektroskopie-Experten helfen Ihnen gern, die passende Lösung für Ihren Prozess zu finden. Kontaktieren Sie uns über einen der folgenden Kanäle.',
@@ -241,10 +245,11 @@ var UI_I18N = {
     no_suggestions: 'No hay sugerencias para', no_results: 'No se encontraron resultados para su búsqueda.',
     cat_Products: 'Productos', cat_Industries: 'Sectores', cat_Knowledge: 'Conocimiento', cat_General: 'General',
     cookie_settings: 'Configuración de cookies', cookie_title: 'Preferencias de cookies',
-    cookie_text: 'Utilizamos cookies para optimizar su experiencia, analizar el uso del sitio y apoyar nuestras acciones de marketing. Personalice su configuración a continuación.',
+    cookie_text: "Con su permiso, utilizamos Google Analytics para saber cómo se usa nuestro sitio web. Permanece desactivado si no lo acepta. Puede cambiar su elección en cualquier momento con el botón de cookies de la parte inferior de la página.",
     cookie_ess: 'Cookies esenciales', cookie_ess_d: 'Necesarias para el funcionamiento del sitio. No se pueden desactivar.',
-    cookie_ana: 'Cookies analíticas', cookie_ana_d: 'Nos ayudan a medir el tráfico y analizar el comportamiento de los usuarios para mejorar el sitio.',
-    cookie_mkt: 'Cookies de marketing', cookie_mkt_d: 'Se utilizan para ofrecer contenido dirigido y medir el rendimiento publicitario.',
+    cookie_ana: 'Cookies analíticas', cookie_ana_d: "Google Analytics: páginas vistas, ubicación aproximada y tipo de dispositivo. Google puede tratar estos datos en Estados Unidos. Las cookies duran 13 meses como máximo.",
+    cookie_reject: "Rechazar todo", cookie_rejected: "Cookies analíticas rechazadas.", cookie_close: "Cerrar sin aceptar", cookie_policy: "Política de privacidad",
+    map_btn: "Mostrar el mapa", map_note: "El mapa se carga desde Google. Google recibe su dirección IP y puede instalar cookies.",
     cookie_save: 'Guardar configuración', cookie_accept: 'Aceptar todo', back_top: 'Volver arriba',
     spec_tab: 'Hable con un especialista', spec_close: 'Cerrar',
     spec_text: 'Nuestros expertos en espectroscopía NIR están listos para ayudarle a encontrar la solución adecuada para su proceso. Contáctenos por cualquiera de estos canales.',
@@ -275,10 +280,11 @@ var UI_I18N = {
     no_suggestions: 'لم يتم العثور على اقتراحات لـ', no_results: 'لم يتم العثور على نتائج تطابق استفسارك.',
     cat_Products: 'المنتجات', cat_Industries: 'الصناعات', cat_Knowledge: 'المعرفة', cat_General: 'عام',
     cookie_settings: 'إعدادات ملفات تعريف الارتباط', cookie_title: 'تفضيلات ملفات تعريف الارتباط',
-    cookie_text: 'نستخدم ملفات تعريف الارتباط لتحسين تجربتك وتحليل استخدام الموقع ودعم جهودنا التسويقية. خصص إعداداتك أدناه.',
+    cookie_text: "بعد موافقتك، نستخدم Google Analytics لمعرفة كيفية استخدام موقعنا. وتبقى الخدمة متوقفة ما لم توافق. يمكنك تغيير اختيارك في أي وقت من خلال زر ملفات تعريف الارتباط أسفل الصفحة.",
     cookie_ess: 'ملفات تعريف الارتباط الأساسية', cookie_ess_d: 'ضرورية لعمل الموقع بشكل صحيح. لا يمكن تعطيلها.',
-    cookie_ana: 'ملفات تعريف الارتباط التحليلية', cookie_ana_d: 'تساعدنا في قياس حركة المرور وتحليل سلوك المستخدمين لتحسين الموقع.',
-    cookie_mkt: 'ملفات تعريف الارتباط التسويقية', cookie_mkt_d: 'تُستخدم لتقديم محتوى مستهدف وقياس أداء الإعلانات.',
+    cookie_ana: 'ملفات تعريف الارتباط التحليلية', cookie_ana_d: "Google Analytics: الصفحات التي تمت زيارتها والموقع التقريبي ونوع الجهاز. قد تعالج Google هذه البيانات في الولايات المتحدة. مدة ملفات تعريف الارتباط 13 شهرًا كحد أقصى.",
+    cookie_reject: "رفض الكل", cookie_rejected: "تم رفض ملفات تعريف الارتباط التحليلية.", cookie_close: "إغلاق دون موافقة", cookie_policy: "سياسة الخصوصية",
+    map_btn: "عرض الخريطة", map_note: "يتم تحميل الخريطة من Google. تتلقى Google عنوان IP الخاص بك وقد تضع ملفات تعريف ارتباط.",
     cookie_save: 'حفظ الإعدادات', cookie_accept: 'قبول الكل', back_top: 'العودة إلى الأعلى',
     spec_tab: 'تحدث مع خبير متخصص', spec_close: 'إغلاق',
     spec_text: 'خبراء التحليل الطيفي NIR لدينا مستعدون لمساعدتك في العثور على الحل المناسب لعمليتك. تواصل معنا عبر أي قناة أدناه.',
@@ -309,10 +315,11 @@ var UI_I18N = {
     no_suggestions: '未找到相关建议：', no_results: '未找到符合您查询条件的结果。',
     cat_Products: '产品中心', cat_Industries: '行业应用', cat_Knowledge: '知识中心', cat_General: '常规页面',
     cookie_settings: 'Cookie 设置', cookie_title: 'Cookie 偏好设置',
-    cookie_text: '我们使用 Cookie 来优化您的浏览体验、分析网站流量并支持我们的营销活动。您可以在下方自定义设置。',
+    cookie_text: "经您同意后，我们使用 Google Analytics 了解网站的使用情况。未经您接受，该功能保持关闭。您可以随时通过页面底部的 Cookie 按钮更改选择。",
     cookie_ess: '必要 Cookie', cookie_ess_d: '网站正常运行所必需的 Cookie，无法禁用。',
-    cookie_ana: '分析 Cookie', cookie_ana_d: '帮助我们统计访问量并分析用户行为，以持续改进网站功能。',
-    cookie_mkt: '营销 Cookie', cookie_mkt_d: '用于提供针对性内容并衡量广告投放效果。',
+    cookie_ana: '分析 Cookie', cookie_ana_d: "Google Analytics：浏览的页面、大致位置和设备类型。Google 可能在美国处理这些数据。Cookie 最长保留 13 个月。",
+    cookie_reject: "全部拒绝", cookie_rejected: "已拒绝分析 Cookie。", cookie_close: "关闭且不接受", cookie_policy: "隐私政策",
+    map_btn: "显示地图", map_note: "地图由 Google 加载。Google 会获取您的 IP 地址，并可能设置 Cookie。",
     cookie_save: '保存设置', cookie_accept: '接受全部', back_top: '返回顶部',
     spec_tab: '咨询技术专家', spec_close: '关闭',
     spec_text: '我们的近红外（NIR）光谱专家随时为您提供量身定制的工艺解决方案。请通过以下方式与我们联系。',
@@ -1211,18 +1218,20 @@ var SEARCH_I18N = {
 // 04.11.2026: GA4 mulku "ustechinnovations.com", web akisi "USTECH Web Sitesi".
 var ANALYTICS = { ga4: 'G-0KL91MW58P' };
 
+// 22.12.2026: secim 6 ay gecerli; CEREZ_SURUM artarsa (amac/metin degisirse) herkese yeniden sorulur.
+var CEREZ_SURUM = 2, CEREZ_OMUR = 182 * 24 * 60 * 60 * 1000;
 function getCookiePrefs() {
     try {
-        var raw = localStorage.getItem('ustech_cookie_prefs');
-        if (raw) return JSON.parse(raw);
-        // eski format: 'accepted_all' -> hepsi acik; 'saved' -> bilinmiyor (kapali say)
-        var legacy = localStorage.getItem('ustech_cookie_consent');
-        if (legacy === 'accepted_all') return { analytical: true, marketing: true };
+        var p = JSON.parse(localStorage.getItem('ustech_cookie_prefs') || 'null');
+        if (p && p.v === CEREZ_SURUM && p.t && Date.now() - p.t < CEREZ_OMUR) return p;
     } catch (e) {}
     return null;
 }
 function setCookiePrefs(prefs) {
-    try { localStorage.setItem('ustech_cookie_prefs', JSON.stringify(prefs)); } catch (e) {}
+    try {
+        localStorage.setItem('ustech_cookie_prefs', JSON.stringify({ v: CEREZ_SURUM, t: Date.now(), analytical: !!prefs.analytical }));
+        localStorage.removeItem('ustech_cookie_consent'); // eski kayit
+    } catch (e) {}
     if (prefs && prefs.analytical) loadAnalytics();
     else stopAnalytics();
 }
@@ -1251,7 +1260,9 @@ function loadAnalytics() {
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
-    window.gtag('config', ANALYTICS.ga4, { anonymize_ip: true, page_language: detectCurrentLang() });
+    window.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+    window.gtag('config', ANALYTICS.ga4, { anonymize_ip: true, page_language: detectCurrentLang(), allow_google_signals: false,
+        allow_ad_personalization_signals: false, cookie_expires: 395 * 24 * 60 * 60, cookie_update: false });
     var sc = document.createElement('script');
     sc.async = true;
     sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(ANALYTICS.ga4);
@@ -1260,6 +1271,7 @@ function loadAnalytics() {
 document.addEventListener('DOMContentLoaded', function () {
     var p = getCookiePrefs();
     if (p && p.analytical) loadAnalytics();
+    else stopAnalytics(); // onay yok, bitmis ya da eski: kalan _ga cerezleri silinir
 });
 // Yazilim indirmeleri portal.ustechinnovations.com uzerinden, uzantisiz adresle gider;
 // GA4'un otomatik dosya indirme olcumu bunlari yakalamaz -> elle olay.
@@ -1874,10 +1886,11 @@ document.addEventListener('DOMContentLoaded', () => {
             </button>
 
             <!-- Cookie Preferences Modal -->
-            <div id="cookie-modal" class="cookie-modal">
+            <div id="cookie-modal" class="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-modal-title">
                 <div class="cookie-modal-content">
-                    <h3 class="cookie-modal-title">${ui('cookie_title')}</h3>
-                    <p class="cookie-modal-text">${ui('cookie_text')}</p>
+                    <button type="button" id="close-cookies-btn" class="cookie-modal-close" aria-label="${ui('cookie_close')}" title="${ui('cookie_close')}">&times;</button>
+                    <h3 class="cookie-modal-title" id="cookie-modal-title">${ui('cookie_title')}</h3>
+                    <p class="cookie-modal-text">${ui('cookie_text')} <a href="privacy-policy.html">${ui('cookie_policy')}</a></p>
                     <div class="cookie-options">
                         <div class="cookie-option">
                             <div class="cookie-option-info">
@@ -1899,20 +1912,11 @@ document.addEventListener('DOMContentLoaded', () => {
                                 <span class="slider round"></span>
                             </label>
                         </div>
-                        <div class="cookie-option">
-                            <div class="cookie-option-info">
-                                <strong>${ui('cookie_mkt')}</strong>
-                                <span>${ui('cookie_mkt_d')}</span>
-                            </div>
-                            <label class="switch">
-                                <input type="checkbox" id="cookie-marketing">
-                                <span class="slider round"></span>
-                            </label>
-                        </div>
                     </div>
                     <div class="cookie-modal-buttons">
-                        <button id="save-cookies-btn" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">${ui('cookie_save')}</button>
-                        <button id="accept-all-cookies-btn" class="btn btn-secondary" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">${ui('cookie_accept')}</button>
+                        <button type="button" id="reject-all-cookies-btn" class="btn btn-primary">${ui('cookie_reject')}</button>
+                        <button type="button" id="accept-all-cookies-btn" class="btn btn-primary">${ui('cookie_accept')}</button>
+                        <button type="button" id="save-cookies-btn" class="btn btn-primary">${ui('cookie_save')}</button>
                     </div>
                 </div>
             </div>
@@ -1931,63 +1935,71 @@ document.addEventListener('DOMContentLoaded', () => {
         const acceptAllBtn = document.getElementById('accept-all-cookies-btn');
         const backToTopBtn = document.getElementById('back-to-top-btn');
 
-        // Check if user has already given cookie consent
-        const hasCookieConsent = localStorage.getItem('ustech_cookie_consent');
-        (function () {
-            const p = getCookiePrefs();
-            if (!p) return;
-            const a = document.getElementById('cookie-analytical');
-            const m = document.getElementById('cookie-marketing');
-            if (a) a.checked = !!p.analytical;
-            if (m) m.checked = !!p.marketing;
-        })();
+        const analitik = document.getElementById('cookie-analytical');
+        let oncekiOdak = null;
         // 04.11.2026: ayar dugmesi secimden sonra da gorunur kalir -- ziyaretci onayini
         // verdigi kadar kolay geri alabilmeli (GDPR md. 7/3).
-        if (!hasCookieConsent) {
-            // Show modal automatically on first visit after brief delay
-            setTimeout(() => {
-                if (!localStorage.getItem('ustech_cookie_consent') && cookieModal) {
-                    cookieModal.classList.add('open');
-                }
-            }, 1200);
+        function cerezAc() {
+            const p = getCookiePrefs();
+            analitik.checked = !!(p && p.analytical); // on-isaretli kutu yok
+            oncekiOdak = document.activeElement;
+            cookieModal.classList.add('open');
+            const x = document.getElementById('close-cookies-btn');
+            if (x) setTimeout(() => x.focus({ preventScroll: true }), 60); // gorunur olmadan odaklanamaz
         }
-
-        if (cookieBtn && cookieModal) {
-            cookieBtn.addEventListener('click', () => {
-                cookieModal.classList.add('open');
-            });
-
-            cookieModal.addEventListener('click', (e) => {
-                if (e.target === cookieModal) {
-                    cookieModal.classList.remove('open');
-                }
-            });
+        function cerezBitir(acik, mesaj) {
+            if (acik !== null) setCookiePrefs({ analytical: acik });
+            cookieModal.classList.remove('open');
+            if (oncekiOdak && oncekiOdak.focus) oncekiOdak.focus({ preventScroll: true });
+            if (mesaj) showNotification(mesaj);
         }
-
-        if (saveBtn && cookieModal) {
-            saveBtn.addEventListener('click', () => {
-                localStorage.setItem('ustech_cookie_consent', 'saved');
-                setCookiePrefs({
-                    analytical: !!(document.getElementById('cookie-analytical') || {}).checked,
-                    marketing: !!(document.getElementById('cookie-marketing') || {}).checked
-                });
-                cookieModal.classList.remove('open');
-                showNotification(ui('cookie_saved'));
-            });
+        // Kapatmak: henuz secim yoksa RET sayilir; varsa onceki secim aynen kalir.
+        function cerezKapat() { cerezBitir(getCookiePrefs() ? null : false); }
+        // Gizlilik politikasi okunurken pencere metni ortmesin
+        const politikada = /privacy-policy/.test(location.pathname);
+        if (!getCookiePrefs() && !politikada) {
+            setTimeout(() => { if (!getCookiePrefs()) cerezAc(); }, 1200);
         }
-
-        if (acceptAllBtn && cookieModal) {
-            acceptAllBtn.addEventListener('click', () => {
-                const analytical = document.getElementById('cookie-analytical');
-                const marketing = document.getElementById('cookie-marketing');
-                if (analytical) analytical.checked = true;
-                if (marketing) marketing.checked = true;
-                localStorage.setItem('ustech_cookie_consent', 'accepted_all');
-                setCookiePrefs({ analytical: true, marketing: true });
-                cookieModal.classList.remove('open');
-                showNotification(ui('cookie_all'));
-            });
+        cookieBtn.addEventListener('click', cerezAc);
+        // Telefonda yuvarlak dugme yerine alt bilgide "Cerez Ayarlari" (22.12.2026 kullanici karari); alt bilgisi olmayan sayfada dugme kalir
+        const altYasal = document.querySelector('.footer-bottom a[href*="terms-of-service"]');
+        if (altYasal) {
+            const cb = document.createElement('button');
+            cb.type = 'button'; cb.className = 'cerez-alt-link'; cb.textContent = ui('cookie_settings');
+            cb.addEventListener('click', cerezAc);
+            const ay = document.createElement('span');
+            ay.className = 'cerez-alt-ayrac'; ay.textContent = ' | ';
+            altYasal.after(ay, cb);
+            document.body.classList.add('cerez-altta');
         }
+        document.getElementById('close-cookies-btn').addEventListener('click', cerezKapat);
+        cookieModal.addEventListener('click', (e) => { if (e.target === cookieModal) cerezKapat(); });
+        document.addEventListener('keydown', (e) => {
+            if (!cookieModal.classList.contains('open')) return;
+            if (e.key === 'Escape') { cerezKapat(); return; }
+            if (e.key !== 'Tab') return;
+            const o = cookieModal.querySelectorAll('button, a[href], input:not([disabled])');
+            if (e.shiftKey && document.activeElement === o[0]) { e.preventDefault(); o[o.length - 1].focus(); }
+            else if (!e.shiftKey && document.activeElement === o[o.length - 1]) { e.preventDefault(); o[0].focus(); }
+        });
+        saveBtn.addEventListener('click', () => cerezBitir(analitik.checked, ui('cookie_saved')));
+        acceptAllBtn.addEventListener('click', () => cerezBitir(true, ui('cookie_all')));
+        document.getElementById('reject-all-cookies-btn').addEventListener('click', () => cerezBitir(false, ui('cookie_rejected')));
+
+        // Google Haritasi: tiklanmadan Google'a baglanti kurulmaz (IP adresi ve cerezler)
+        document.querySelectorAll('.harita-onay[data-harita]').forEach((k) => {
+            const b = document.createElement('button');
+            b.type = 'button'; b.className = 'btn btn-primary'; b.textContent = ui('map_btn');
+            const n = document.createElement('small');
+            n.textContent = ui('map_note');
+            b.addEventListener('click', () => {
+                const f = document.createElement('iframe');
+                f.src = k.dataset.harita; f.title = 'Google Maps'; f.allowFullscreen = true;
+                f.referrerPolicy = 'no-referrer-when-downgrade';
+                k.replaceChildren(f); k.classList.add('acik');
+            });
+            k.append(b, n);
+        });
 
         if (backToTopBtn) {
             window.addEventListener('scroll', () => {
