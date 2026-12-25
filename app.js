@@ -1409,6 +1409,16 @@ function selectLang(el) {
             }
         }
         
+        // Mobil menude bayragin yaninda dilin adi (masaustunde CSS gizler)
+        var aktifDil = document.querySelector('.lang-option[data-lang="' + currentLang + '"]');
+        document.querySelectorAll('.lang-toggle').forEach(function(tg) {
+            if (!aktifDil || tg.querySelector('.lang-ad')) return;
+            var ad = document.createElement('span');
+            ad.className = 'lang-ad';
+            ad.textContent = Array.prototype.filter.call(aktifDil.childNodes, function(n) { return n.nodeType === 3; }).map(function(n) { return n.textContent; }).join('').trim();
+            tg.appendChild(ad);
+        });
+
         // Set dynamic relative hrefs on all language options
         document.querySelectorAll('.lang-option').forEach(function(opt) {
             var lang = opt.getAttribute('data-lang');

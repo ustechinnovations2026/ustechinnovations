@@ -8824,3 +8824,7 @@ html { scroll-padding-top: 90px; }
     .iy-ad { font-size: .95rem; overflow-wrap: anywhere; }
     .iy-ozet { display: none; }
 }
+
+/* 25.12.2026: mobil menude bayragin yaninda dil adi */
+.lang-ad { display: none; }
+@media (max-width: 768px) { .nav-item .nav-link .lang-ad, .nav-item.active .nav-link .lang-ad { display: inline; margin-inline-start: 0.6rem; transform: none !important; } }
