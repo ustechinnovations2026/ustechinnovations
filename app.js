@@ -1057,32 +1057,32 @@ var SEARCH_I18N = {
   "product-starchqc.html": {
     "tr": {
       "t": "StarchQC Un Nişasta Hasarı Analizörü: 8 Dakikada",
-      "s": "StarchQC undaki hasarlı nişastayı amperometrik iyot absorpsiyonu yöntemiyle 8 dakikada ölçer; sonucu AI %, NDS, UCDC, AACC ve Farrand birimlerinde yazdırır.",
+      "s": "StarchQC undaki hasarlı nişastayı amperometrik iyot absorpsiyonu yöntemiyle 8 dakikada ölçer; sonucu AI %, NDS, UCDc, AACC ve Farrand birimlerinde yazdırır.",
       "k": "starchqc un nişasta hasarı analizörü 8 dakikada starchqc undaki hasarlı nişastayı amperometrik iyot absorpsiyonu yöntemiyle 8 dakikada ölçer sonucu ai nds ucdc aacc ve farrand birimlerinde yazdırır starchqc nişasta hasarı hasarlı nişasta un değirmen amperometrik iyot"
     },
     "fr": {
       "t": "StarchQC, analyseur d'amidon endommagé des farines",
-      "s": "StarchQC mesure l'amidon endommagé des farines par absorption ampérométrique d'iode en 8 minutes et imprime les résultats en AI %, NDS, UCDC, AACC et Farrand.",
+      "s": "StarchQC mesure l'amidon endommagé des farines par absorption ampérométrique d'iode en 8 minutes et imprime les résultats en AI %, NDS, UCDc, AACC et Farrand.",
       "k": "starchqc analyseur d amidon endommagé des farines starchqc mesure l amidon endommagé des farines par absorption ampérométrique d iode en 8 minutes et imprime les résultats en ai nds ucdc aacc et farrand starchqc amidon endommagé farine meunerie ampérométrique iode"
     },
     "de": {
       "t": "StarchQC Analysator für Stärkeschädigung im Mehl",
-      "s": "StarchQC misst die Stärkeschädigung im Mehl per amperometrischer Iodabsorption in 8 Minuten und druckt die Werte in AI %, NDS, UCDC, AACC und Farrand aus.",
+      "s": "StarchQC misst die Stärkeschädigung im Mehl per amperometrischer Iodabsorption in 8 Minuten und druckt die Werte in AI %, NDS, UCDc, AACC und Farrand aus.",
       "k": "starchqc analysator für stärkeschädigung im mehl starchqc misst die stärkeschädigung im mehl per amperometrischer iodabsorption in 8 minuten und druckt die werte in ai nds ucdc aacc und farrand aus starchqc stärkeschädigung beschädigte stärke mehl mühle amperometrisch iod"
     },
     "es": {
       "t": "StarchQC analizador de almidón dañado en harina",
-      "s": "StarchQC mide el almidón dañado en la harina por absorción amperométrica de yodo en 8 minutos e imprime los resultados en AI %, NDS, UCDC, AACC y Farrand.",
+      "s": "StarchQC mide el almidón dañado en la harina por absorción amperométrica de yodo en 8 minutos e imprime los resultados en AI %, NDS, UCDc, AACC y Farrand.",
       "k": "starchqc analizador de almidón dañado en harina starchqc mide el almidón dañado en la harina por absorción amperométrica de yodo en 8 minutos e imprime los resultados en ai nds ucdc aacc y farrand starchqc almidón dañado harina molino amperométrico yodo"
     },
     "ar": {
       "t": "StarchQC محلل تلف النشا في الدقيق: اختبار 8 دقائق",
-      "s": "يقيس StarchQC النشا التالف في الدقيق بطريقة امتصاص اليود الأمبيرومترية خلال 8 دقائق، ويطبع النتائج بوحدات AI % وNDS وUCDC وAACC وFarrand.",
+      "s": "يقيس StarchQC النشا التالف في الدقيق بطريقة امتصاص اليود الأمبيرومترية خلال 8 دقائق، ويطبع النتائج بوحدات AI % وNDS وUCDc وAACC وFarrand.",
       "k": "starchqc محلل تلف النشا في الدقيق اختبار 8 دقائق يقيس starchqc النشا التالف في الدقيق بطريقة امتصاص اليود الأمبيرومترية خلال 8 دقائق، ويطبع النتائج بوحدات ai وnds وucdc وaacc وfarrand starchqc النشا التالف الدقيق المطاحن اليود"
     },
     "zh": {
       "t": "StarchQC 面粉破损淀粉分析仪：8 分钟测试",
-      "s": "StarchQC 采用电流法碘吸收原理，8 分钟内测定面粉中的破损淀粉，并以 AI %、NDS、UCDC、AACC 和 Farrand 单位打印结果。",
+      "s": "StarchQC 采用电流法碘吸收原理，8 分钟内测定面粉中的破损淀粉，并以 AI %、NDS、UCDc、AACC 和 Farrand 单位打印结果。",
       "k": "starchqc 面粉破损淀粉分析仪 8 分钟测试 starchqc 采用电流法碘吸收原理 8 分钟内测定面粉中的破损淀粉 并以 ai nds ucdc aacc 和 farrand 单位打印结果 starchqc 破损淀粉 面粉 磨粉 电流法 碘"
     }
   },
@@ -1303,7 +1303,7 @@ document.addEventListener('click', function (e) {
     var kok = (s && s.src) ? s.src.replace(/[^\/]*(\?.*)?$/, '') : '/';
     var css = document.createElement('link');
     css.rel = 'stylesheet';
-    var surum = '1.0.5'; // ASISTAN_SURUM
+    var surum = '1.0.6'; // ASISTAN_SURUM
     css.href = kok + 'assistant.css?v=' + surum;
     document.head.appendChild(css);
     var js = document.createElement('script');
@@ -2225,7 +2225,7 @@ document.addEventListener('DOMContentLoaded', () => {
             url: "product-starchqc.html",
             category: "Products",
             keywords: "StarchQC damaged starch analyzer flour mill amperometric wet milling extraction at-line nisasta",
-            snippet: "StarchQC measures damaged starch in flour by amperometric iodine absorption in 8 minutes, reporting AI %, NDS, UCDC, AACC and Farrand units on a printer."
+            snippet: "StarchQC measures damaged starch in flour by amperometric iodine absorption in 8 minutes, reporting AI %, NDS, UCDc, AACC and Farrand units on a printer."
             },
             /* TrueLine 17EC: 10.11.2026 yayina alindi (brosure gore) */
             {
