@@ -83,6 +83,8 @@
             yes_send: 'Yes, pass it to an expert', price: 'Prices depend on the application and instrument configuration, so they are not listed on our website. I can pass your quote request to our experts:', intent: 'I can take you to the right place for this:', fwd: 'Pass my question to an expert', to_expert: 'Ask an expert', menu: 'Main menu', skip: 'Skip',
             restart: 'New conversation', close: 'Close', input: 'Type your question…', send_aria: 'Send',
             foot: 'Answers are based on the information on our website.',
+            // 25.12.2026: karsilastirma, blog, sayfaya gore karsilama, ayrintili teklif
+            m_compare: "Compare analyzers", cmp_q1: "Which analyzer would you like to compare?", cmp_q2: "Which one should I compare it with?", cmp_all: "All inline analyzers", cmp_res: "Here is a side-by-side comparison:", cmp_note: "Values come from our product pages and brochures. “–” means it is not stated there.", cmp_other: "These products do different jobs:", c_use: "Where it is used", c_tech: "Technology", c_wave: "Wavelength range", c_time: "Analysis time", c_temp: "Operating temperature", c_ip: "Protection rating", c_conn: "Connection", c_size: "Dimensions", c_weight: "Weight", u_inline: "Production line (inline)", u_lab: "Laboratory / at-line", u_hand: "Handheld, on site", found_blog: "From our blog:", human: "Of course. Write your message here and I will pass it to our experts.", contact_txt: "You can reach us by email or through the contact page.\nEmail: {email}\nAddress: {adres}", bro_txt: "You can open the brochure here:", bro_pdf: "Brochure (PDF, in English)", ctx_prod: "You are on the {u} page. What would you like to do?", ctx_quote: "Get a quote for {u}", ctx_sec: "Find a device for this industry", ctx_blog: "Ask an expert about this topic", q_method: "How do you measure this today?", qm_lab: "In our own laboratory", qm_ext: "At an external laboratory", qm_nir: "With an NIR instrument", qm_none: "We do not measure it yet",
             you: 'You'
         },
         tr: {
@@ -130,6 +132,8 @@
             yes_send: 'Evet, uzmana ilet', price: 'Fiyatlar uygulamaya ve cihaz yapılandırmasına göre belirlendiği için sitemizde yer almıyor. Teklif talebinizi uzmanlarımıza iletebilirim:', intent: 'Bu konuda sizi doğru yere yönlendirebilirim:', fwd: 'Sorumu uzmana ilet', to_expert: 'Uzmana sorun', menu: 'Ana menü', skip: 'Atla',
             restart: 'Yeni konuşma', close: 'Kapat', input: 'Sorunuzu yazın…', send_aria: 'Gönder',
             foot: 'Yanıtlar sitemizdeki bilgilere dayanır.',
+            // 25.12.2026: karsilastirma, blog, sayfaya gore karsilama, ayrintili teklif
+            m_compare: "Analizörleri karşılaştır", cmp_q1: "Hangi analizörü karşılaştırmak istersiniz?", cmp_q2: "Hangisiyle karşılaştırayım?", cmp_all: "Tüm hat içi analizörler", cmp_res: "Yan yana karşılaştırma:", cmp_note: "Değerler ürün sayfalarımızdan ve broşürlerimizden alınmıştır. “–” işareti, orada belirtilmediğini gösterir.", cmp_other: "Bu ürünler farklı işler yapar:", c_use: "Kullanım yeri", c_tech: "Teknoloji", c_wave: "Dalga boyu aralığı", c_time: "Analiz süresi", c_temp: "Çalışma sıcaklığı", c_ip: "Koruma sınıfı", c_conn: "Bağlantı", c_size: "Boyutlar", c_weight: "Ağırlık", u_inline: "Üretim hattı (hat içi)", u_lab: "Laboratuvar / hat yanı", u_hand: "Sahada, el tipi", found_blog: "Blogumuzdan:", human: "Elbette. Mesajınızı buraya yazın, uzmanlarımıza ileteyim.", contact_txt: "Bize e-posta ile veya iletişim sayfasından ulaşabilirsiniz.\nE-posta: {email}\nAdres: {adres}", bro_txt: "Broşürü buradan açabilirsiniz:", bro_pdf: "Broşür (PDF, İngilizce)", ctx_prod: "{u} sayfasındasınız. Ne yapmak istersiniz?", ctx_quote: "{u} için teklif al", ctx_sec: "Bu sektöre uygun cihazı bul", ctx_blog: "Bu konuyu bir uzmana sor", q_method: "Bu ölçümü bugün nasıl yapıyorsunuz?", qm_lab: "Kendi laboratuvarımızda", qm_ext: "Dış laboratuvarda", qm_nir: "NIR cihazıyla", qm_none: "Henüz ölçmüyoruz",
             you: 'Siz'
         },
         fr: {
@@ -177,6 +181,8 @@
             yes_send: 'Oui, transmettre à un expert', price: 'Les prix dépendent de l’application et de la configuration de l’appareil ; ils ne figurent donc pas sur notre site. Je peux transmettre votre demande de devis à nos experts :', intent: 'Je peux vous orienter vers la bonne démarche :', fwd: 'Transmettre ma question à un expert', to_expert: 'Demander à un expert', menu: 'Menu principal', skip: 'Passer',
             restart: 'Nouvelle conversation', close: 'Fermer', input: 'Saisissez votre question…', send_aria: 'Envoyer',
             foot: 'Les réponses reposent sur les informations de notre site.',
+            // 25.12.2026: karsilastirma, blog, sayfaya gore karsilama, ayrintili teklif
+            m_compare: "Comparer les analyseurs", cmp_q1: "Quel analyseur souhaitez-vous comparer ?", cmp_q2: "Avec lequel dois-je le comparer ?", cmp_all: "Tous les analyseurs en ligne", cmp_res: "Voici une comparaison côte à côte :", cmp_note: "Les valeurs proviennent de nos pages produits et de nos brochures. « – » signifie que la donnée n’y figure pas.", cmp_other: "Ces produits remplissent des fonctions différentes :", c_use: "Lieu d’utilisation", c_tech: "Technologie", c_wave: "Plage de longueurs d’onde", c_time: "Durée d’analyse", c_temp: "Température de fonctionnement", c_ip: "Indice de protection", c_conn: "Connexion", c_size: "Dimensions", c_weight: "Poids", u_inline: "Ligne de production (en ligne)", u_lab: "Laboratoire / at-line", u_hand: "Portable, sur site", found_blog: "Sur notre blog :", human: "Bien sûr. Écrivez votre message ici et je le transmettrai à nos experts.", contact_txt: "Vous pouvez nous joindre par e-mail ou via la page contact.\nE-mail : {email}\nAdresse : {adres}", bro_txt: "Vous pouvez ouvrir la brochure ici :", bro_pdf: "Brochure (PDF, en anglais)", ctx_prod: "Vous êtes sur la page {u}. Que souhaitez-vous faire ?", ctx_quote: "Demander un devis pour {u}", ctx_sec: "Trouver un appareil pour ce secteur", ctx_blog: "Interroger un expert sur ce sujet", q_method: "Comment effectuez-vous cette mesure aujourd’hui ?", qm_lab: "Dans notre laboratoire", qm_ext: "Dans un laboratoire externe", qm_nir: "Avec un appareil NIR", qm_none: "Nous ne la mesurons pas encore",
             you: 'Vous'
         },
         de: {
@@ -224,6 +230,8 @@
             yes_send: 'Ja, an einen Experten weiterleiten', price: 'Die Preise hängen von der Anwendung und der Gerätekonfiguration ab und werden daher nicht auf unserer Website genannt. Ich kann Ihre Angebotsanfrage an unsere Experten weiterleiten:', intent: 'Dafür kann ich Sie an die richtige Stelle weiterleiten:', fwd: 'Frage an einen Experten weiterleiten', to_expert: 'Einen Experten fragen', menu: 'Hauptmenü', skip: 'Überspringen',
             restart: 'Neues Gespräch', close: 'Schließen', input: 'Ihre Frage eingeben…', send_aria: 'Senden',
             foot: 'Die Antworten beruhen auf den Informationen unserer Website.',
+            // 25.12.2026: karsilastirma, blog, sayfaya gore karsilama, ayrintili teklif
+            m_compare: "Analysatoren vergleichen", cmp_q1: "Welchen Analysator möchten Sie vergleichen?", cmp_q2: "Womit soll ich ihn vergleichen?", cmp_all: "Alle Inline-Analysatoren", cmp_res: "Hier ist der direkte Vergleich:", cmp_note: "Die Werte stammen von unseren Produktseiten und aus unseren Broschüren. „–“ bedeutet, dass dort keine Angabe steht.", cmp_other: "Diese Produkte erfüllen unterschiedliche Aufgaben:", c_use: "Einsatzort", c_tech: "Technologie", c_wave: "Wellenlängenbereich", c_time: "Analysezeit", c_temp: "Betriebstemperatur", c_ip: "Schutzart", c_conn: "Anschluss", c_size: "Abmessungen", c_weight: "Gewicht", u_inline: "Produktionslinie (inline)", u_lab: "Labor / At-line", u_hand: "Handgerät, vor Ort", found_blog: "Aus unserem Blog:", human: "Gern. Schreiben Sie hier Ihre Nachricht, ich leite sie an unsere Experten weiter.", contact_txt: "Sie erreichen uns per E-Mail oder über die Kontaktseite.\nE-Mail: {email}\nAdresse: {adres}", bro_txt: "Hier können Sie die Broschüre öffnen:", bro_pdf: "Broschüre (PDF, auf Englisch)", ctx_prod: "Sie sind auf der Seite {u}. Was möchten Sie tun?", ctx_quote: "Angebot für {u} anfordern", ctx_sec: "Gerät für diese Branche finden", ctx_blog: "Einen Experten zu diesem Thema fragen", q_method: "Wie messen Sie das heute?", qm_lab: "In unserem eigenen Labor", qm_ext: "In einem externen Labor", qm_nir: "Mit einem NIR-Gerät", qm_none: "Wir messen es noch nicht",
             you: 'Sie'
         },
         es: {
@@ -271,6 +279,8 @@
             yes_send: 'Sí, enviar a un experto', price: 'Los precios dependen de la aplicación y de la configuración del equipo, por lo que no figuran en nuestro sitio. Puedo enviar su solicitud de presupuesto a nuestros expertos:', intent: 'Puedo orientarle hacia la opción adecuada:', fwd: 'Enviar mi pregunta a un experto', to_expert: 'Preguntar a un experto', menu: 'Menú principal', skip: 'Omitir',
             restart: 'Nueva conversación', close: 'Cerrar', input: 'Escriba su pregunta…', send_aria: 'Enviar',
             foot: 'Las respuestas se basan en la información de nuestro sitio.',
+            // 25.12.2026: karsilastirma, blog, sayfaya gore karsilama, ayrintili teklif
+            m_compare: "Comparar analizadores", cmp_q1: "¿Qué analizador desea comparar?", cmp_q2: "¿Con cuál quiere que lo compare?", cmp_all: "Todos los analizadores en línea", cmp_res: "Aquí tiene una comparación en paralelo:", cmp_note: "Los valores proceden de nuestras páginas de producto y folletos. «–» significa que no se indica allí.", cmp_other: "Estos productos cumplen funciones distintas:", c_use: "Lugar de uso", c_tech: "Tecnología", c_wave: "Rango de longitudes de onda", c_time: "Tiempo de análisis", c_temp: "Temperatura de funcionamiento", c_ip: "Grado de protección", c_conn: "Conexión", c_size: "Dimensiones", c_weight: "Peso", u_inline: "Línea de producción (en línea)", u_lab: "Laboratorio / at-line", u_hand: "Portátil, in situ", found_blog: "De nuestro blog:", human: "Por supuesto. Escriba aquí su mensaje y lo enviaré a nuestros expertos.", contact_txt: "Puede contactarnos por correo electrónico o desde la página de contacto.\nCorreo: {email}\nDirección: {adres}", bro_txt: "Puede abrir el folleto aquí:", bro_pdf: "Folleto (PDF, en inglés)", ctx_prod: "Está en la página de {u}. ¿Qué desea hacer?", ctx_quote: "Solicitar presupuesto de {u}", ctx_sec: "Encontrar un equipo para este sector", ctx_blog: "Consultar este tema con un experto", q_method: "¿Cómo realiza hoy esta medición?", qm_lab: "En nuestro propio laboratorio", qm_ext: "En un laboratorio externo", qm_nir: "Con un equipo NIR", qm_none: "Todavía no la medimos",
             you: 'Usted'
         },
         ar: {
@@ -318,6 +328,8 @@
             yes_send: 'نعم، أرسله إلى خبير', price: 'تعتمد الأسعار على التطبيق وتكوين الجهاز، لذلك لا تُنشر على موقعنا. يمكنني إرسال طلب عرض السعر إلى خبرائنا:', intent: 'يمكنني توجيهك إلى الخيار المناسب:', fwd: 'أرسل سؤالي إلى خبير', to_expert: 'اسأل خبيراً', menu: 'القائمة الرئيسية', skip: 'تخطٍّ',
             restart: 'محادثة جديدة', close: 'إغلاق', input: 'اكتب سؤالك…', send_aria: 'إرسال',
             foot: 'تستند الإجابات إلى المعلومات المنشورة في موقعنا.',
+            // 25.12.2026: karsilastirma, blog, sayfaya gore karsilama, ayrintili teklif
+            m_compare: "مقارنة أجهزة التحليل", cmp_q1: "أي جهاز تحليل تريد مقارنته؟", cmp_q2: "بأي جهاز تريد أن أقارنه؟", cmp_all: "جميع أجهزة التحليل على خط الإنتاج", cmp_res: "إليك مقارنة جنباً إلى جنب:", cmp_note: "القيم مأخوذة من صفحات منتجاتنا وكتيباتنا. تعني العلامة «–» أن المعلومة غير مذكورة فيها.", cmp_other: "تؤدي هذه المنتجات وظائف مختلفة:", c_use: "مكان الاستخدام", c_tech: "التقنية", c_wave: "نطاق الطول الموجي", c_time: "مدة التحليل", c_temp: "درجة حرارة التشغيل", c_ip: "درجة الحماية", c_conn: "الاتصال", c_size: "الأبعاد", c_weight: "الوزن", u_inline: "خط الإنتاج", u_lab: "المختبر / بجانب الخط", u_hand: "محمول باليد في الموقع", found_blog: "من مدونتنا:", human: "بالتأكيد. اكتب رسالتك هنا وسأنقلها إلى خبرائنا.", contact_txt: "يمكنك التواصل معنا عبر البريد الإلكتروني أو من صفحة الاتصال.\nالبريد الإلكتروني: {email}\nالعنوان: {adres}", bro_txt: "يمكنك فتح الكتيب من هنا:", bro_pdf: "كتيب (PDF، بالإنجليزية)", ctx_prod: "أنت في صفحة {u}. ماذا تود أن تفعل؟", ctx_quote: "طلب عرض سعر لـ {u}", ctx_sec: "البحث عن جهاز لهذا القطاع", ctx_blog: "سؤال خبير عن هذا الموضوع", q_method: "كيف تجري هذا القياس اليوم؟", qm_lab: "في مختبرنا الخاص", qm_ext: "في مختبر خارجي", qm_nir: "بجهاز NIR", qm_none: "لا نقيسه بعد",
             you: 'أنت'
         },
         zh: {
@@ -365,6 +377,8 @@
             yes_send: '好的，转交专家', price: '价格取决于具体应用和仪器配置，因此未在网站上列出。我可以将您的报价请求转交给我们的专家：', intent: '我可以为您引导到合适的选项：', fwd: '把我的问题转交专家', to_expert: '咨询专家', menu: '主菜单', skip: '跳过',
             restart: '新对话', close: '关闭', input: '请输入您的问题…', send_aria: '发送',
             foot: '回答基于我们网站上的信息。',
+            // 25.12.2026: karsilastirma, blog, sayfaya gore karsilama, ayrintili teklif
+            m_compare: "对比分析仪", cmp_q1: "您想对比哪款分析仪？", cmp_q2: "要与哪一款对比？", cmp_all: "所有在线分析仪", cmp_res: "以下是并排对比：", cmp_note: "数值来自我们的产品页面和宣传册。“–”表示其中未注明。", cmp_other: "这些产品的用途不同：", c_use: "使用场所", c_tech: "技术", c_wave: "波长范围", c_time: "分析时间", c_temp: "工作温度", c_ip: "防护等级", c_conn: "连接方式", c_size: "尺寸", c_weight: "重量", u_inline: "生产线（在线）", u_lab: "实验室／线旁", u_hand: "现场手持", found_blog: "来自我们的博客：", human: "当然可以。请在此写下您的留言，我会转交给我们的专家。", contact_txt: "您可以通过电子邮件或联系页面与我们联系。\n电子邮件：{email}\n地址：{adres}", bro_txt: "您可以在此打开宣传册：", bro_pdf: "宣传册（PDF，英文）", ctx_prod: "您正在浏览 {u} 页面。您想做什么？", ctx_quote: "获取 {u} 报价", ctx_sec: "查找适合该行业的设备", ctx_blog: "就此主题咨询专家", q_method: "您目前如何进行这项测量？", qm_lab: "在自己的实验室", qm_ext: "委托外部实验室", qm_nir: "使用 NIR 仪器", qm_none: "目前尚未测量",
             you: '您'
         }
     };
@@ -402,6 +416,27 @@
     var URUN_SIRASI = ['p17ec', 'p17ecs', 'p2550', 'master', 'trueline', 'tornado', 'starch', 'calix', 'prochem'];
     var SEKTORLER = { sec_food: 'industry-food-feed.html', sec_dairy: 'industry-dairy.html', sec_chem: 'industry-chemical-pharma.html' };
     var IZINLI_SAYFALAR = /^(index|about|contact|faq|industries|industry-food-feed|industry-dairy|industry-chemical-pharma|products|products-devices|products-software|product-proline-17ec|product-proline-17ecs|product-proline-2550|product-masterline|product-trueline-17ec|product-tornado|product-starchqc|product-calix|product-prochem|knowledge|knowledge-technology|knowledge-blogs|blog-[a-z0-9-]+)\.html$/;
+
+    /* 25.12.2026: karsilastirma tablosu. Degerler urun sayfalarindan ve brosurlerden (catalogs/*.pdf); orada olmayan '' birakilir, tahmin yazilmaz.
+       Urun sayfasinda bir deger degisirse burada da degistirin. */
+    var OZELLIK = {
+        p17ec: { yer: 'u_inline', c_tech: 'NIR', c_wave: '908–1676 nm', c_time: '2–20 s', c_temp: '0 … +35 °C', c_ip: 'IP65', c_conn: 'Ethernet (RJ45)', c_size: 'Ø 96 × 180 mm' },
+        p17ecs: { yer: 'u_inline', c_tech: 'NIR', c_wave: '908–1676 nm', c_time: '2–20 s', c_temp: '0 … +35 °C', c_ip: 'IP65', c_conn: 'Ethernet (RJ45)', c_size: 'Ø 96 × 180 mm' },
+        p2550: { yer: 'u_inline', c_tech: 'FT-NIR', c_wave: '1350–2550 nm', c_temp: '−5 … +45 °C', c_ip: 'IP65', c_conn: 'Ethernet TCP/IP' },
+        master: { yer: 'u_lab', c_tech: 'NIR', c_wave: '908–1676 nm', c_time: '< 20 s', c_temp: '0 … +35 °C', c_conn: 'Ethernet (RJ45)', c_size: '250 × 355 × 170 mm' },
+        trueline: { yer: 'u_hand', c_tech: 'NIR', c_wave: '908–1676 nm', c_temp: '−20 … +45 °C', c_conn: 'Bluetooth', c_size: '22 × 6.6 × 9.5 cm', c_weight: '1.4 kg' }
+    };
+    var OZELLIK_SIRA = ['c_use', 'c_tech', 'c_wave', 'c_time', 'c_temp', 'c_ip', 'c_conn', 'c_size', 'c_weight'];
+    var BROSUR = { p17ec: 'proline17ec', p17ecs: 'proline17ecs', p2550: 'proline2550', master: 'masterline', trueline: 'trueline17ec', tornado: 'tornado', starch: 'starchqc', calix: 'calix', prochem: 'prochem' };
+    // Ziyaretcinin bulundugu sayfa: menunun basina o sayfaya ozel secenekler gelir
+    var SAYFA = (location.pathname.split('/').pop() || 'index.html').replace(/^([^.]+)$/, '$1.html');
+    var BAGLAM = (function () {
+        var b = {};
+        URUN_SIRASI.forEach(function (k) { if (URUNLER[k].sayfa === SAYFA) b.urun = k; });
+        Object.keys(SEKTORLER).forEach(function (k) { if (SEKTORLER[k] === SAYFA) b.sektor = k; });
+        if (/^blog-/.test(SAYFA)) b.blog = true;
+        return b;
+    })();
 
     function dizin() { return (typeof SEARCH_I18N !== 'undefined') ? SEARCH_I18N : {}; }
     function sayfaBilgi(sayfa) {
@@ -446,6 +481,7 @@
     function mobil() { return !!(window.matchMedia && window.matchMedia('(max-width: 600px)').matches); }
     var nesil = 0;            // her tiklama/yazmada artar; gec donen arama sonucu yeni akisi ezmesin
     var faqListe = null;      // [{q, a}]
+    var blogListe = null;     // [{url, t, s}] knowledge-blogs.html'den, ziyaretci dilinde
 
     /* ------------------------------------------------------------------ */
     /* DOM yardimcilari                                                    */
@@ -595,6 +631,8 @@
         if (!akis) return anaMenuDugmeleri();
         if (akis.form) return formGoster(true);
         if (akis.adim === 'seri') return secenekler([{ t: t('skip'), f: function () { akis.veri.seri = ''; sorunSor(); } }, menuSecenegi()]);
+        if (akis.adim === 'yer') return yerDugmeleri();
+        if (akis.adim === 'yontem') return yontemDugmeleri();
         if (akis.adim === 'uygulama' || akis.adim === 'sorun' || akis.adim === 'mesaj') return secenekler([menuSecenegi()]);
         // dugme bekleyen ara adim (urun secimi vb.): dugmeler yeniden kurulamaz, temiz baslat
         akis = null; kaydet();
@@ -639,6 +677,8 @@
             if (i) balon.appendChild(el('br'));
             balon.appendChild(document.createTextNode(satir));
         });
+        if (m.n) balon.setAttribute('data-n', m.n);   // yanit turu; _kontrol/asistan_test/test.js okur
+        if (m.c && m.c.length) balon.appendChild(tablo(m.c.filter(function (k) { return OZELLIK[k]; })));
         if (m.f && m.f.length) {
             m.f.forEach(function (s) {
                 var d = el('details', { cls: 'ua-sss' }, [el('summary', { text: s.q }), el('p', { text: s.a })]);
@@ -651,13 +691,24 @@
             m.k.forEach(function (k) {
                 var a = el('a', { cls: 'ua-kart', href: k.u }, [el('strong', { text: k.t })]);
                 if (k.d) a.appendChild(el('span', { text: k.d }));
-                if (/^https?:/.test(k.u) && k.u.indexOf(location.host) < 0) { a.target = '_blank'; a.rel = 'noopener'; }
+                if (k.y || (/^https?:/.test(k.u) && k.u.indexOf(location.host) < 0)) { a.target = '_blank'; a.rel = 'noopener'; }
                 liste.appendChild(a);
             });
             balon.appendChild(liste);
         }
         logEl.appendChild(balon);
         if (!eski) asagi();
+    }
+    function tablo(ks) {
+        var bas = el('tr', {}, ks.map(function (k) { return el('th', { scope: 'col', dir: 'ltr', text: URUNLER[k].ad }); }));
+        var govde = el('tbody');
+        OZELLIK_SIRA.forEach(function (o) {
+            var d = ks.map(function (k) { return o === 'c_use' ? t(OZELLIK[k].yer).replace('Produktionslinie', 'Produktions\u00ADlinie') : (OZELLIK[k][o] || ''); });
+            if (!d.some(Boolean)) return;
+            govde.appendChild(el('tr', { cls: 'ua-tablo-baslik' }, [el('th', { scope: 'rowgroup', colspan: String(ks.length), text: t(o) })]));
+            govde.appendChild(el('tr', {}, d.map(function (x) { var h = el('td', { text: x || '–' }); if (o !== 'c_use') h.setAttribute('dir', 'ltr'); return h; })));
+        });
+        return el('table', { cls: 'ua-tablo' }, [el('thead', {}, [bas]), govde]);
     }
     function bot(x, ek) { var m = { w: 'b', x: x }; if (ek) Object.keys(ek).forEach(function (k) { m[k] = ek[k]; }); mesaj(m); }
     function kullanici(x) { mesaj({ w: 'u', x: x }); }
@@ -685,17 +736,34 @@
     /* ------------------------------------------------------------------ */
     /* Akislar                                                             */
     /* ------------------------------------------------------------------ */
-    function karsila() { bot(t('greet')); anaMenuDugmeleri(); }
+    function karsila() {
+        bot(t('greet'));
+        if (BAGLAM.urun) bot(t('ctx_prod', { u: '\u2068' + URUNLER[BAGLAM.urun].ad + '\u2069' }));
+        anaMenuDugmeleri();
+    }
+    function baglamSecenekleri() {
+        var l = [], u = BAGLAM.urun;
+        if (u) {
+            l.push({ t: t('ctx_quote', { u: URUNLER[u].ad }), f: function () { teklifAkisi(u, undefined, undefined, true); } });
+            if (OZELLIK[u]) l.push({ t: t('m_compare'), f: function () { karsilastir([u]); } });
+            l.push({ t: t('bro_pdf'), f: function () { brosur(u); } });
+        }
+        if (BAGLAM.sektor) l.push({ t: t('ctx_sec'), f: function () { akisBaslat('bulucu'); sektorNerede(BAGLAM.sektor); } });
+        if (BAGLAM.blog) l.push({ t: t('ctx_blog'), f: function () { uzmanAkisi(); } });
+        return l;
+    }
     function anaMenu() { formKapat(); akis = null; kaydet(); anaMenuDugmeleri(); }
     function anaMenuDugmeleri() {
-        secenekler([
-            { t: t('m_product'), f: urunBulucu },
-            { t: t('m_quote'), f: function () { teklifAkisi(); } },
+        var ozel = baglamSecenekleri();
+        secenekler(ozel.concat([
+            { t: t('m_product'), f: urunBulucu }
+        ], OZELLIK[BAGLAM.urun] ? [] : [{ t: t('m_compare'), f: function () { karsilastir([]); } }], BAGLAM.urun ? [] : [
+            { t: t('m_quote'), f: function () { teklifAkisi(); } }], [
             { t: t('m_support'), f: destekAkisi },
             { t: t('m_software'), f: yazilim },
             { t: t('m_faq'), f: sss },
             { t: t('m_expert'), f: function () { uzmanAkisi(); } }
-        ]);
+        ]));
     }
 
     function urunKartlari(anahtarlar) {
@@ -703,10 +771,33 @@
     }
     function sonuc(anahtarlar, not, teklifUrunu) {
         bot(t('pf_res') + (not ? '\n' + not : ''), { k: urunKartlari(anahtarlar) });
-        secenekler([
-            { t: t('m_quote'), f: function () { teklifAkisi(teklifUrunu); } },
-            uzmanSecenegi(), menuSecenegi()
-        ]);
+        var olcer = anahtarlar.filter(function (k) { return OZELLIK[k]; });
+        secenekler([{ t: t('m_quote'), f: function () { teklifAkisi(teklifUrunu); } }]
+            .concat(olcer.length ? [{ t: t('m_compare'), f: function () { karsilastir(olcer); } }] : [], [uzmanSecenegi(), menuSecenegi()]));
+    }
+    /* 25.12.2026: karsilastirma. 2+ analizor belliyse tablo; degilse eksigi sorar. */
+    function karsilastir(ks) {
+        var olcer = Object.keys(OZELLIK);
+        if (ks.length >= 2) {
+            if (!ks.every(function (k) { return OZELLIK[k]; })) bot(t('cmp_other'), { k: urunKartlari(ks), n: 'karsilastir' });
+            else bot(t('cmp_res'), { c: ks.slice(0, 3), n: 'karsilastir' }), bot(t('cmp_note'), { k: urunKartlari(ks.slice(0, 3)) });
+            return secenekler([{ t: t('m_quote'), f: function () { teklifAkisi(); } }, uzmanSecenegi(), menuSecenegi()]);
+        }
+        var ilk = ks[0];
+        bot(t(ilk ? 'cmp_q2' : 'cmp_q1'), { n: 'karsilastir' });
+        var liste = olcer.filter(function (k) { return k !== ilk; }).map(function (k) { return { t: URUNLER[k].ad, f: function () { karsilastir(ks.concat([k])); } }; });
+        if (!ilk || OZELLIK[ilk].yer === 'u_inline') liste.push({ t: t('cmp_all'), f: function () { karsilastir(['p17ec', 'p17ecs', 'p2550']); } });
+        secenekler(liste.concat([menuSecenegi()]));
+    }
+    function brosur(u) {
+        bot(t('bro_txt'), { n: 'brosur', k: (u ? [u] : URUN_SIRASI).map(function (k) {
+            return { t: URUNLER[k].ad, u: BASE + 'catalogs/ustech-' + BROSUR[k] + '-brochure.pdf', d: t('bro_pdf'), y: 1 }; }) });
+        secenekler([{ t: t('m_quote'), f: function () { teklifAkisi(u || undefined); } }, uzmanSecenegi(), menuSecenegi()]);
+    }
+    function iletisim() {
+        bot(t('contact_txt', { email: '\u2066info@ustechinnovations.com\u2069', adres: '\u2066600 Park Offices Dr Ste 300, Durham, NC 27713, USA\u2069' }),
+            { n: 'iletisim', k: [{ t: t('contact'), u: sayfaUrl('contact.html') }] });
+        secenekler([uzmanSecenegi(), menuSecenegi()]);
     }
     function urunBulucu() {
         akisBaslat('bulucu');
@@ -737,13 +828,17 @@
             { t: t('m_quote'), f: function () { teklifAkisi(); } }, uzmanSecenegi(), menuSecenegi()
         ]);
     }
+    function sektorOner(k) {
+        var b = sayfaBilgi(SEKTORLER[k]);
+        akisBaslat('bulucu');
+        bot(t('sec_res'), { k: [{ t: b.t, u: sayfaUrl(SEKTORLER[k]), d: b.s }] });
+        sektorNerede(k);
+    }
     function sektor() {
         bot(t('sec_q'));
         var liste = Object.keys(SEKTORLER).map(function (k) {
             return { t: t(k), f: function () {
-                var b = sayfaBilgi(SEKTORLER[k]);
-                bot(t('sec_res'), { k: [{ t: b.t, u: sayfaUrl(SEKTORLER[k]), d: b.s }] });
-                sektorNerede(k);
+                sektorOner(k);
             } };
         });
         liste.push({ t: t('sec_other'), f: function () { bot(t('sec_other_txt')); uzmanAkisi(); } });
@@ -758,17 +853,38 @@
         liste.push(menuSecenegi());
         secenekler(liste);
     }
-    function teklifAkisi(onSecili, bas) {
+    /* 25.12.2026: urun -> ne olculecek -> nerede -> bugunku yontem -> form. "Nerede" urunden belliyse, ikisi de analizor degilse sorulmaz.
+       neOlculecek: ziyaretci zaten yazdiysa (serbest soru) yeniden sorulmaz. */
+    function teklifAkisi(onSecili, bas, neOlculecek, sessiz) {
         akisBaslat('quote', {}, bas);
         function uygulama(urun) {
             akis.veri.urun = urun;
+            if (neOlculecek) { akis.veri.uygulama = neOlculecek; return teklifYer(); }
             akis.adim = 'uygulama';
             bot(t('q_app'));
             secenekler([menuSecenegi()]);
             girdi.focus();
         }
-        if (onSecili) { kullanici(URUNLER[onSecili].ad); uygulama(URUNLER[onSecili].form); }
+        if (onSecili) { if (!sessiz) kullanici(URUNLER[onSecili].ad); uygulama(URUNLER[onSecili].form); }
         else urunSecimi(t('q_prod'), uygulama);
+    }
+    function formdanUrun(ad) { return URUN_SIRASI.filter(function (k) { return URUNLER[k].form === ad; })[0]; }
+    var YER_ADI = { u_inline: 'Inline (production line)', u_lab: 'Laboratory / at-line', u_hand: 'Handheld, on site' };
+    function teklifYer() {
+        var u = formdanUrun(akis.veri.urun);
+        if (u && !OZELLIK[u]) { akis.adim = null; return formGoster(); }
+        if (u) { akis.veri.yer = YER_ADI[OZELLIK[u].yer]; return teklifYontem(); }
+        akis.adim = 'yer'; bot(t('sec_where')); yerDugmeleri();
+    }
+    function yerDugmeleri() {
+        secenekler(['u_inline', 'u_lab', 'u_hand'].map(function (k) { return { t: t(k), f: function () { akis.veri.yer = YER_ADI[k]; teklifYontem(); } }; })
+            .concat([{ t: t('skip'), ikincil: true, f: function () { teklifYontem(); } }, menuSecenegi()]));
+    }
+    function teklifYontem() { akis.adim = 'yontem'; bot(t('q_method')); yontemDugmeleri(); }
+    var YONTEM_ADI = { qm_lab: 'Own laboratory', qm_ext: 'External laboratory', qm_nir: 'NIR instrument', qm_none: 'Not measured yet' };
+    function yontemDugmeleri() {
+        secenekler(Object.keys(YONTEM_ADI).map(function (k) { return { t: t(k), f: function () { akis.veri.yontem = YONTEM_ADI[k]; akis.adim = null; formGoster(); } }; })
+            .concat([{ t: t('skip'), ikincil: true, f: function () { akis.adim = null; formGoster(); } }, menuSecenegi()]));
     }
     function destekAkisi(bas) {
         akisBaslat('support', {}, bas);
@@ -780,6 +896,7 @@
             girdi.focus();
         });
     }
+    function insan() { akisBaslat('expert'); akis.adim = 'mesaj'; bot(t('human'), { n: 'insan' }); secenekler([menuSecenegi()]); girdi.focus(); }
     function sorunSor() { akis.adim = 'sorun'; bot(t('s_issue')); secenekler([menuSecenegi()]); girdi.focus(); }
     function uzmanAkisi() {
         akisBaslat('expert');
@@ -789,7 +906,7 @@
         girdi.focus();
     }
     function yazilim() {
-        bot(t('sw_txt'), { k: [
+        bot(t('sw_txt'), { n: 'indir', k: [
             { t: 'caliX', u: sayfaUrl('product-calix.html') + '#software-portal', d: urunAciklama('calix') },
             { t: 'ProChem', u: sayfaUrl('product-prochem.html') + '#software-portal', d: urunAciklama('prochem') }
         ] });
@@ -816,6 +933,20 @@
             faqListe = liste;
             cb(liste);
         }).catch(function () { faqListe = null; cb(null); });
+    }
+    // Blog yazilari: liste sayfasindan ziyaretci dilinde okunur; haftalik yeni yazilar kendiliginden gelir
+    function blogYukle(cb) {
+        if (blogListe) return cb(blogListe);
+        fetch(sayfaUrl('knowledge-blogs.html'), { credentials: 'same-origin' }).then(function (r) {
+            if (!r.ok) throw new Error(r.status); return r.text();
+        }).then(function (html) {
+            var belge = new DOMParser().parseFromString(html, 'text/html');
+            blogListe = Array.prototype.map.call(belge.querySelectorAll('.blog-card'), function (k) {
+                var a = k.querySelector('a[href*="blog-"]'), b = k.querySelector('h3'), o = k.querySelector('p');
+                return a && b ? { url: a.getAttribute('href').split('/').pop(), t: b.textContent.trim(), s: o ? o.textContent.trim() : '' } : null;
+            }).filter(function (b) { return b && IZINLI_SAYFALAR.test(b.url); });
+            cb(blogListe);
+        }).catch(function () { cb([]); });
     }
     function sss() {
         sssYukle(function (liste) {
@@ -845,7 +976,9 @@
         girdi.value = ''; girdi.style.height = 'auto';
         kullanici(x);
         secenekEl.innerHTML = '';
-        if (akis && akis.adim === 'uygulama') { akis.veri.uygulama = x; akis.adim = null; return formGoster(); }
+        if (akis && akis.adim === 'uygulama') { akis.veri.uygulama = x; return teklifYer(); }
+        if (akis && akis.adim === 'yer') { akis.veri.yer = x; return teklifYontem(); }
+        if (akis && akis.adim === 'yontem') { akis.veri.yontem = x; akis.adim = null; return formGoster(); }
         if (akis && akis.adim === 'seri') { akis.veri.seri = x; return sorunSor(); }
         if (akis && akis.adim === 'sorun') { akis.veri.sorun = x; akis.adim = null; return formGoster(); }
         if (akis && akis.adim === 'mesaj') { akis.veri.mesaj = x; akis.adim = null; return formGoster(); }
@@ -857,7 +990,11 @@
     }
 
     // Durak kelimeleri NORMALLESTIRILMIS bicimde (aksansiz, ı -> i)
-    var DURAK = /^(the|and|for|with|what|how|does|can|you|your|are|is|of|in|on|to|an|do|my|we|our|which|there|have|bir|ve|ile|icin|mi|mu|ne|nasil|nedir|neler|var|bu|su|da|de|ki|olan|olur|olacak|midir|hangi|kadar|kac|le|la|les|des|du|un|une|et|est|pour|avec|quel|quelle|comment|der|die|das|und|ist|mit|fur|ein|eine|wie|was|welche|el|los|las|es|con|para|que|una|del|como|cual)$/;
+    var DURAK = /^(tell|anlat|book|the|and|for|with|what|how|does|can|you|your|are|is|of|in|on|to|an|do|my|we|our|which|there|have|bir|ve|ile|icin|mi|mu|ne|nasil|nedir|neler|var|bu|su|da|de|ki|olan|olur|olacak|midir|hangi|kadar|kac|le|la|les|des|du|un|une|et|est|pour|avec|quel|quelle|comment|der|die|das|und|ist|mit|fur|ein|eine|wie|was|welche|el|los|las|es|con|para|que|una|del|como|cual|i|me|want|need|would|like|please|it|this|that|be|use|any|get|istiyorum|lazim|lutfen|bana|bizim|sizin|je|veux|voudrais|vous|nous|dans|au|aux|ich|mochte|brauche|wir|sie|ihr|ihre|im|am|zu|quiero|necesito|en|su|sus|mi|mis|hay|se|al)$/;
+    // "olcmek" turu fiiller her sayfada gecer; konu kelimesi sayilmaz
+    var OLCUM = /^(process(ing)?|isleme|traitement|verarbeitung|procesamiento|معالجه|measur\w*|test|testing|analy[sz]\w*|olc(mek|um|umu|er|uyor|ebilir)\w*|analiz\w*|mesurer?|mesurez|messen|messung|gemessen|medir|medicion|mide|analizar|قياس|اقيس|اريد|تحليل|هل|في|من|测量|测|我想|想测|分析)$/;
+    // Arapca on ekler (ve/ile/icin + belirlilik takisi) eslesmeyi bozmasin
+    function arKok(w) { return LANG === 'ar' && w.length > 4 ? w.replace(/^(وال|بال|كال|فال|لل|ال)/, '') : w; }
     function normal(s) {
         return (s || '').toLocaleLowerCase(LANG === 'tr' ? 'tr' : undefined)
             .normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i')
@@ -871,16 +1008,16 @@
         try { return new RegExp('[^\\p{L}\\p{N}+]+', 'u'); }
         catch (e) { return /[^0-9a-zÀ-ɏͰ-ϿЀ-ӿ؀-ۿ一-鿿+]+/; }
     })();
-    function kelimeler(n) { return n.split(AYIRICI).filter(Boolean); }
+    function kelimeler(n) { return n.split(AYIRICI).filter(Boolean).map(arKok); }
     function parcala(s) {
         var n = normal(s);
-        var p = kelimeler(n).filter(function (w) { return w.length > 1 && !DURAK.test(w) && !/^[一-鿿]+$/.test(w); });
+        var p = kelimeler(n).filter(function (w) { return w.length > 1 && !DURAK.test(w) && !OLCUM.test(w) && !/^[一-鿿]+$/.test(w); });
         // Cince: bosluk yok -> ikili karakter gruplari
         var cjk = n.match(/[一-鿿]+/g) || [];
         // soru kaliplari ("是多少", "如何", "什么") ve baglac karakterleri ikiliyi anlamsizlastirir -> at
         var CJK_DURAK = /^(多少|什么|如何|怎么|怎样|可以|是否|有没|没有|请问|一下|哪些|哪个|为什|我们|你们|您的)$|[的是吗呢了么和与在有]/;
         cjk.forEach(function (g) {
-            for (var i = 0; i < g.length - 1; i++) { var c = g.substr(i, 2); if (!CJK_DURAK.test(c)) p.push(c); }
+            for (var i = 0; i < g.length - 1; i++) { var c = g.substr(i, 2); if (!CJK_DURAK.test(c) && !OLCUM.test(c)) p.push(c); }
             if (g.length === 1 && !CJK_DURAK.test(g)) p.push(g);
         });
         return p;
@@ -889,7 +1026,7 @@
        ama "hava" -> "havalandirma" gibi ic eslesme yok sayilmaz, kapsam kurali eler).
        Sorudaki kelimelerin en az yarisi bulunmazsa sonuc 0. */
     // 16.12.2026: sik sorularda ayni anlama gelen birkac kelime (sure/time, sertifika/certified); yalniz eslesme icin, sorgu kelime sayisini degistirmez
-    var ESANLAM = { time: ['long', 'duration', 'seconds'], duration: ['long', 'seconds'], certificate: ['certified', 'certification'], certificates: ['certified', 'certification'],
+    var ESANLAM = { trituration: ['soja'], unda: ['un'], sutte: ['sut'], yemde: ['yem'], ette: ['et'], minced: ['ground'], meat: ['beef'], time: ['long', 'duration', 'seconds'], duration: ['long', 'seconds'], certificate: ['certified', 'certification'], certificates: ['certified', 'certification'],
         sure: ['surer', 'suresi'], suresi: ['surer', 'sure'], sertifika: ['sertifikali', 'sertifikasi'], sertifikasi: ['sertifikali', 'sertifika'] };
     function puan(parcalar, alanlar) {
         if (!parcalar.length) return 0;
@@ -901,9 +1038,9 @@
                 if (!a.m) return;
                 if (!a.k) a.k = kelimeler(a.m);
                 var var_ = cjk ? a.m.indexOf(w) >= 0
-                    : a.k.some(function (k) { return adaylar.some(function (x) {
+                    : a.k.some(function (k) { return k !== 'hotelling' && adaylar.some(function (x) {
                         // 16.12.2026: ayni kokten uzun kelimeler (sertifikasi/sertifikali, baglarim/baglanir) de eslesir
-                        return k === x || (x.length >= 3 && k.indexOf(x) === 0) || (k.length >= 4 && x.indexOf(k) === 0 && x.length - k.length <= 3) ||
+                        return k === x || (x.length >= 3 && k.indexOf(x) === 0) || (LANG === 'de' && x.length >= 5 && k.length > x.length && k.indexOf(x) > 0) || (LANG === 'de' && k.length >= 6 && x.length > k.length && x.indexOf(k) > 0) || (k.length >= 4 && x.indexOf(k) === 0 && x.length - k.length <= 3) ||
                             (x.length >= 7 && k.length >= 7 && x.slice(0, 5) === k.slice(0, 5)); }); });
                 if (var_) { toplam += a.w * (w.length > 4 ? 1.5 : 1); bulundu = true; }
             });
@@ -917,12 +1054,67 @@
     }
     /* Niyet: fiyat/teklif -> teklif akisi; ariza/servis -> destek akisi. Soruda urun adi
        geciyorsa o urun on secili gelir. */
-    var NIYET_TEKLIF = /(fiyat|ucret|teklif|kac para|price|pricing|cost|quote|quotation|prix|tarif|devis|preis|angebot|kosten|precio|presupuesto|cotizacion|how much|was kostet|wie viel kostet|combien|cuanto cuesta|cuanto vale|سعر|اسعار|عرض سعر|价格|报价|多少钱)/;
-    var NIYET_DESTEK = /(ariza|bozuk|bozul|hata|calismiyor|servis|tamir|destek|support|repair|broken|error|not working|fault|panne|reparation|assistance|defekt|reparatur|fehler|averia|reparacion|soporte|عطل|اصلاح|دعم|故障|维修|支持|坏了|损坏)/;
+    var NIYET_TEKLIF = /(fiyat|ucret|teklif|kac para|price|pricing|\bcosts?\b|quote|quotation|how expensive|wie teuer|\bprix|tarif|devis|preis|angebot|kosten\b|precio|presupuesto|cotizacion|how much|was kostet|wie viel kostet|combien (ca )?(cout|vaut)|c.est combien|cuanto cuesta|cuanto vale|\bbuy(ing)?\b|purchas|(want|like|need) to order|place an order|satin al|siparis|\bacheter|\bcommander|\bkaufen|\bbestellen|comprar|شراء|اشتري|购买|采购|订购|想买|سعر|اسعار|عرض سعر|价格|报价|多少钱|价目|价钱|budget|butce|(^|\s)بكم(\s|$))/;
+    var NIYET_DESTEK = /(need help|wrong result|results are wrong|stopped working|tech(nical)? service|teknik servis|service technique|dejo de funcionar|servicio tecnico|ausgefallen|technischen? (service|kundendienst)|توقف|خدم. فني|停止工作|技术服务|\b(a|the|have|has) problem|problem with|\bsorun(um|umuz|u|lar)? var|bir sorun|probleme? (avec|mit)|un probleme|ein problem|un problema|problema con|مشكل|有问题|出问题|repar|tamir|ariza|bozuk|bozul|\bhata(si|sini|li|lar)?\b|calismiyor|servis|yedek parca|spare part|piece.? (de rechange|detachee)|ersatzteil|repuesto|recambio|قطع. غيار|قطع غيار|خطا|备件|配件|报错|tamir|destek|support|repair|broken|error|erreur|not working|fault|panne|reparation|assistance|defekt|reparatur|fehler|averia|reparacion|soporte|عطل|اصلاح|دعم|故障|维修|支持|坏了|损坏)/;
     /* 16.12.2026: yeni niyetler. ProChem Mobile (destek / gizlilik / hesap silme sayfalari yalniz Ingilizce), yazilim indirme, cihaz acilmiyor. */
     var NIYET_MOBIL = /(prochem ?mobile|mobile app|mobil uygulama|application mobile|mobile anwendung|aplicacion movil|تطبيق|移动应用|手机应用|delete (my )?account|account deletion|hesab\w* (sil|kapat)|supprimer.{0,20}compte|konto l.schen|eliminar.{0,20}cuenta|حذف الحساب|删除账)/;
-    var NIYET_INDIR = /(download|installer|setup file|software update|indir(?!im)|yazilim.{0,14}(yukle|kur)|telecharg|herunterlad|descarg|تنزيل|تحميل|下载)/;
-    var NIYET_ACILMIYOR = /(turn(s|ing)? on|power(s|ing)? on|start(s|ing)? up|(does|do|did|is|are|was|has)(n.?t| not) (work|start|turn|respond|power|boot)|won.?t (start|turn|boot|work)|no power|not respond|acilmiyor|calismiyor|ne fonctionne pas|ne demarre pas|funktioniert nicht|startet nicht|no funciona|no enciende|لا يعمل|不工作|无法开机|打不开)/;
+    var NIYET_INDIR = /((latest|newest) .{0,14}version|(derniere|neueste|ultima) .{0,14}version|son surum|((installation|install|setup)s?.?(file|datei|package)|fichier d.install|kurulum dosya|instalador|archivo de instal|ملف (ال)?تثبيت|安装(包|文件|程序))|download|installer|setup file|software update|indir(?!im)|yazilim.{0,14}(yukle|kur)|telecharg|herunterlad|descarg|تنزيل|تحميل|احمل|下载)/;
+    var NIYET_ACILMIYOR = /(turn(s|ing)? on|power(s|ing)? on|start(s|ing)? up|(does|do|did|is|are|was|has)(n.?t| not) (work|start|turn|respond|power|boot)|won.?t (start|turn|boot|work)|no power|not respond|acilmiyor|calismiyor|ne fonctionne pas|ne demarre pas|funktioniert nicht|startet nicht|geht nicht an|schaltet.{0,12}nicht|ne s.allume pas|(won.?t|can.?t|cannot|not) connect|baglan(mi|ami)yor|ne se connecte pas|verbindet sich nicht|keine verbindung|no se conecta|لا يتصل|连不上|连接不上|无法连接|no funciona|no (se )?(enciende|prende|arranca)|لا يعمل|لا تعمل|لا يشتغل|لا تشتغل|不工作|无法开机|打不开)/;
+    /* 25.12.2026: gunluk dildeki sorular -> SSS maddesi. f = faq.html'deki sira (0'dan; 7 dilde ayni). YENI SSS HEP SONA EKLENIR;
+       araya eklenirse buradaki numaralar da degisir. Dogrulama: node _kontrol/asistan_test/test.js. Desenler normal() cikisina gore (aksansiz, kucuk harf). */
+    var KALIB = 'calibrat|kalibr|etalonn|معاير|校准|标定';
+    var KONULAR = [
+        [10, /warrant|guarante|garanti|garantia|gewahrleist|\bcovered\b|coverage period|ضمان|مضمون|保修|质保|包修/],
+        [28, /atex|explos|ex-?proof|patlayici|patlama|antideflagr|\bex[- ]?(bereich|zone|area|ortam|schutz)|hazardous area|انفجار|防爆|爆炸/],
+        [29, /\bce[- ]*(mark|cert|belge|isaret|sertifika|zeichen|kennz|zertif|认证|标志)|(certifi\w*|marquage|marcado|شهاده|علامه)[^a-z]{1,2}ce\b/],
+        [13, /part ?11|21 ?cfr|\bfda\b/],
+        [22, /\broi\b|payback|pays? off|worth (it|the)|geri oder|rentab|lohnt|return on invest|amorti|geri odeme|yatirim|retour sur invest|investition|inversion|استثمار|投资|回报/],
+        [7, ['damaged|hasarli|zedelen|endommag|beschadigt|danado|متضرر|تالف|破损|损伤', 'starch|nisasta|amidon|starke|almidon|نشا|淀粉']],
+        [14, /internet|offline|cevrimdisi|cevrim disi|hors ligne|sin conexion|انقطع|انقطاع|离线|断网|network.{0,12}(down|drop|fail|outage)|\bag\w*.{0,12}(kesil|gider|kopar)|reseau.{0,12}(tomb|coup|panne)|netz\w*.{0,12}ausf|cae la red/],
+        [6, /(without|sans|ohne|\bsin|دون|بدون) .{0,14}(grind|broy|mahl|moler|طحن)|ogutmeden|不.{0,4}(研磨|粉碎|磨)|unground|whole grain/],
+        [12, /closed.?loop|kapali (dongu|cevrim)|boucle fermee|geschlossen\w* regel|lazo cerrado|حلقه مغلق|闭环|(automatic|otomatik|automatique|automatisch|自动|تلقاي).{0,18}(adjust|control|process|ayar|kontrol|proses|regl|regel|prozess|调|控|ajust)|(adjust|control|process|ayar|proses|regler|procede|prozess|ajustar|proceso|ضبط|العملي).{0,24}(automatic|otomatik|automatiq|automatisch|تلقاي|自动)/],
+        [9, /path ?length|yol uzunlu|trajet optique|schichtdicke|weglange|paso optico|طول المسار|光程/],
+        [3, /wave ?length|spectral range|dalga ?(boy|band)|longueurs? d.onde|wellenlang|longitud(es)? de onda|موجي|波长|波段/],
+        [19, ['how many|how big|how large|minimum|number of|enough|kac|ne kadar|sayisi|combien|nombre|wie ?viel|anzahl|cuant|numero de|عدد|كم|多少|几个|数量', 'sample|numune|ornek|echantillon|probe|muestra|calibration set|training set|عين|样品|样本']],
+        [20, ['transfer|aktar|ubertrag|تحويل|نقل|转移|re-?use|\\bold\\b|existing|\\beski|mevcut|ancien|reutilis|existant|\\balte|weiterverwend|vorhanden|antigu|reutiliz|existente|قديم|以前|原有|旧|现有', KALIB]],
+        [16, ['share|paylas|partag|teilen|compart|مشارك|共享|共用', KALIB]],
+        [18, /outlier|(strange|unusual) sample|sample.{0,12}(strange|unusual|different)|aykiri|aberrant|ausrei|atipic|شاذ|异常值|离群/],
+        [21, /algorithm|algoritma|algorithme|algoritmo|خوارزم|算法/],
+        [4, /\bppm\b|\btraces?\b|\beser (mik|bil|ele)|spurenst|\btrazas?\b|ضييله|痕量/],
+        [25, /\btrain(ing)?\b|egitim|\bformation|\bformacion|\bschul(en|ung)|capacitacion|تدريب|培训/],
+        [8, ['window|pencere|fenetre|fenster|ventana|نافذ|窗口|视窗', 'clean|temiz|protect|koru|nettoy|reinig|sauber|limpi|dirt|kirl|propre|schmutz|suci|تنظيف|نظيف|حماي|清洁|保护|脏']],
+        [24, /maintenance|maintain|\bclean|bakim|temizl|entretien|nettoy|gewartet|wartung|\bwarten\b|servic(ed|ing)|entreten|维修保养|reinig|mantenimiento|limpi|صيان|تنظيف|保养|维护|清洁/],
+        [26, /\binstall(?!er)|\bmount|\bmonte|montaj|kurulum|installi|\binstala|einbau|montier|\bmontar|تركيب|安装/],
+        [30, ['connect|bagla|relier|raccord|verbind|anschlie|conect|اوصل|توصيل|اتصال|连接|连到', '\\bpc\\b|computer|bilgisayar|ordinateur|ordenador|computador|network|\\bag|reseau|netzwerk|\\bred\\b|cable|网线|كمبيوتر|حاسوب|شبك|电脑|计算机|网络']],
+        [11, /\bplc\b|scada|(control|kontrol|controle|control de) ?sistem|control system|kontrol sistem|systeme de (controle|commande)|leitsystem|steuerungssystem|sistema de control|نظام (ال)?تحكم|控制系统|\bdcs\b|automate|\bsps\b|automata|profinet|modbus|profibus|\bopc\b/],
+        [27, /measur\w* time|analysis time|(olcum|analiz) (sure|zaman)|temps (de mesure|d.analyse)|(mess|analyse)(dauer|zeit)|tiempo de (medic|analis)|زمن|测量时间|分析时间|real time|gercek zamanli|temps reel|echtzeit|tiempo real|الوقت الفعلي|实时|\brapide\b|\bschnell\b|\brapido\b|速度|كم يستغرق|how (fast|quick|long)|seconds|how many minutes|kac (saniye|dakika)|combien de (minutes|secondes)|wie ?viele (minuten|sekunden)|cuantos (minutos|segundos)|几分钟|ne kadar (sur|zaman)|(en )?combien de temps|wie (schnell|lange)|cuanto tiempo|cuanto tarda|سرع|كم من الوقت|كم (ثاني|دقيق)|多久|多长时间|几秒|多快/],
+        [0, /use chemical|need chemical|chemicals|reagent|kimyasal (madde|kullan)|reaktif|produits? chimique|reactif|chemikalie|productos? quimic|reactivo|مواد كيمياي|化学试剂|化学品|试剂/],
+        [1, /accura|precise|how exact|dogru|hassas|precision|genau|\bpreciso|exactitud|\btrust|\bprazis|reliab|guvenilir|fiab|zuverlass|موثوق|دقه|准确|精度|精确|可靠/],
+        [6, /liquid|\bsivi|flussig|سوايل|سايل|液体/],
+        [15, /\bpdf\b|\bexcel\b|\bcsv\b|\breports?\b|rapor|rapports?\b|bericht|informes?\b|تقرير|تقارير|报告|报表/],
+        [2, ['diode|diyot|filter|filtre|filtro|مرشح|فلتر|二极管|滤光|ft-?nir', 'difference|fark|unterschied|diferencia|فرق|区别|versus|\\bvs\\b|不同']]
+    ].map(function (k) { return { f: k[0], r: (Array.isArray(k[1]) ? k[1] : [k[1]]).map(function (x) { return typeof x === 'string' ? new RegExp(x) : x; }) }; });
+    function konuBul(n) {
+        return KONULAR.filter(function (k) { return k.r.every(function (r) { return r.test(n); }); }).map(function (k) { return k.f; }).slice(0, 2);
+    }
+    var NIYET_KARSILASTIR = /compar|difference|versus|\bvs\b|karsilastir|kiyasla|\bfark(i|lari)?\b|unterschied|vergleich|diferencia|فرق|قارن|مقارن|区别|比较|对比|不同/;
+    var CIHAZ = /analy[sz]|analiz|device|instrument|product|cihaz|urun|model|appareil|produit|gerat|equipo|producto|جهاز|اجهز|منتج|设备|仪|产品|型号/;
+    var NIYET_BROSUR = /document(s|ation)?\b|dokuman|\bdokument|documento|وثايق|brochure|brosur|catalog|katalog|datasheet|data sheet|fiche technique|datenblatt|prospekt|broschure|folleto|ficha tecnica|كتيب|كتالوج|宣传册|手册|资料/;
+    var NIYET_ILETISIM = /\byour (e-?)?mail|mail adres|votre e-?mail|\bsu e-?mail|per e-?mail|(contact|reach|email|call) you|ulas(abil|ir|ma)|(vous|nous) (contacter|joindre)|kontaktieren|(sie|euch) erreichen|contactar|التواصل معكم|اتواصل|اتصل بكم|联系(你|您|贵)|\b(your|email|e-mail) address|where are you|office address|ofisiniz|\bburos?\b|vos bureaux|su(s)? oficina|مكتبكم|مقركم|شركتكم|(公司|你们|总部).{0,4}(在哪|什么地方|位置)|your (office|location|email|phone)|located|phone number|adres(iniz|i)|e-?posta(niz| adres)|telefon|iletisim bilgi|(votre|quelle) adresse|adresse e-?mail|ihr standort|ihre (adresse|e-?mail)|e-?mail-?adresse|donde estan|ubicad|su (direccion|correo)|direccion de|عنوان|بريدكم|هاتف|رقم|地址|邮箱|电话|联系方式/;
+    var CANLI = /canli (destek|yardim|sohbet)|live (support|chat)|(real|human) (person|agent)|chat en (direct|vivo)|live-?chat|人工/;
+    var NIYET_INSAN = /chat with|quelqu.un|jemandem|alguien|مع احد|聊聊|(real|live|human|actual) (person|agent|human|being|support)|(talk|speak|chat) (to|with)|\bhuman\b|\b(from|your|the) sales\b|sales (team|rep)|satis (ekib|temsil|departman)|commercial\b|vertrieb\b|verkaufer|vendedor|المبيعات|销售|distributor|dealer|reseller|(to|an|your) (expert|specialist|engineer)|uzman(la|iniz|a |dan)|(a|avec) un expert|einem experten|(con|a) un experto|خبير|专家|yetkili|temsilci|gercek (bir )?(kisi|insan)|biriyle|bayi|distributor|parler a|conseiller|un humain|distributeur|revendeur|mit (einem|einer) (mensch|mitarbeiter|berater|person)|handler|vertriebspartner|hablar con|\bpersona\b|asesor|distribuidor|التحدث|موظف|مندوب|موزع|وكيل|人工|真人|客服|经销商|代理/;
+    var SEKTOR_TARIF = [
+        ['sec_dairy', /dair(y|ies)|\bsut\b|mandira|laiti?er|molkerei|milchindustrie|lacteo|البان|乳制品|乳业|奶制品/],
+        ['sec_chem', /pharma|\bilac|chemical|kimya|chimi|chemie|chemisch|quimic|farmac|ادويه|كيمياي|دوايي|制药|化工|医药/],
+        ['sec_food', /\bfood|\bfeed|\bgida|\byem|aliment|lebensmittel|futtermittel|pienso|اغذيه|اعلاف|食品|饲料/]
+    ];
+    /* Urun turu tarifleri (urun adi yazilmadan) */
+    var TARIF = [
+        [['trueline'], /handheld|hand-held|portable|\bcarry\b|tasinabilir|el (cihaz|tipi)|portatif|tragbar|handgerat|portatil|de mano|محمول|يدوي|手持|便携/],
+        [['tornado'], /\bgrind|ogut(me|ucu|mek)|broy(eur|age|er)|mahl(en|gut|werk)|labormuhle|\bmoler\b|molienda|طحن|研磨|粉碎/],
+        [['master', 'tornado'], /benchtop|bench-top|masaustu|paillasse|appareil de table|tischgerat|sobremesa|جهاز مكتبي|台式/],
+        [['p17ec', 'p17ecs', 'p2550'], /\binline\b|in-line|hat ici|(analyseur|mesure|capteur)s? en ligne|en linea|在线(分析|测|检)|على خط الانتاج/]
+    ];
     function mobilBilgi() {
         bot(t('mobile_txt'), { k: [
             { t: 'ProChem Mobile Support', u: BASE + 'prochem-mobile-support.html', d: 'Contact, access, Bluetooth connection and account questions for the ProChem Mobile app.' },
@@ -933,12 +1125,19 @@
     }
     function urunBul(n) {
         // uzun ad once: "proline17ecs" icinde "proline17ec" de gecer
-        var bitisik = n.replace(/\s+/g, '');
+        return urunlerBul(n)[0] || null;
+    }
+    var TAKMA = { master: ['masterline'], trueline: ['trueline'], tornado: ['tornado'], starch: ['starchqc'], p2550: ['2550'], p17ecs: ['17ecs'], p17ec: ['17ec'] };
+    function urunlerBul(n) {
+        var bitisik = n.replace(/[\s-]+/g, ''), bulunan = [];
         var sirali = URUN_SIRASI.slice().sort(function (a, b) { return URUNLER[b].ad.length - URUNLER[a].ad.length; });
         for (var i = 0; i < sirali.length; i++) {
-            if (bitisik.indexOf(normal(URUNLER[sirali[i]].ad).replace(/\s+/g, '')) >= 0) return sirali[i];
+            var k = sirali[i], adlar = [normal(URUNLER[k].ad).replace(/\s+/g, '')].concat(TAKMA[k] || []);
+            for (var j = 0; j < adlar.length; j++) if (bitisik.indexOf(adlar[j]) >= 0) {
+                bulunan.push([bitisik.indexOf(adlar[j]), k]); bitisik = bitisik.split(adlar[j]).join(Array(adlar[j].length + 1).join('#')); break;
+            }
         }
-        return null;
+        return bulunan.sort(function (a, b) { return a[0] - b[0]; }).map(function (x) { return x[1]; });
     }
     function niyetSecenekleri(x, bas) {
         var n = normal(x), liste = [], urun = urunBul(n);
@@ -952,38 +1151,67 @@
         var p = parcala(x);
         var bas = Math.max(0, durum.log.length - 1);   // ziyaretcinin sorusu: e-postadaki ozet buradan baslar
         var niyet = niyetSecenekleri(x, bas);
+        var n = normal(x), urunler = urunlerBul(n), konu = konuBul(n);
+        // Iki urun adi + "fark/karsilastir": tablo
+        if (urunler.length >= 2 && (NIYET_KARSILASTIR.test(n) || (!konu.length && !NIYET_TEKLIF.test(n) && !NIYET_BROSUR.test(n) && !NIYET_INDIR.test(n) && urunler.every(function (k) { return OZELLIK[k]; })))) { akis = null; karsilastir(urunler.slice(0, 3)); return; }
+        if (NIYET_KARSILASTIR.test(n) && /essential|advanced/.test(n)) {
+            akis = null; bot(t('found_pages'), { n: 'karsilastir', k: [{ t: 'ProLine2550 Essential / Advanced', u: sayfaUrl('product-proline-2550.html') + '#comparison' }] }); sonrasi(); return;
+        }
         // Fiyat sitede yazmiyor: aramada zayif eslesmeler ("kac" -> "kacinir") yerine dogrudan teklif yolu
-        if (NIYET_TEKLIF.test(normal(x))) { bot(t('price')); secenekler(niyet.concat([menuSecenegi()])); return; }
-        if (NIYET_MOBIL.test(normal(x))) { mobilBilgi(); return; }
+        if (NIYET_TEKLIF.test(n) || (urunler.length && /ne kadar[\s?]*$/.test(n))) {
+            bot(t('price'), { n: 'teklif' });
+            secenekler([{ t: t('m_quote'), f: function () { teklifAkisi(urunler[0], bas); } }, menuSecenegi()]); return;
+        }
+        if (CANLI.test(n)) { insan(); return; }
+        if (NIYET_MOBIL.test(n)) { mobilBilgi(); return; }
+        if (NIYET_BROSUR.test(n)) { akis = null; brosur(urunler[0]); return; }
         // "cihaz acilmiyor / does not turn on": belirsiz SSS eslesmeleri yerine dogrudan destek yolu
-        if (NIYET_ACILMIYOR.test(normal(x))) { bot(t('intent')); secenekler(niyet.concat([uzmanSecenegi(), menuSecenegi()])); return; }
+        if (NIYET_ACILMIYOR.test(n) || (NIYET_DESTEK.test(n) && !konu.length && !/support(s|ed)?\b.{0,20}(fda|pls|plc)/.test(n))) {
+            bot(t('intent'), { n: 'destek' }); secenekler([{ t: t('m_support'), f: function () { destekAkisi(bas); } }, uzmanSecenegi(), menuSecenegi()]); return;
+        }
+        if (NIYET_INDIR.test(n)) { akis = null; yazilim(); return; }
+        if (!konu.length) {
+            if (NIYET_INSAN.test(n)) { insan(); return; }
+            if (NIYET_ILETISIM.test(n)) { akis = null; iletisim(); return; }
+            if (NIYET_KARSILASTIR.test(n) && (urunler.length || CIHAZ.test(n))) { akis = null; karsilastir(urunler.filter(function (k) { return OZELLIK[k]; })); return; }
+            var cozum = /solution|cozum|losung|solucion|industr|sektor|sector|secteur|branche|fabrik|factory|plant\b|usine|حل|قطاع|مصنع|مصانع|行业|方案|工厂/.test(n);
+            if (cozum && !urunler.length) for (var s = 0; s < SEKTOR_TARIF.length; s++) if (SEKTOR_TARIF[s][1].test(n)) { sektorOner(SEKTOR_TARIF[s][0]); return; }
+            if (!urunler.length) for (var i = 0; i < TARIF.length; i++) if (TARIF[i][1].test(n)) {
+                akis = null; sonuc(TARIF[i][0], TARIF[i][0].length === 3 ? t('pf_inline_note') : '', TARIF[i][0].length === 1 ? TARIF[i][0][0] : undefined); return;
+            }
+        }
         var benim = nesil;
-        sssYukle(function (liste) {
+        sssYukle(function (liste) { blogYukle(function (bloglar) {
             if (benim !== nesil) return;   // bu arada baska bir akis baslatildi
             akis = null;
             var sssSonuc = (liste || []).map(function (s) {
                 return { s: s, p: puan(p, [{ m: normal(s.q), w: 3 }, { m: normal(s.a), w: 1 }]) };
             }).filter(function (r) { return r.p >= 2.5; }).sort(function (a, b) { return b.p - a.p; }).slice(0, 2);
+            // Gunluk dil eslesmesi varsa o maddeler gosterilir (kelime eslesmesinden guvenilir)
+            var kesin = konu.map(function (i) { return (liste || [])[i]; }).filter(Boolean);
+            if (kesin.length) sssSonuc = kesin.map(function (s) { return { s: s, p: 99 }; });
 
             var sayfalar = [];
             if (LANG === 'en') {
                 (window.__ustechSearchDb || []).forEach(function (r) {
-                    if (!IZINLI_SAYFALAR.test(r.url)) return;
-                    sayfalar.push({ url: r.url, t: r.title, s: r.snippet, p: puan(p, [{ m: normal(r.title), w: 3 }, { m: normal(r.keywords), w: 2 }, { m: normal(r.snippet), w: 1 }]) * (r.url.indexOf('blog-') === 0 ? 1 : 1.6) });
+                    if (!IZINLI_SAYFALAR.test(r.url) || /^blog-/.test(r.url)) return;
+                    sayfalar.push({ url: r.url, t: r.title, s: r.snippet, p: puan(p, [{ m: normal(r.title), w: 3 }, { m: normal(r.keywords), w: 2 }, { m: normal(r.snippet), w: 1 }]) * 1.6 });
                 });
             } else {
                 var d = dizin();
                 Object.keys(d).forEach(function (u) {
                     if (!IZINLI_SAYFALAR.test(u) || !d[u][LANG]) return;
                     var r = d[u][LANG];
-                    sayfalar.push({ url: u, t: r.t, s: r.s, p: puan(p, [{ m: normal(r.t), w: 3 }, { m: normal(r.k), w: 2 }, { m: normal(r.s), w: 1 }]) * (u.indexOf('blog-') === 0 ? 1 : 1.6) });
+                    sayfalar.push({ url: u, t: r.t, s: r.s, p: puan(p, [{ m: normal(r.t), w: 3 }, { m: normal(r.k), w: 2 }, { m: normal(r.s), w: 1 }]) * 1.6 });
                 });
             }
             var gorulen = {};
             sayfalar = sayfalar.filter(function (r) { return r.p >= 2; }).sort(function (a, b) { return b.p - a.p; })
-                .filter(function (r) { if (gorulen[r.url]) return false; gorulen[r.url] = 1; return true; }).slice(0, 3);
+                .filter(function (r) { if (gorulen[r.url]) return false; gorulen[r.url] = 1; return true; }).slice(0, kesin.length ? 1 : 3);
+            var yazilar = bloglar.map(function (b) { return { b: b, p: puan(p, [{ m: normal(b.t), w: 3 }, { m: normal(b.s), w: 0.9 }]) }; })
+                .filter(function (r) { return r.p >= 2.3; }).sort(function (a, b) { return b.p - a.p; }).slice(0, 2);
 
-            if (!sssSonuc.length && !sayfalar.length) {
+            if (!sssSonuc.length && !sayfalar.length && !yazilar.length) {
                 if (niyet.length) { bot(t('intent')); secenekler(niyet.concat([menuSecenegi()])); return; }
                 bot(t('none'));
                 secenekler([
@@ -995,12 +1223,15 @@
             }
             if (sssSonuc.length) bot(t('found_faq'), { f: sssSonuc.map(function (r) { return r.s; }) });
             if (sayfalar.length) bot(t('found_pages'), { k: sayfalar.map(function (r) { return { t: r.t, u: sayfaUrl(r.url), d: r.s }; }) });
+            if (yazilar.length) bot(t('found_blog'), { k: yazilar.map(function (r) { return { t: r.b.t, u: sayfaUrl(r.b.url), d: r.b.s }; }) });
             bot(t('helped'));
+            // Urun/malzeme sorusu: yazdigi metin teklif talebine tasinir
+            if (!kesin.length && !niyet.length) niyet = [{ t: t('m_quote'), f: function () { teklifAkisi(urunler[0], bas, x); } }];
             secenekler(niyet.concat([
                 { t: t('fwd'), f: function () { akisBaslat('expert', { mesaj: x }, bas); formGoster(); } },
                 menuSecenegi()
             ]));
-        });
+        }); });
     }
 
     /* ------------------------------------------------------------------ */
@@ -1074,6 +1305,8 @@
             'Request type: ' + TUR_ADI[tur],
             v.urun ? 'Product: ' + v.urun : (tur !== 'expert' ? 'Product: not sure yet' : ''),
             v.uygulama ? 'Application / parameters: ' + v.uygulama : '',
+            v.yer ? 'Where: ' + v.yer : '',
+            v.yontem ? 'Current method: ' + v.yontem : '',
             tur === 'support' ? 'Serial number: ' + (v.seri || '-') : '',
             v.sorun ? 'Issue: ' + v.sorun : '',
             v.mesaj ? 'Message: ' + v.mesaj : '',

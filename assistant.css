@@ -154,6 +154,14 @@ html.ua-kilit .back-to-top-btn { display: none !important; }
 .ua-secenek.ua-ikincil { border-color: var(--ua-cizgi); color: var(--ua-yazi-2); }
 .ua-secenek.ua-ikincil:hover { background: var(--ua-zemin-2); color: var(--ua-yazi); }
 
+/* ---- Karsilastirma tablosu ---- */
+.ua-mesaj:has(.ua-tablo) { max-width: 100%; width: 100%; box-sizing: border-box; }
+.ua-tablo { display: table !important; /* index.css telefonda tablolari block yapiyor */ width: 100%; margin-top: 8px; border-collapse: collapse; table-layout: fixed; font-size: 0.78rem; line-height: 1.35; }
+.ua-tablo th, .ua-tablo td { padding: 5px 4px; text-align: center; vertical-align: middle; overflow-wrap: break-word; word-break: normal; }
+.ua-tablo thead th { font: 700 0.74rem/1.25 var(--font-title, 'Outfit', sans-serif); border-bottom: 2px solid var(--ua-altin); }
+.ua-tablo td + td { border-inline-start: 1px solid var(--ua-cizgi); }
+.ua-tablo-baslik th { padding: 4px; background: var(--ua-zemin-2); color: var(--ua-yazi-2); font-weight: 600; font-size: 0.72rem; }
+
 /* ---- Form ---- */
 .ua-form { margin-top: 10px; padding: 14px; background: #fff; border: 1px solid var(--ua-cizgi); border-radius: 14px; display: grid; gap: 10px; }
 .ua-etiket { display: grid; gap: 4px; font-size: 0.78rem; font-weight: 600; color: var(--ua-yazi-2); }
