@@ -8803,3 +8803,24 @@ html { scroll-padding-top: 90px; }
 @media (max-width: 340px) {
     main a[href^="mailto:"] { font-size: 0.75rem; letter-spacing: -0.2px; }
 }
+
+/* 25.12.2026: urun ve sektor sayfalarinda ilgili makaleler (i18n/ilgili_yazilar.py) */
+.iy-bolum { border-top: 1px solid var(--border-color); background: var(--bg-primary); }
+.iy-baslik { text-align: center; font-size: 2rem; letter-spacing: -0.5px; margin: 0 0 2rem; }
+.iy-izgara { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.iy-kart { display: flex; flex-direction: column; border: 1px solid var(--border-color); border-radius: 12px; overflow: hidden; background: #fff; color: inherit; text-decoration: none; transition: border-color .2s, box-shadow .2s; }
+.iy-kart:hover, .iy-kart:focus-visible { border-color: var(--accent-gold, #c9a24b); box-shadow: 0 6px 20px rgba(0, 0, 0, .08); }
+.iy-kart img { width: 100%; height: 170px; object-fit: cover; display: block; }
+.iy-metin { display: flex; flex-direction: column; gap: .6rem; padding: 1.25rem; }
+.iy-ad { font-weight: 700; font-size: 1.05rem; line-height: 1.4; color: var(--accent-black); }
+.iy-ozet { font-size: .9rem; line-height: 1.55; color: var(--text-secondary); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+.iy-hepsi { text-align: center; margin: 1.75rem 0 0; }
+@media (max-width: 768px) {
+    .iy-baslik { font-size: 1.5rem; margin-bottom: 1.25rem; }
+    .iy-izgara { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+    .iy-kart { flex-direction: row; align-items: center; }
+    .iy-kart img { width: 96px; height: 96px; flex: none; align-self: stretch; height: auto; min-height: 96px; }
+    .iy-metin { padding: .75rem 1rem; min-width: 0; }
+    .iy-ad { font-size: .95rem; overflow-wrap: anywhere; }
+    .iy-ozet { display: none; }
+}
