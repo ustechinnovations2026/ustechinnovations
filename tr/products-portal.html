@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
 <meta name="robots" content="noindex, follow">
-<meta name="description" content="Tüm USTECH analizörlerini tek bir bulut panelinden izleyin: tüm tesisleriniz için canlı sonuçlar, trendler, alarmlar ve kalite raporları. USTECH Portalını keşfedin.">
-<title>USTECH Portalı: NIR Analizörleri için Bulut İzleme</title>
-<link rel="stylesheet" href="../index.css?v=1.3.3">
+<meta name="description" content="NIR analizörlerinizin ölçümlerini, kalibrasyon metotlarını, lisanslarını ve kullanıcılarını USTECH Portalı ile tarayıcınızdan yönetin.">
+<title>USTECH Portalı: Ölçüm, Metot ve Lisans Yönetimi</title>
+<link rel="stylesheet" href="../index.css?v=1.3.4">
 <!-- Organization + WebSite Schema -->
 <script type="application/ld+json">
 {
@@ -92,13 +92,13 @@
     <link rel="alternate" hreflang="zh" href="https://www.ustechinnovations.com/zh/products-portal.html" />
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="USTECH Innovations">
-    <meta property="og:title" content="USTECH Portalı: NIR Analizörleri için Bulut İzleme">
-    <meta property="og:description" content="Tüm USTECH analizörlerini tek bir bulut panelinden izleyin: tüm tesisleriniz için canlı sonuçlar, trendler, alarmlar ve kalite raporları. USTECH Portalını keşfedin.">
+    <meta property="og:title" content="USTECH Portalı: Ölçüm, Metot ve Lisans Yönetimi">
+    <meta property="og:description" content="NIR analizörlerinizin ölçümlerini, kalibrasyon metotlarını, lisanslarını ve kullanıcılarını USTECH Portalı ile tarayıcınızdan yönetin.">
     <meta property="og:url" content="https://www.ustechinnovations.com/tr/products-portal.html">
     <meta property="og:image" content="https://www.ustechinnovations.com/images/og/products-portal.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="USTECH Portalı: NIR Analizörleri için Bulut İzleme">
+    <meta property="og:image:alt" content="USTECH Portalı: Ölçüm, Metot ve Lisans Yönetimi">
     <meta property="og:locale" content="tr_TR">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="fr_FR">
@@ -107,8 +107,8 @@
     <meta property="og:locale:alternate" content="ar_SA">
     <meta property="og:locale:alternate" content="zh_CN">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="USTECH Portalı: NIR Analizörleri için Bulut İzleme">
-    <meta name="twitter:description" content="Tüm USTECH analizörlerini tek bir bulut panelinden izleyin: tüm tesisleriniz için canlı sonuçlar, trendler, alarmlar ve kalite raporları. USTECH Portalını keşfedin.">
+    <meta name="twitter:title" content="USTECH Portalı: Ölçüm, Metot ve Lisans Yönetimi">
+    <meta name="twitter:description" content="NIR analizörlerinizin ölçümlerini, kalibrasyon metotlarını, lisanslarını ve kullanıcılarını USTECH Portalı ile tarayıcınızdan yönetin.">
     <meta name="twitter:image" content="https://www.ustechinnovations.com/images/og/products-portal.jpg">
     <link rel="manifest" href="../site.webmanifest">
 </head>
@@ -191,106 +191,124 @@
             </ul>
         </div>
     </header>
-<main class="main-content">
-<!-- Portal Hero Section -->
-<section class="hero-cover" style="position: relative; padding: 7rem 2rem 5rem 2rem; background: url('../images/portal_header_bg.webp?v=1.0.5') no-repeat center center; background-size: cover; display: flex; align-items: center; overflow: hidden; border-bottom: 1px solid var(--border-color);">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 11, 16, 0.6) 0%, rgba(10, 11, 16, 0.85) 100%); pointer-events: none; z-index: 1;"></div>
-<div class="container" style="position: relative; z-index: 2; max-width: 800px;">
-<span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2.5px; color: var(--accent-gold-text); font-weight: 700; display: block; margin-bottom: 1rem;">Bulut Platformu</span>
-<h1 style="color: #fff; font-size: 3rem; letter-spacing: -1.5px; margin-bottom: 1rem;">USTECH Portalı</h1>
-<p style="color: rgba(255,255,255,0.8); font-size: 1.1rem; line-height: 1.75; max-width: 800px;">Uzaktan cihaz izleme, kalibrasyon yönetimi, veri analitiği ve gerçek zamanlı spektroskopi öngörülerine açılan güvenli kapınız, hepsi tek bir kontrol panelinde.</p>
+<main class="main-content portal-sayfa" id="main-content" tabindex="-1">
+<style>
+html[lang="ar"] .portal-sayfa [style*="letter-spacing"], html[lang="zh"] .portal-sayfa [style*="letter-spacing"] { letter-spacing: 0 !important; }
+html[lang="zh"] .portal-sayfa h1 { word-break: keep-all; }
+.portal-sayfa section[style*="color: #ffffff"] :is(h1, h2) { color: #ffffff !important; }
+.portal-sayfa [style*="font-size: 32px"] { font-size: 32px !important; }
+</style>
+<div style="font-family: Inter, -apple-system, 'Segoe UI', sans-serif; color: #12141d; background: #ffffff; line-height: 1.7; font-size: 16px">
+<section style="background: #070913; color: #ffffff; padding: 104px 32px 0">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center">
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #d5b279">BULUT PLATFORMU</p>
+<h1 style="margin: 0; max-width: 860px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.12; letter-spacing: -1px; text-wrap: balance">Ölçümleriniz, metotlarınız ve lisanslarınız USTECH Portalı'nda</h1>
+<p style="margin: 24px 0 0; max-width: 680px; font-size: 18px; color: #c9cedb">NIR analizörlerinizden gelen sonuçları tarayıcınızdan inceleyin, spektrumlara kadar inin, raporlayın ve hangi metodun hangi cihazda kullanıldığını tek yerden takip edin.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 36px">
+<a href="contact.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 8px; background: #1e40af; color: #ffffff; font-weight: 600; text-decoration: none">Portal Erişimi Talep Edin</a>
+<a href="https://portal.ustechinnovations.com" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 28px; border-radius: 8px; border: 1px solid #4a505e; color: #ffffff; font-weight: 600; text-decoration: none">Portala Giriş Yapın</a>
+</div>
+<img src="../images/portal/tr/portal-olcumler.webp" alt="USTECH Portalı ölçümler ekranı: ölçüm listesi ve protein, yağ, nem, kül sütunları" width="1038" height="592" style="display: block; width: 100%; max-width: 1038px; height: auto; margin-top: 64px; border-radius: 12px 12px 0 0">
 </div>
 </section>
-<!-- What is the Portal -->
-<section class="section">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">USTECH Portalı Nedir?</span>
-<p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; margin-top: 1rem;">USTECH Portalı, spektroskopi cihazlarınızı, kalibrasyon modellerinizi ve proses verilerinizi tek bir merkezi çalışma alanında birleştiren bulut tabanlı bir platformdur. İster tek bir analizörü ister küresel bir filoyu yönetin, Portal size herhangi bir tarayıcıdan tam görünürlük ve kontrol sağlar.</p>
-</div>
-<div class="grid grid-3" style="margin-top: 3rem;">
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">📊</div>
-<h3>Uzaktan İzleme</h3>
-<p>Canlı bir kontrol paneli aracılığıyla bağlı tüm analizörlerden gerçek zamanlı ölçüm verilerini, cihaz sağlık durumunu ve tahmin çıktılarını görüntüleyin; VPN veya sahada bulunma zorunluluğu yoktur.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">🔄</div>
-<h3>Kalibrasyon Yönetimi</h3>
-<p>Kalibrasyon modellerini cihazlara uzaktan yükleyin, sürümlendirin ve dağıtın. Model performansını zaman içinde takip edin ve güncellemeleri saniyeler içinde tüm analizör filonuza aktarın.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">📈</div>
-<h3>Veri Analitiği</h3>
-<p>Birden fazla tesisten spektral ve tahmin verilerini toplayın. Trend raporları oluşturun, çevrim dışı analiz için veri setlerini dışa aktarın ve proses sapmalarını kaliteyi etkilemeden önce tespit edin.</p>
-</div>
+<section style="padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 72px; align-items: flex-start">
+<h2 style="flex: 1 1 360px; margin: 0; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">Cihazdaki ölçümden kurumsal kayda</h2>
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px; color: #4a505e; font-size: 17px">
+<p style="margin: 0">USTECH Portalı, NIR spektrometre cihazları için geliştirdiğimiz web tabanlı yönetim platformudur. Ölçüm kayıtlarını, kalibrasyon metotlarını, cihazları, lisansları ve kullanıcıları aynı hesap altında toplar.</p>
+<p style="margin: 0">Her kayıt; metodu, cihazı, tarihi ve ölçüm sıcaklığıyla birlikte saklanır. Aylar sonra bir sonuca döndüğünüzde nasıl elde edildiğini de görürsünüz.</p>
 </div>
 </div>
 </section>
-<!-- Key Features -->
-<section class="section" style="background-color: var(--bg-secondary);">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">Temel Özellikler</span>
+<section style="padding: 0 32px 104px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Sonucun arkasındaki spektrumu görün</h3>
+<p style="margin: 0 0 20px; color: #4a505e">Her ölçümün absorbans, reflektans ve ham spektrum grafiği kendi sekmesinde açılır. Beklenmeyen bir değerin kaynağını numuneye geri dönmeden araştırabilirsiniz.</p>
+<ul style="margin: 0; padding-inline-start: 20px; color: #12141d; display: flex; flex-direction: column; gap: 8px">
+<li>Miktar tayini, tanımlama ve tarama ölçümleri</li>
+<li>Tarih, metot, ürün, cihaz ve kullanıcıya göre filtreleme</li>
+<li>Tek ölçüm raporu ve birleştirilmiş Excel raporu</li>
+</ul>
 </div>
-<div class="grid grid-2" style="gap: 2rem; margin-top: 2rem;">
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">01</div>
-<h3>Filo Yönetimi</h3>
-<p>Tüm USTECH analizörlerinizi tek bir yerde kaydedin ve düzenleyin. Birden fazla üretim tesisi ve fabrikadaki bağlantı durumunu, bellenim (firmware) sürümlerini ve çalışma durumunu izleyin.</p>
+<img src="../images/portal/tr/portal-spektrum.webp" alt="Bir ölçümün 908 ile 1677 nm arasındaki absorbans spektrumu" width="1060" height="590" style="flex: 1 1 520px; min-width: 0; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
 </div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">02</div>
-<h3>Güvenli Erişim Kontrolü</h3>
-<p>Rol tabanlı izinler, operatörlerin, mühendislerin ve yöneticilerin tam olarak ihtiyaç duydukları bilgileri görmelerini sağlar. Çok faktörlü kimlik doğrulama ve şifrelenmiş veri aktarımı tescilli proses bilgilerinizi korur.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">03</div>
-<h3>Otomatik Uyarılar ve Bildirimler</h3>
-<p>Ölçülen herhangi bir parametre için eşik tabanlı uyarılar yapılandırın. Bir cihaz çevrim dışı olduğunda, bir tahmin sınırları aştığında veya bakım zamanı geldiğinde anında e-posta veya SMS bildirimleri alın.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">04</div>
-<h3>Geçmiş Veriler ve Denetim İzi</h3>
-<p>Tam izlenebilirlik ile eksiksiz ölçüm geçmişine erişin. Uyumluluk raporlaması ve sürekli iyileştirme için her kalibrasyon değişikliği, tahmin sonucu ve cihaz olayı kaydedilir.</p>
+<div style="display: flex; flex-wrap: wrap-reverse; gap: 40px 64px; align-items: center">
+<img src="../images/portal/tr/portal-sonuclar.webp" alt="Ölçüm sonuç tablosu: parametre, değer, GH, NH ve laboratuvar değeri sütunları" width="872" height="572" style="flex: 1 1 520px; min-width: 0; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Tahmine ne kadar güvenebileceğinizi bilin</h3>
+<p style="margin: 0 0 20px; color: #4a505e">Portal, her parametrenin yanında GH ve NH değerlerini gösterir: ölçümün kalibrasyon setinin merkezine ve en yakın örneklere uzaklığı. Metodun sınırı dışında kalan değerler kırmızıyla işaretlenir.</p>
+<ul style="margin: 0; padding-inline-start: 20px; color: #12141d; display: flex; flex-direction: column; gap: 8px">
+<li>Parametre bazında sınır dışı uyarısı</li>
+<li>Laboratuvar değerini NIR sonucunun yanına kaydetme</li>
+<li>Ölçüm ve kalibrasyon sıcaklığı bilgisi</li>
+</ul>
 </div>
 </div>
+<div style="display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px 72px; align-items: flex-start">
+<h3 style="flex: 1 1 340px; margin: 0; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Metotları sürümüyle ve lisansıyla yönetin</h3>
+<p style="flex: 1 1 480px; margin: 0; color: #4a505e">Metotlar analiz tipine ve cihaz modeline göre düzenlenir, sürümleri ayrı tutulur. Her lisansın süresi ve hangi cihaza verildiği görünür. USTECH metotlarının yanında kendi metotlarınızı da tanımlayabilirsiniz.</p>
 </div>
-</section>
-<!-- How It Works -->
-<section class="section">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">Nasıl Çalışır?</span>
-<p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; margin-top: 1rem;">USTECH Portalı ile başlamak çok kolaydır. Cihazlarınızı bağlayın ve dakikalar içinde öngörüler elde etmeye başlayın.</p>
-</div>
-<div class="grid grid-3" style="margin-top: 3rem;">
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">1</div>
-<h3>Bağlanın</h3>
-<p>USTECH analizörlerinizi ethernet veya Wi-Fi üzerinden kaydedin. Her cihaz ilk bağlantıda Portal ile otomatik olarak senkronize olur.</p>
-</div>
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">2</div>
-<h3>İzleyin</h3>
-<p>Tüm filonuzdaki canlı ölçümleri, cihaz sağlık durumunu ve tahmin çıktılarını gösteren gerçek zamanlı panellere erişin.</p>
-</div>
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">3</div>
-<h3>Optimize Edin</h3>
-<p>Trendleri belirlemek, güncellenmiş kalibrasyonları uzaktan dağıtmak ve sürekli proses iyileştirmesi sağlamak için yerleşik analitikleri kullanın.</p>
-</div>
+<img src="../images/portal/tr/portal-metotlar.webp" alt="Metotlar ekranı: MasterLine17EC için BARLEY ve CORN metotları, sürüm bilgileriyle" width="1028" height="286" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
 </div>
 </div>
 </section>
-<!-- CTA Section -->
-<section class="section" style="background: var(--accent-black); text-align: center; padding: 5rem 2rem;">
-<div class="container" style="max-width: 700px;">
-<h2 style="color: #fff; font-size: 2.2rem; margin-bottom: 1rem; letter-spacing: -0.5px;">Filonuzu Bağlamaya Hazır mısınız?</h2>
-<p style="color: rgba(255,255,255,0.7); font-size: 1rem; line-height: 1.75; margin-bottom: 2rem;">USTECH Portalı hesabınızı oluşturmak ve spektroskopi cihazlarınızı dünyanın her yerinden izlemeye başlamak için ekibimizle iletişime geçin.</p>
-<a href="contact.html" class="btn btn-primary" style="background: #fff; color: var(--accent-black); font-weight: 700; padding: 1rem 2.5rem; border-radius: 8px; text-decoration: none; display: inline-block; transition: all 0.3s ease;">Portal Erişimi Talep Edin</a>
+<section style="background: #f8f9fa; padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 48px; max-width: 640px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">Kurumunuzun tüm kayıtları aynı hesapta</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px 48px">
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Cihazlar</h3><p style="margin: 0; color: #4a505e">Analizörleriniz model, seri numarası, satın alma tarihi ve tanımlı metotlarıyla listelenir.</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Lisanslar</h3><p style="margin: 0; color: #4a505e">Metot lisanslarının başlangıç ve bitiş tarihleri ile güncel durumu tek listede yer alır.</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Kullanıcılar</h3><p style="margin: 0; color: #4a505e">Ekibinizdeki kişiler kendi hesabı ve rolüyle giriş yapar.</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Satın almalar</h3><p style="margin: 0; color: #4a505e">Cihaz, metot ve ölçüm paketi alımlarınızın geçmişi tarihleriyle saklanır.</p></div>
+</div>
 </div>
 </section>
+<section style="padding: 104px 32px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 999 1 560px; min-width: 0">
+<h2 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Kendi sisteminize API ile bağlayın</h2>
+<p style="margin: 0 0 28px; max-width: 600px; color: #4a505e">Sunucunuz, size özel bir API anahtarıyla Portal'a uzaktan analiz isteği gönderebilir. Her anahtarın kullanımı ayrı ayrı izlenir.</p>
+<img src="../images/portal/tr/portal-entegrasyon.webp" alt="Entegrasyon ekranı: API anahtarları sekmesi" width="1028" height="448" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+</div>
+<div style="flex: 1 1 260px; min-width: 0">
+<h2 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Dokuz dilde arayüz</h2>
+<p style="margin: 0 0 28px; color: #4a505e">Farklı ülkelerdeki ekipleriniz aynı kayıtlara kendi dillerinde ulaşır.</p>
+<img src="../images/portal/tr/portal-diller.webp" alt="Dil menüsü: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca, Rusça, Japonca, Çince" width="227" height="463" style="display: block; width: 213px; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+</div>
+</div>
+</section>
+<section style="background: #12141d; color: #ffffff; padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 14px; max-width: 700px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">USTECH yazılımlarıyla birlikte çalışır</h2>
+<p style="margin: 0 0 48px; max-width: 640px; color: #c9cedb">Portal, USTECH yazılım ailesinin sürümlerini de cihaz modeline göre yönetir.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 48px">
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">caliX</h3><p style="margin: 0; color: #c9cedb">Kalibrasyon modellerinin oluşturulduğu ve doğrulandığı kemometri çalışma alanı. Masaüstü.</p></div>
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">ProChem Desktop</h3><p style="margin: 0; color: #c9cedb">ProLine ve MasterLine cihazları için ölçüm yazılımı. Masaüstü.</p></div>
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">ProChem Mobile</h3><p style="margin: 0; color: #c9cedb">TrueLine 17EC ile sahada ölçüm için mobil uygulama. iOS ve Android.</p></div>
+</div>
+</div>
+</section>
+<section style="padding: 104px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 48px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px">Nasıl başlanır?</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px 48px">
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">1</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Erişim talep edin</h3><p style="margin: 0; color: #4a505e">Bize ulaşın; kurumunuz ve kullanıcılarınız için hesap açalım.</p></li>
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">2</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Cihazlarınızı tanımlayalım</h3><p style="margin: 0; color: #4a505e">Analizörleriniz ve metot lisanslarınız hesabınıza eklenir.</p></li>
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">3</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Ölçün ve inceleyin</h3><p style="margin: 0; color: #4a505e">Sonuçlarınızı Portal'da açın, filtreleyin ve raporlayın.</p></li>
+</ol>
+</div>
+</section>
+<section style="background: #000000; color: #ffffff; padding: 88px 32px; text-align: center">
+<div style="max-width: 700px; margin: 0 auto">
+<h2 style="margin: 0 0 16px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">Portalı kendi numunelerinizle görün</h2>
+<p style="margin: 0 0 32px; color: #c9cedb">Uygulamanızı anlatın; size uygun cihazı, metotları ve Portal'ı birlikte gösterelim.</p>
+<a href="contact.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; border-radius: 8px; background: #ffffff; color: #000000; font-weight: 700; text-decoration: none">Portal Erişimi Talep Edin</a>
+</div>
+</section>
+</div>
 </main>
     <!-- Footer -->
     <footer>
@@ -358,6 +376,6 @@
             <p>Bilimsel ve endüstriyel hassasiyet için tasarlandı.</p>
         </div>
     </footer>
-<script src="../app.js?v=1.0.43"></script>
+<script src="../app.js?v=1.0.44"></script>
 </body>
 </html>

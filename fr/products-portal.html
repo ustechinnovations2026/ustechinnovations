@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
 <meta name="robots" content="noindex, follow">
-<meta name="description" content="Surveillez chaque analyseur USTECH à partir d'un seul tableau de bord cloud : résultats en direct, tendances, alarmes et rapports de qualité pour toutes vos usines. Découvrez le portail USTECH.">
-<title>Portail USTECH : Surveillance du cloud pour les analyseurs NIR</title>
-<link rel="stylesheet" href="../index.css?v=1.3.3">
+<meta name="description" content="Gérez les mesures, méthodes d’étalonnage, licences et utilisateurs de vos analyseurs NIR dans votre navigateur avec le portail USTECH.">
+<title>Portail USTECH : mesures, méthodes et licences</title>
+<link rel="stylesheet" href="../index.css?v=1.3.4">
 <!-- Organization + WebSite Schema -->
 <script type="application/ld+json">
 {
@@ -92,13 +92,13 @@
     <link rel="alternate" hreflang="zh" href="https://www.ustechinnovations.com/zh/products-portal.html" />
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="USTECH Innovations">
-    <meta property="og:title" content="Portail USTECH : Surveillance du cloud pour les analyseurs NIR">
-    <meta property="og:description" content="Surveillez chaque analyseur USTECH à partir d'un seul tableau de bord cloud : résultats en direct, tendances, alarmes et rapports de qualité pour toutes vos usines. Découvrez le portail USTECH.">
+    <meta property="og:title" content="Portail USTECH : mesures, méthodes et licences">
+    <meta property="og:description" content="Gérez les mesures, méthodes d’étalonnage, licences et utilisateurs de vos analyseurs NIR dans votre navigateur avec le portail USTECH.">
     <meta property="og:url" content="https://www.ustechinnovations.com/fr/products-portal.html">
     <meta property="og:image" content="https://www.ustechinnovations.com/images/og/products-portal.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Portail USTECH : Surveillance du cloud pour les analyseurs NIR">
+    <meta property="og:image:alt" content="Portail USTECH : mesures, méthodes et licences">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="tr_TR">
@@ -107,8 +107,8 @@
     <meta property="og:locale:alternate" content="ar_SA">
     <meta property="og:locale:alternate" content="zh_CN">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Portail USTECH : Surveillance du cloud pour les analyseurs NIR">
-    <meta name="twitter:description" content="Surveillez chaque analyseur USTECH à partir d'un seul tableau de bord cloud : résultats en direct, tendances, alarmes et rapports de qualité pour toutes vos usines. Découvrez le portail USTECH.">
+    <meta name="twitter:title" content="Portail USTECH : mesures, méthodes et licences">
+    <meta name="twitter:description" content="Gérez les mesures, méthodes d’étalonnage, licences et utilisateurs de vos analyseurs NIR dans votre navigateur avec le portail USTECH.">
     <meta name="twitter:image" content="https://www.ustechinnovations.com/images/og/products-portal.jpg">
     <link rel="manifest" href="../site.webmanifest">
 </head>
@@ -191,106 +191,124 @@
             </ul>
         </div>
     </header>
-<main class="main-content">
-<!-- Portal Hero Section -->
-<section class="hero-cover" style="position: relative; padding: 7rem 2rem 5rem 2rem; background: url('../images/portal_header_bg.webp?v=1.0.5') no-repeat center center; background-size: cover; display: flex; align-items: center; overflow: hidden; border-bottom: 1px solid var(--border-color);">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 11, 16, 0.6) 0%, rgba(10, 11, 16, 0.85) 100%); pointer-events: none; z-index: 1;"></div>
-<div class="container" style="position: relative; z-index: 2; max-width: 800px;">
-<span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2.5px; color: var(--accent-gold-text); font-weight: 700; display: block; margin-bottom: 1rem;">Plateforme cloud</span>
-<h1 style="color: #fff; font-size: 3rem; letter-spacing: -1.5px; margin-bottom: 1rem;">Portail USTECH</h1>
-<p style="color: rgba(255,255,255,0.8); font-size: 1.1rem; line-height: 1.75; max-width: 800px;">Votre passerelle sécurisée vers la surveillance des appareils à distance, la gestion de l'étalonnage, l'analyse des données et les informations de spectroscopie en temps réel, le tout à partir d'un seul tableau de bord.</p>
+<main class="main-content portal-sayfa" id="main-content" tabindex="-1">
+<style>
+html[lang="ar"] .portal-sayfa [style*="letter-spacing"], html[lang="zh"] .portal-sayfa [style*="letter-spacing"] { letter-spacing: 0 !important; }
+html[lang="zh"] .portal-sayfa h1 { word-break: keep-all; }
+.portal-sayfa section[style*="color: #ffffff"] :is(h1, h2) { color: #ffffff !important; }
+.portal-sayfa [style*="font-size: 32px"] { font-size: 32px !important; }
+</style>
+<div style="font-family: Inter, -apple-system, 'Segoe UI', sans-serif; color: #12141d; background: #ffffff; line-height: 1.7; font-size: 16px">
+<section style="background: #070913; color: #ffffff; padding: 104px 32px 0">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center">
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #d5b279">PLATEFORME CLOUD</p>
+<h1 style="margin: 0; max-width: 860px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.12; letter-spacing: -1px; text-wrap: balance">Vos mesures, méthodes et licences dans le portail USTECH</h1>
+<p style="margin: 24px 0 0; max-width: 680px; font-size: 18px; color: #c9cedb">Consultez les résultats de vos analyseurs NIR dans votre navigateur, ouvrez les spectres correspondants, générez des rapports et voyez quelle méthode est sous licence pour quel appareil.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 36px">
+<a href="contact.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 8px; background: #1e40af; color: #ffffff; font-weight: 600; text-decoration: none">Demander l’accès au portail</a>
+<a href="https://portal.ustechinnovations.com" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 28px; border-radius: 8px; border: 1px solid #4a505e; color: #ffffff; font-weight: 600; text-decoration: none">Se connecter au portail</a>
+</div>
+<img src="../images/portal/fr/portal-olcumler.webp" alt="Écran des mesures du portail USTECH : liste des mesures avec colonnes protéines, matières grasses, humidité et cendres" width="1038" height="592" style="display: block; width: 100%; max-width: 1038px; height: auto; margin-top: 64px; border-radius: 12px 12px 0 0">
 </div>
 </section>
-<!-- What is the Portal -->
-<section class="section">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">Qu'est-ce que le portail USTECH ?</span>
-<p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; margin-top: 1rem;">Le portail USTECH est une plate-forme basée sur le cloud qui connecte vos appareils de spectroscopie, vos modèles d'étalonnage et vos données de processus dans un seul espace de travail centralisé. Que vous gériez un seul analyseur ou une flotte mondiale, le portail vous offre une visibilité et un contrôle complets depuis n'importe quel navigateur.</p>
-</div>
-<div class="grid grid-3" style="margin-top: 3rem;">
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">📊</div>
-<h3>Surveillance à distance</h3>
-<p>Affichez les données de mesure en temps réel, l'état de santé de l'appareil et les résultats de prédiction de tous les analyseurs connectés via un tableau de bord en direct, sans VPN ni accès sur site.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">🔄</div>
-<h3>Gestion de l'étalonnage</h3>
-<p>Téléchargez, versionnez et déployez des modèles d'étalonnage sur des appareils à distance. Suivez les performances du modèle au fil du temps et diffusez des mises à jour sur l’ensemble de votre parc d’analyseurs en quelques secondes.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">📈</div>
-<h3>Analyse des données</h3>
-<p>Regroupez les données spectrales et de prédiction de plusieurs sites. Générez des rapports de tendances, exportez des ensembles de données pour une analyse hors ligne et identifiez les écarts de processus avant qu'ils n'aient un impact sur la qualité.</p>
-</div>
+<section style="padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 72px; align-items: flex-start">
+<h2 style="flex: 1 1 360px; margin: 0; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">De la mesure sur l’appareil aux données de l’entreprise</h2>
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px; color: #4a505e; font-size: 17px">
+<p style="margin: 0">Le portail USTECH est la plateforme de gestion en ligne que nous avons développée pour les spectromètres NIR. Il réunit mesures, méthodes d’étalonnage, appareils, licences et utilisateurs dans un même compte.</p>
+<p style="margin: 0">Chaque mesure est enregistrée avec sa méthode, son appareil, sa date et sa température. Des mois plus tard, vous voyez encore comment un résultat a été obtenu.</p>
 </div>
 </div>
 </section>
-<!-- Key Features -->
-<section class="section" style="background-color: var(--bg-secondary);">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">Principales fonctionnalités</span>
+<section style="padding: 0 32px 104px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Voir le spectre derrière le résultat</h3>
+<p style="margin: 0 0 20px; color: #4a505e">L’absorbance, la réflectance et le spectre brut de chaque mesure s’ouvrent dans des onglets distincts. Vous pouvez examiner une valeur inattendue sans reprendre l’échantillon.</p>
+<ul style="margin: 0; padding-inline-start: 20px; color: #12141d; display: flex; flex-direction: column; gap: 8px">
+<li>Mesures de quantification, d’identification et de balayage</li>
+<li>Filtres par date, méthode, produit, appareil et utilisateur</li>
+<li>Rapport par mesure et rapport Excel fusionné</li>
+</ul>
 </div>
-<div class="grid grid-2" style="gap: 2rem; margin-top: 2rem;">
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">01</div>
-<h3>Gestion de flotte</h3>
-<p>Enregistrez et organisez tous vos analyseurs USTECH en un seul endroit. Surveillez la connectivité, les versions du micrologiciel et l’état opérationnel sur plusieurs sites et installations de production.</p>
+<img src="../images/portal/fr/portal-spektrum.webp" alt="Spectre d’absorbance d’une mesure entre 908 et 1677 nm" width="1060" height="590" style="flex: 1 1 520px; min-width: 0; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
 </div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">02</div>
-<h3>Contrôle d'accès sécurisé</h3>
-<p>Les autorisations basées sur les rôles garantissent que les opérateurs, les ingénieurs et les gestionnaires voient exactement ce dont ils ont besoin. L'authentification multifacteur et le transfert de données crypté protègent vos informations de processus propriétaires.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">03</div>
-<h3>Alertes et notifications automatisées</h3>
-<p>Configurez des alertes basées sur des seuils pour tout paramètre mesuré. Recevez des notifications instantanées par e-mail ou SMS lorsqu'un appareil se déconnecte, qu'une prédiction dépasse les limites ou qu'une maintenance est nécessaire.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">04</div>
-<h3>Données historiques et piste d'audit</h3>
-<p>Accédez à l’historique complet des mesures avec une traçabilité complète. Chaque changement d'étalonnage, résultat de prédiction et événement sur l'appareil est enregistré à des fins de rapport de conformité et d'amélioration continue.</p>
+<div style="display: flex; flex-wrap: wrap-reverse; gap: 40px 64px; align-items: center">
+<img src="../images/portal/fr/portal-sonuclar.webp" alt="Tableau des résultats : paramètre, valeur, GH, NH et valeur de laboratoire" width="872" height="572" style="flex: 1 1 520px; min-width: 0; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Savoir jusqu’où se fier à une prédiction</h3>
+<p style="margin: 0 0 20px; color: #4a505e">Le portail affiche les valeurs GH et NH de chaque paramètre : la distance de la mesure au centre du jeu d’étalonnage et à ses échantillons les plus proches. Les valeurs hors des limites de la méthode sont signalées en rouge.</p>
+<ul style="margin: 0; padding-inline-start: 20px; color: #12141d; display: flex; flex-direction: column; gap: 8px">
+<li>Signalement hors limites pour chaque paramètre</li>
+<li>Valeur de laboratoire enregistrée à côté du résultat NIR</li>
+<li>Températures de mesure et d’étalonnage</li>
+</ul>
 </div>
 </div>
+<div style="display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px 72px; align-items: flex-start">
+<h3 style="flex: 1 1 340px; margin: 0; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Gérer les méthodes par version et par licence</h3>
+<p style="flex: 1 1 480px; margin: 0; color: #4a505e">Les méthodes sont classées par type d’analyse et par modèle d’appareil, et chaque version est conservée séparément. Vous voyez la durée de chaque licence et l’appareil auquel elle est attribuée. Vous pouvez aussi définir vos propres méthodes à côté de celles d’USTECH.</p>
 </div>
-</section>
-<!-- How It Works -->
-<section class="section">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">Comment ça marche</span>
-<p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; margin-top: 1rem;">Démarrer avec le portail USTECH est simple. Connectez vos appareils et commencez à obtenir des informations en quelques minutes.</p>
-</div>
-<div class="grid grid-3" style="margin-top: 3rem;">
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">1</div>
-<h3>Connecter</h3>
-<p>Enregistrez vos analyseurs USTECH via Ethernet ou Wi-Fi. Chaque appareil se synchronise automatiquement avec le portail lors de la première connexion.</p>
-</div>
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">2</div>
-<h3>Moniteur</h3>
-<p>Accédez à des tableaux de bord en temps réel affichant les mesures en direct, l'état des appareils et les résultats de prédiction sur l'ensemble de votre flotte.</p>
-</div>
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">3</div>
-<h3>Optimiser</h3>
-<p>Utilisez les analyses intégrées pour identifier les tendances, déployer des étalonnages mis à jour à distance et favoriser l'amélioration continue des processus.</p>
-</div>
+<img src="../images/portal/fr/portal-metotlar.webp" alt="Écran des méthodes : BARLEY et CORN pour MasterLine17EC avec leurs versions" width="1028" height="286" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
 </div>
 </div>
 </section>
-<!-- CTA Section -->
-<section class="section" style="background: var(--accent-black); text-align: center; padding: 5rem 2rem;">
-<div class="container" style="max-width: 700px;">
-<h2 style="color: #fff; font-size: 2.2rem; margin-bottom: 1rem; letter-spacing: -0.5px;">Prêt à connecter votre flotte ?</h2>
-<p style="color: rgba(255,255,255,0.7); font-size: 1rem; line-height: 1.75; margin-bottom: 2rem;">Contactez notre équipe pour créer votre compte sur le portail USTECH et commencer à surveiller vos appareils de spectroscopie depuis n'importe où dans le monde.</p>
-<a href="contact.html" class="btn btn-primary" style="background: #fff; color: var(--accent-black); font-weight: 700; padding: 1rem 2.5rem; border-radius: 8px; text-decoration: none; display: inline-block; transition: all 0.3s ease;">Demander l'accès au portail</a>
+<section style="background: #f8f9fa; padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 48px; max-width: 640px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">Toutes les données de votre entreprise dans un seul compte</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px 48px">
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Appareils</h3><p style="margin: 0; color: #4a505e">Vos analyseurs sont répertoriés avec leur modèle, numéro de série, date d’achat et méthodes attribuées.</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Licences</h3><p style="margin: 0; color: #4a505e">Une seule liste indique le début, la fin et l’état actuel de chaque licence de méthode.</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Utilisateurs</h3><p style="margin: 0; color: #4a505e">Chaque membre de votre équipe se connecte avec son propre compte et son propre rôle.</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Achats</h3><p style="margin: 0; color: #4a505e">Vos achats d’appareils, de méthodes et de forfaits de mesures sont conservés avec leur date.</p></div>
+</div>
 </div>
 </section>
+<section style="padding: 104px 32px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 999 1 560px; min-width: 0">
+<h2 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Connecter votre système par API</h2>
+<p style="margin: 0 0 28px; max-width: 600px; color: #4a505e">Votre serveur peut envoyer des demandes d’analyse à distance au portail avec sa propre clé API. L’utilisation est suivie séparément pour chaque clé.</p>
+<img src="../images/portal/fr/portal-entegrasyon.webp" alt="Écran d’intégration : onglet des clés API" width="1028" height="448" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+</div>
+<div style="flex: 1 1 260px; min-width: 0">
+<h2 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Une interface en neuf langues</h2>
+<p style="margin: 0 0 28px; color: #4a505e">Vos équipes dans différents pays travaillent sur les mêmes données, chacune dans sa langue.</p>
+<img src="../images/portal/fr/portal-diller.webp" alt="Menu des langues : turc, anglais, allemand, espagnol, français, italien, russe, japonais, chinois" width="227" height="463" style="display: block; width: 246px; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+</div>
+</div>
+</section>
+<section style="background: #12141d; color: #ffffff; padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 14px; max-width: 700px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">Fonctionne avec les logiciels USTECH</h2>
+<p style="margin: 0 0 48px; max-width: 640px; color: #c9cedb">Le portail gère aussi les versions des logiciels USTECH par modèle d’appareil.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 48px">
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">caliX</h3><p style="margin: 0; color: #c9cedb">Environnement de chimiométrie pour créer et valider les modèles d’étalonnage. Ordinateur.</p></div>
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">ProChem Desktop</h3><p style="margin: 0; color: #c9cedb">Logiciel de mesure pour les appareils ProLine et MasterLine. Ordinateur.</p></div>
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">ProChem Mobile</h3><p style="margin: 0; color: #c9cedb">Application mobile pour les mesures sur le terrain avec TrueLine 17EC. iOS et Android.</p></div>
+</div>
+</div>
+</section>
+<section style="padding: 104px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 48px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px">Comment démarrer</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px 48px">
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">1</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Demandez l’accès</h3><p style="margin: 0; color: #4a505e">Contactez-nous et nous créerons les comptes de votre entreprise et de vos utilisateurs.</p></li>
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">2</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Nous ajoutons vos appareils</h3><p style="margin: 0; color: #4a505e">Vos analyseurs et vos licences de méthode sont ajoutés à votre compte.</p></li>
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">3</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Mesurez et consultez</h3><p style="margin: 0; color: #4a505e">Ouvrez, filtrez et exportez vos résultats depuis le portail.</p></li>
+</ol>
+</div>
+</section>
+<section style="background: #000000; color: #ffffff; padding: 88px 32px; text-align: center">
+<div style="max-width: 700px; margin: 0 auto">
+<h2 style="margin: 0 0 16px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">Découvrez le portail avec vos propres échantillons</h2>
+<p style="margin: 0 0 32px; color: #c9cedb">Parlez-nous de votre application : nous vous présenterons ensemble l’appareil adapté, les méthodes et le portail.</p>
+<a href="contact.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; border-radius: 8px; background: #ffffff; color: #000000; font-weight: 700; text-decoration: none">Demander l’accès au portail</a>
+</div>
+</section>
+</div>
 </main>
     <!-- Footer -->
     <footer>
@@ -358,6 +376,6 @@
             <p>Conçu pour la précision scientifique et industrielle.</p>
         </div>
     </footer>
-<script src="../app.js?v=1.0.43"></script>
+<script src="../app.js?v=1.0.44"></script>
 </body>
 </html>

@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
 <meta name="robots" content="noindex, follow">
-<meta name="description" content="通过一个云端仪表板监控每一台 USTECH 分析仪：为您所有工厂提供实时结果、趋势、警报及质量报告。探索 USTECH 门户。">
-<title>USTECH 门户：针对 NIR 分析仪的云端监控</title>
-<link rel="stylesheet" href="../index.css?v=1.3.3">
+<meta name="description" content="使用 USTECH 门户，在浏览器中管理 NIR 分析仪的测量记录、校准方法、许可证和用户。">
+<title>USTECH 门户：测量、方法与许可证管理</title>
+<link rel="stylesheet" href="../index.css?v=1.3.4">
 <!-- Organization + WebSite Schema -->
 <script type="application/ld+json">
 {
@@ -92,13 +92,13 @@
     <link rel="alternate" hreflang="zh" href="https://www.ustechinnovations.com/zh/products-portal.html" />
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="USTECH Innovations">
-    <meta property="og:title" content="USTECH 门户：针对 NIR 分析仪的云端监控">
-    <meta property="og:description" content="通过一个云端仪表板监控每一台 USTECH 分析仪：为您所有工厂提供实时结果、趋势、警报及质量报告。探索 USTECH 门户。">
+    <meta property="og:title" content="USTECH 门户：测量、方法与许可证管理">
+    <meta property="og:description" content="使用 USTECH 门户，在浏览器中管理 NIR 分析仪的测量记录、校准方法、许可证和用户。">
     <meta property="og:url" content="https://www.ustechinnovations.com/zh/products-portal.html">
     <meta property="og:image" content="https://www.ustechinnovations.com/images/og/products-portal.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="USTECH 门户：针对 NIR 分析仪的云端监控">
+    <meta property="og:image:alt" content="USTECH 门户：测量、方法与许可证管理">
     <meta property="og:locale" content="zh_CN">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="tr_TR">
@@ -107,8 +107,8 @@
     <meta property="og:locale:alternate" content="es_ES">
     <meta property="og:locale:alternate" content="ar_SA">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="USTECH 门户：针对 NIR 分析仪的云端监控">
-    <meta name="twitter:description" content="通过一个云端仪表板监控每一台 USTECH 分析仪：为您所有工厂提供实时结果、趋势、警报及质量报告。探索 USTECH 门户。">
+    <meta name="twitter:title" content="USTECH 门户：测量、方法与许可证管理">
+    <meta name="twitter:description" content="使用 USTECH 门户，在浏览器中管理 NIR 分析仪的测量记录、校准方法、许可证和用户。">
     <meta name="twitter:image" content="https://www.ustechinnovations.com/images/og/products-portal.jpg">
     <link rel="manifest" href="../site.webmanifest">
 </head>
@@ -191,106 +191,124 @@
             </ul>
         </div>
     </header>
-<main class="main-content">
-<!-- Portal Hero Section -->
-<section class="hero-cover" style="position: relative; padding: 7rem 2rem 5rem 2rem; background: url('../images/portal_header_bg.webp?v=1.0.5') no-repeat center center; background-size: cover; display: flex; align-items: center; overflow: hidden; border-bottom: 1px solid var(--border-color);">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 11, 16, 0.6) 0%, rgba(10, 11, 16, 0.85) 100%); pointer-events: none; z-index: 1;"></div>
-<div class="container" style="position: relative; z-index: 2; max-width: 800px;">
-<span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2.5px; color: var(--accent-gold-text); font-weight: 700; display: block; margin-bottom: 1rem;">云平台</span>
-<h1 style="color: #fff; font-size: 3rem; letter-spacing: -1.5px; margin-bottom: 1rem;">USTECH 门户</h1>
-<p style="color: rgba(255,255,255,0.8); font-size: 1.1rem; line-height: 1.75; max-width: 800px;">您通往远程设备监控、校准模型管理、数据分析以及实时光谱洞察的安全网关，全部集中在一个仪表板上。</p>
+<main class="main-content portal-sayfa" id="main-content" tabindex="-1">
+<style>
+html[lang="ar"] .portal-sayfa [style*="letter-spacing"], html[lang="zh"] .portal-sayfa [style*="letter-spacing"] { letter-spacing: 0 !important; }
+html[lang="zh"] .portal-sayfa h1 { word-break: keep-all; }
+.portal-sayfa section[style*="color: #ffffff"] :is(h1, h2) { color: #ffffff !important; }
+.portal-sayfa [style*="font-size: 32px"] { font-size: 32px !important; }
+</style>
+<div style="font-family: Inter, -apple-system, 'Segoe UI', sans-serif; color: #12141d; background: #ffffff; line-height: 1.7; font-size: 16px">
+<section style="background: #070913; color: #ffffff; padding: 104px 32px 0">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center">
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #d5b279">云平台</p>
+<h1 style="margin: 0; max-width: 860px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.12; letter-spacing: -1px; text-wrap: balance">在 USTECH 门户中<wbr>管理您的测量、<wbr>方法和许可证</h1>
+<p style="margin: 24px 0 0; max-width: 680px; font-size: 18px; color: #c9cedb">在浏览器中查看 NIR 分析仪的测量结果，打开对应的光谱，生成报告，并了解每个方法授权给了哪台设备。</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 36px">
+<a href="contact.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 8px; background: #1e40af; color: #ffffff; font-weight: 600; text-decoration: none">请求门户访问权限</a>
+<a href="https://portal.ustechinnovations.com" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 28px; border-radius: 8px; border: 1px solid #4a505e; color: #ffffff; font-weight: 600; text-decoration: none">登录门户</a>
+</div>
+<img src="../images/portal/zh/portal-olcumler.webp" alt="USTECH 门户测量页面：测量列表，含蛋白质、脂肪、水分和灰分列" width="1038" height="592" style="display: block; width: 100%; max-width: 1038px; height: auto; margin-top: 64px; border-radius: 12px 12px 0 0">
 </div>
 </section>
-<!-- What is the Portal -->
-<section class="section">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">什么是 USTECH 门户？</span>
-<p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; margin-top: 1rem;">USTECH 门户是一个基于云的平台，它将您的光谱设备、校准模型及过程数据连接到一个集中的工作区。无论您是管理单台分析仪还是全球设备群，该门户都能让您通过任何浏览器获得全面的可见性与控制力。</p>
-</div>
-<div class="grid grid-3" style="margin-top: 3rem;">
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">📊</div>
-<h3>远程监控</h3>
-<p>通过实时仪表板查看所有连接的分析仪的实时测量数据、设备健康状态和预测输出，无需 VPN 或现场访问。</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">🔄</div>
-<h3>校准管理</h3>
-<p>远程上传、控制版本并部署校准模型至设备。随时间追踪模型性能，并在几秒钟内将更新推送至您所有的分析仪设备群。</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">📈</div>
-<h3>数据分析</h3>
-<p>聚合来自多个站点的光谱和预测数据。生成趋势报告，导出数据集以进行离线分析，并在过程偏差影响质量前予以识别。</p>
-</div>
+<section style="padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 72px; align-items: flex-start">
+<h2 style="flex: 1 1 360px; margin: 0; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">从设备读数到企业记录</h2>
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px; color: #4a505e; font-size: 17px">
+<p style="margin: 0">USTECH 门户是我们为 NIR 光谱仪开发的网页管理平台，将测量记录、校准方法、设备、许可证和用户集中在同一个账户中。</p>
+<p style="margin: 0">每条记录都会连同方法、设备、日期和测量温度一起保存。几个月后再查看某个结果时，您仍能了解它是如何得出的。</p>
 </div>
 </div>
 </section>
-<!-- Key Features -->
-<section class="section" style="background-color: var(--bg-secondary);">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">主要功能</span>
+<section style="padding: 0 32px 104px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">查看结果背后的光谱</h3>
+<p style="margin: 0 0 20px; color: #4a505e">每次测量的吸光度、反射率和原始光谱都有各自的标签页。遇到异常数值时，无需重新取样即可查找原因。</p>
+<ul style="margin: 0; padding-inline-start: 20px; color: #12141d; display: flex; flex-direction: column; gap: 8px">
+<li>定量、定性和扫描测量</li>
+<li>按日期、方法、产品、设备和用户筛选</li>
+<li>单次测量报告与合并的 Excel 报告</li>
+</ul>
 </div>
-<div class="grid grid-2" style="gap: 2rem; margin-top: 2rem;">
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">01</div>
-<h3>设备群管理</h3>
-<p>在一个地方注册并组织您所有的 USTECH 分析仪。监控跨多个生产地点和设施的连接状态、固件版本及操作状态。</p>
+<img src="../images/portal/zh/portal-spektrum.webp" alt="一次测量在 908 至 1677 nm 范围内的吸光度光谱" width="1060" height="590" style="flex: 1 1 520px; min-width: 0; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
 </div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">02</div>
-<h3>安全访问控制</h3>
-<p>基于角色的权限设置确保操作员、工程师和经理只能看到他们所需要的信息。多因素认证及加密数据传输保护了您专有的过程信息。</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">03</div>
-<h3>自动警报与通知</h3>
-<p>为任何测量参数配置基于阈值的警报。当设备离线、预测超出限值或到了维护期时，将收到即时的电子邮件或短信通知。</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">04</div>
-<h3>历史数据与审计追踪</h3>
-<p>访问具备完全可追溯性的完整测量历史。每一次校准模型更改、预测结果及设备事件都会被记录，以供合规报告和持续改进。</p>
+<div style="display: flex; flex-wrap: wrap-reverse; gap: 40px 64px; align-items: center">
+<img src="../images/portal/zh/portal-sonuclar.webp" alt="结果表：参数、值、GH、NH 和实验室值" width="872" height="572" style="flex: 1 1 520px; min-width: 0; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">了解预测结果的可信程度</h3>
+<p style="margin: 0 0 20px; color: #4a505e">门户在每个参数旁显示 GH 值和 NH 值，即该测量到校准集中心以及到最近样本的距离。超出方法限值的数值以红色标出。</p>
+<ul style="margin: 0; padding-inline-start: 20px; color: #12141d; display: flex; flex-direction: column; gap: 8px">
+<li>逐个参数提示超限</li>
+<li>实验室值与 NIR 结果并列保存</li>
+<li>显示测量温度和校准温度</li>
+</ul>
 </div>
 </div>
+<div style="display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px 72px; align-items: flex-start">
+<h3 style="flex: 1 1 340px; margin: 0; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">按版本和许可证管理方法</h3>
+<p style="flex: 1 1 480px; margin: 0; color: #4a505e">方法按分析类型和设备型号归类，各版本单独保存。您可以查看每个许可证的有效期及其分配的设备。除 USTECH 提供的方法外，您还可以定义自己的方法。</p>
 </div>
-</section>
-<!-- How It Works -->
-<section class="section">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">工作原理</span>
-<p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; margin-top: 1rem;">开始使用 USTECH 门户非常简单。连接您的设备并在几分钟内开始获得洞察。</p>
-</div>
-<div class="grid grid-3" style="margin-top: 3rem;">
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">1</div>
-<h3>连接</h3>
-<p>通过以太网或 Wi-Fi 注册您的 USTECH 分析仪。每台设备在首次连接时将自动与门户同步。</p>
-</div>
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">2</div>
-<h3>监控</h3>
-<p>访问实时仪表板，显示您整个设备群的实时测量、设备健康状况以及预测输出。</p>
-</div>
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">3</div>
-<h3>优化</h3>
-<p>使用内置的分析工具来识别趋势，远程部署更新后的校准模型，并推动过程的持续改进。</p>
-</div>
+<img src="../images/portal/zh/portal-metotlar.webp" alt="方法页面：MasterLine17EC 的 BARLEY 和 CORN 方法及版本信息" width="1028" height="286" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
 </div>
 </div>
 </section>
-<!-- CTA Section -->
-<section class="section" style="background: var(--accent-black); text-align: center; padding: 5rem 2rem;">
-<div class="container" style="max-width: 700px;">
-<h2 style="color: #fff; font-size: 2.2rem; margin-bottom: 1rem; letter-spacing: -0.5px;">准备好连接您的设备群了吗？</h2>
-<p style="color: rgba(255,255,255,0.7); font-size: 1rem; line-height: 1.75; margin-bottom: 2rem;">联系我们的团队以建立您的 USTECH 门户账户，并开始在世界任何地方监控您的光谱设备。</p>
-<a href="contact.html" class="btn btn-primary" style="background: #fff; color: var(--accent-black); font-weight: 700; padding: 1rem 2.5rem; border-radius: 8px; text-decoration: none; display: inline-block; transition: all 0.3s ease;">请求门户访问权限</a>
+<section style="background: #f8f9fa; padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 48px; max-width: 640px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">企业的全部记录集中在一个账户</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px 48px">
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">设备</h3><p style="margin: 0; color: #4a505e">分析仪列表显示型号、序列号、购买日期和已分配的方法。</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">许可证</h3><p style="margin: 0; color: #4a505e">所有方法许可证的开始日期、到期日期和当前状态都在同一列表中。</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">用户</h3><p style="margin: 0; color: #4a505e">团队成员使用各自的账户和角色登录。</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">购买记录</h3><p style="margin: 0; color: #4a505e">设备、方法和测量套餐的购买历史连同日期一并保存。</p></div>
+</div>
 </div>
 </section>
+<section style="padding: 104px 32px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 999 1 560px; min-width: 0">
+<h2 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">通过 API 连接您自己的系统</h2>
+<p style="margin: 0 0 28px; max-width: 600px; color: #4a505e">您的服务器可以使用专属 API 密钥向门户发送远程分析请求。每个密钥的使用情况分别统计。</p>
+<img src="../images/portal/zh/portal-entegrasyon.webp" alt="集成页面：API 密钥标签页" width="1028" height="448" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+</div>
+<div style="flex: 1 1 260px; min-width: 0">
+<h2 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">支持九种界面语言</h2>
+<p style="margin: 0 0 28px; color: #4a505e">不同国家的团队可以用各自的语言处理同一份记录。</p>
+<img src="../images/portal/zh/portal-diller.webp" alt="语言菜单：土耳其语、英语、德语、西班牙语、法语、意大利语、俄语、日语、中文" width="227" height="463" style="display: block; width: 134px; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+</div>
+</div>
+</section>
+<section style="background: #12141d; color: #ffffff; padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 14px; max-width: 700px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">与 USTECH 软件协同工作</h2>
+<p style="margin: 0 0 48px; max-width: 640px; color: #c9cedb">门户还按设备型号管理 USTECH 软件的版本。</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 48px">
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">caliX</h3><p style="margin: 0; color: #c9cedb">用于建立和验证校准模型的化学计量学工作平台。桌面端。</p></div>
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">ProChem Desktop</h3><p style="margin: 0; color: #c9cedb">适用于 ProLine 和 MasterLine 设备的测量软件。桌面端。</p></div>
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">ProChem Mobile</h3><p style="margin: 0; color: #c9cedb">配合 TrueLine 17EC 进行现场测量的移动应用。支持 iOS 和 Android。</p></div>
+</div>
+</div>
+</section>
+<section style="padding: 104px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 48px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px">如何开始</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px 48px">
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">1</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">申请访问权限</h3><p style="margin: 0; color: #4a505e">请联系我们，我们将为您的企业和用户开通账户。</p></li>
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">2</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">添加您的设备</h3><p style="margin: 0; color: #4a505e">我们会将您的分析仪和方法许可证添加到您的账户。</p></li>
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">3</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">测量与查看</h3><p style="margin: 0; color: #4a505e">在门户中打开、筛选结果并生成报告。</p></li>
+</ol>
+</div>
+</section>
+<section style="background: #000000; color: #ffffff; padding: 88px 32px; text-align: center">
+<div style="max-width: 700px; margin: 0 auto">
+<h2 style="margin: 0 0 16px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">用您自己的样品体验门户</h2>
+<p style="margin: 0 0 32px; color: #c9cedb">请告诉我们您的应用需求，我们将为您一并演示合适的设备、方法和门户。</p>
+<a href="contact.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; border-radius: 8px; background: #ffffff; color: #000000; font-weight: 700; text-decoration: none">请求门户访问权限</a>
+</div>
+</section>
+</div>
 </main>
     <!-- Footer -->
     <footer>
@@ -358,6 +376,6 @@
             <p>专为严苛的科学与工业精度而设计。</p>
         </div>
     </footer>
-<script src="../app.js?v=1.0.43"></script>
+<script src="../app.js?v=1.0.44"></script>
 </body>
 </html>

@@ -110,7 +110,6 @@ var UI_I18N = {
     cookie_ana: 'Analytical Cookies', cookie_ana_d: "Google Analytics: pages viewed, approximate location and device type. Google may process this data in the United States. Cookies last up to 13 months.",
     load_more: "Load more", show_more: "Show more",
     cookie_reject: "Reject All", cookie_rejected: "Analytical cookies rejected.", cookie_close: "Close without accepting", cookie_policy: "Privacy Policy",
-    map_btn: "Show map", map_note: "The map is loaded from Google. Google receives your IP address and may set cookies.",
     cookie_save: 'Save Settings', cookie_accept: 'Accept All', back_top: 'Back to Top',
     spec_tab: 'Talk to a Specialist', spec_close: 'Close',
     spec_text: 'Our NIR spectroscopy experts are ready to help you find the right solution for your process. Reach out through any channel below.',
@@ -149,7 +148,6 @@ var UI_I18N = {
     cookie_ana: 'Analitik Çerezler', cookie_ana_d: "Google Analytics: görüntülenen sayfalar, yaklaşık konum ve cihaz türü. Google bu verileri ABD'de işleyebilir. Çerezlerin süresi en fazla 13 aydır.",
     load_more: "Daha fazla yükle", show_more: "Devamını göster",
     cookie_reject: "Tümünü Reddet", cookie_rejected: "Analitik çerezler reddedildi.", cookie_close: "Kabul etmeden kapat", cookie_policy: "Gizlilik Politikası",
-    map_btn: "Haritayı göster", map_note: "Harita Google'dan yüklenir. Google IP adresinizi alır ve çerez yerleştirebilir.",
     cookie_save: 'Ayarları Kaydet', cookie_accept: 'Tümünü Kabul Et', back_top: 'Başa Dön',
     spec_tab: 'Bir Uzmanla Görüşün', spec_close: 'Kapat',
     spec_text: 'NIR spektroskopi uzmanlarımız prosesiniz için doğru çözümü bulmanıza yardımcı olmaya hazır. Aşağıdaki kanallardan bize ulaşın.',
@@ -188,7 +186,6 @@ var UI_I18N = {
     cookie_ana: 'Cookies analytiques', cookie_ana_d: "Google Analytics : pages consultées, localisation approximative et type d'appareil. Google peut traiter ces données aux États-Unis. Les cookies durent 13 mois au maximum.",
     load_more: "Charger plus", show_more: "Afficher la suite",
     cookie_reject: "Tout refuser", cookie_rejected: "Cookies analytiques refusés.", cookie_close: "Fermer sans accepter", cookie_policy: "Politique de confidentialité",
-    map_btn: "Afficher la carte", map_note: "La carte est chargée depuis Google. Google reçoit votre adresse IP et peut déposer des cookies.",
     cookie_save: 'Enregistrer', cookie_accept: 'Tout accepter', back_top: 'Retour en haut',
     spec_tab: 'Parler à un spécialiste', spec_close: 'Fermer',
     spec_text: 'Nos experts en spectroscopie NIR sont prêts à vous aider à trouver la solution adaptée à votre procédé. Contactez-nous par le canal de votre choix.',
@@ -227,7 +224,6 @@ var UI_I18N = {
     cookie_ana: 'Analyse-Cookies', cookie_ana_d: "Google Analytics: aufgerufene Seiten, ungefährer Standort und Gerätetyp. Google kann diese Daten in den USA verarbeiten. Die Cookies werden höchstens 13 Monate gespeichert.",
     load_more: "Mehr laden", show_more: "Mehr anzeigen",
     cookie_reject: "Alle ablehnen", cookie_rejected: "Analyse-Cookies abgelehnt.", cookie_close: "Schließen ohne Zustimmung", cookie_policy: "Datenschutzerklärung",
-    map_btn: "Karte anzeigen", map_note: "Die Karte wird von Google geladen. Google erhält Ihre IP-Adresse und kann Cookies setzen.",
     cookie_save: 'Einstellungen speichern', cookie_accept: 'Alle akzeptieren', back_top: 'Nach oben',
     spec_tab: 'Mit einem Experten sprechen', spec_close: 'Schließen',
     spec_text: 'Unsere NIR-Spektroskopie-Experten helfen Ihnen gern, die passende Lösung für Ihren Prozess zu finden. Kontaktieren Sie uns über einen der folgenden Kanäle.',
@@ -266,7 +262,6 @@ var UI_I18N = {
     cookie_ana: 'Cookies analíticas', cookie_ana_d: "Google Analytics: páginas vistas, ubicación aproximada y tipo de dispositivo. Google puede tratar estos datos en Estados Unidos. Las cookies duran 13 meses como máximo.",
     load_more: "Cargar más", show_more: "Mostrar más",
     cookie_reject: "Rechazar todo", cookie_rejected: "Cookies analíticas rechazadas.", cookie_close: "Cerrar sin aceptar", cookie_policy: "Política de privacidad",
-    map_btn: "Mostrar el mapa", map_note: "El mapa se carga desde Google. Google recibe su dirección IP y puede instalar cookies.",
     cookie_save: 'Guardar configuración', cookie_accept: 'Aceptar todo', back_top: 'Volver arriba',
     spec_tab: 'Hable con un especialista', spec_close: 'Cerrar',
     spec_text: 'Nuestros expertos en espectroscopía NIR están listos para ayudarle a encontrar la solución adecuada para su proceso. Contáctenos por cualquiera de estos canales.',
@@ -305,7 +300,6 @@ var UI_I18N = {
     cookie_ana: 'ملفات تعريف الارتباط التحليلية', cookie_ana_d: "Google Analytics: الصفحات التي تمت زيارتها والموقع التقريبي ونوع الجهاز. قد تعالج Google هذه البيانات في الولايات المتحدة. مدة ملفات تعريف الارتباط 13 شهرًا كحد أقصى.",
     load_more: "تحميل المزيد", show_more: "عرض المزيد",
     cookie_reject: "رفض الكل", cookie_rejected: "تم رفض ملفات تعريف الارتباط التحليلية.", cookie_close: "إغلاق دون موافقة", cookie_policy: "سياسة الخصوصية",
-    map_btn: "عرض الخريطة", map_note: "يتم تحميل الخريطة من Google. تتلقى Google عنوان IP الخاص بك وقد تضع ملفات تعريف ارتباط.",
     cookie_save: 'حفظ الإعدادات', cookie_accept: 'قبول الكل', back_top: 'العودة إلى الأعلى',
     spec_tab: 'تحدث مع خبير متخصص', spec_close: 'إغلاق',
     spec_text: 'خبراء التحليل الطيفي NIR لدينا مستعدون لمساعدتك في العثور على الحل المناسب لعمليتك. تواصل معنا عبر أي قناة أدناه.',
@@ -344,7 +338,6 @@ var UI_I18N = {
     cookie_ana: '分析 Cookie', cookie_ana_d: "Google Analytics：浏览的页面、大致位置和设备类型。Google 可能在美国处理这些数据。Cookie 最长保留 13 个月。",
     load_more: "加载更多", show_more: "显示更多",
     cookie_reject: "全部拒绝", cookie_rejected: "已拒绝分析 Cookie。", cookie_close: "关闭且不接受", cookie_policy: "隐私政策",
-    map_btn: "显示地图", map_note: "地图由 Google 加载。Google 会获取您的 IP 地址，并可能设置 Cookie。",
     cookie_save: '保存设置', cookie_accept: '接受全部', back_top: '返回顶部',
     spec_tab: '咨询技术专家', spec_close: '关闭',
     spec_text: '我们的近红外（NIR）光谱专家随时为您提供量身定制的工艺解决方案。请通过以下方式与我们联系。',
@@ -2086,21 +2079,6 @@ document.addEventListener('DOMContentLoaded', () => {
         saveBtn.addEventListener('click', () => cerezBitir(analitik.checked, ui('cookie_saved')));
         acceptAllBtn.addEventListener('click', () => cerezBitir(true, ui('cookie_all')));
         document.getElementById('reject-all-cookies-btn').addEventListener('click', () => cerezBitir(false, ui('cookie_rejected')));
-
-        // Google Haritasi: tiklanmadan Google'a baglanti kurulmaz (IP adresi ve cerezler)
-        document.querySelectorAll('.harita-onay[data-harita]').forEach((k) => {
-            const b = document.createElement('button');
-            b.type = 'button'; b.className = 'btn btn-primary'; b.textContent = ui('map_btn');
-            const n = document.createElement('small');
-            n.textContent = ui('map_note');
-            b.addEventListener('click', () => {
-                const f = document.createElement('iframe');
-                f.src = k.dataset.harita; f.title = 'Google Maps'; f.allowFullscreen = true;
-                f.referrerPolicy = 'no-referrer-when-downgrade';
-                k.replaceChildren(f); k.classList.add('acik');
-            });
-            k.append(b, n);
-        });
 
         if (backToTopBtn) {
             window.addEventListener('scroll', () => {

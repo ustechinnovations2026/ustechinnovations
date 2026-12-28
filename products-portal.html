@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
 <meta name="robots" content="noindex, follow">
-<meta name="description" content="Monitor every USTECH analyzer from one cloud dashboard: live results, trends, alarms and quality reports for all your plants. Discover the USTECH Portal.">
-<title>USTECH Portal: Cloud Monitoring for NIR Analyzers</title>
-<link rel="stylesheet" href="index.css?v=1.3.3">
+<meta name="description" content="Manage NIR analyzer measurements, calibration methods, licenses and users in your browser with the USTECH Portal.">
+<title>USTECH Portal: Measurements, Methods and Licenses</title>
+<link rel="stylesheet" href="index.css?v=1.3.4">
 <!-- Organization + WebSite Schema -->
 <script type="application/ld+json">
 {
@@ -92,13 +92,13 @@
     <link rel="alternate" hreflang="zh" href="https://www.ustechinnovations.com/zh/products-portal.html" />
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="USTECH Innovations">
-    <meta property="og:title" content="USTECH Portal: Cloud Monitoring for NIR Analyzers">
-    <meta property="og:description" content="Monitor every USTECH analyzer from one cloud dashboard: live results, trends, alarms and quality reports for all your plants. Discover the USTECH Portal.">
+    <meta property="og:title" content="USTECH Portal: Measurements, Methods and Licenses">
+    <meta property="og:description" content="Manage NIR analyzer measurements, calibration methods, licenses and users in your browser with the USTECH Portal.">
     <meta property="og:url" content="https://www.ustechinnovations.com/products-portal.html">
     <meta property="og:image" content="https://www.ustechinnovations.com/images/og/products-portal.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="USTECH Portal: Cloud Monitoring for NIR Analyzers">
+    <meta property="og:image:alt" content="USTECH Portal: Measurements, Methods and Licenses">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="tr_TR">
     <meta property="og:locale:alternate" content="fr_FR">
@@ -107,8 +107,8 @@
     <meta property="og:locale:alternate" content="ar_SA">
     <meta property="og:locale:alternate" content="zh_CN">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="USTECH Portal: Cloud Monitoring for NIR Analyzers">
-    <meta name="twitter:description" content="Monitor every USTECH analyzer from one cloud dashboard: live results, trends, alarms and quality reports for all your plants. Discover the USTECH Portal.">
+    <meta name="twitter:title" content="USTECH Portal: Measurements, Methods and Licenses">
+    <meta name="twitter:description" content="Manage NIR analyzer measurements, calibration methods, licenses and users in your browser with the USTECH Portal.">
     <meta name="twitter:image" content="https://www.ustechinnovations.com/images/og/products-portal.jpg">
     <link rel="manifest" href="site.webmanifest">
 </head>
@@ -191,106 +191,124 @@
             </ul>
         </div>
     </header>
-<main class="main-content">
-<!-- Portal Hero Section -->
-<section class="hero-cover" style="position: relative; padding: 7rem 2rem 5rem 2rem; background: url('images/portal_header_bg.webp?v=1.0.5') no-repeat center center; background-size: cover; display: flex; align-items: center; overflow: hidden; border-bottom: 1px solid var(--border-color);">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 11, 16, 0.6) 0%, rgba(10, 11, 16, 0.85) 100%); pointer-events: none; z-index: 1;"></div>
-<div class="container" style="position: relative; z-index: 2; max-width: 800px;">
-<span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2.5px; color: var(--accent-gold-text); font-weight: 700; display: block; margin-bottom: 1rem;">Cloud Platform</span>
-<h1 style="color: #fff; font-size: 3rem; letter-spacing: -1.5px; margin-bottom: 1rem;">USTECH Portal</h1>
-<p style="color: rgba(255,255,255,0.8); font-size: 1.1rem; line-height: 1.75; max-width: 800px;">Your secure gateway to remote device monitoring, calibration management, data analytics, and real-time spectroscopy insights, all from a single dashboard.</p>
+<main class="main-content portal-sayfa" id="main-content" tabindex="-1">
+<style>
+html[lang="ar"] .portal-sayfa [style*="letter-spacing"], html[lang="zh"] .portal-sayfa [style*="letter-spacing"] { letter-spacing: 0 !important; }
+html[lang="zh"] .portal-sayfa h1 { word-break: keep-all; }
+.portal-sayfa section[style*="color: #ffffff"] :is(h1, h2) { color: #ffffff !important; }
+.portal-sayfa [style*="font-size: 32px"] { font-size: 32px !important; }
+</style>
+<div style="font-family: Inter, -apple-system, 'Segoe UI', sans-serif; color: #12141d; background: #ffffff; line-height: 1.7; font-size: 16px">
+<section style="background: #070913; color: #ffffff; padding: 104px 32px 0">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center">
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #d5b279">CLOUD PLATFORM</p>
+<h1 style="margin: 0; max-width: 860px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.12; letter-spacing: -1px; text-wrap: balance">Your measurements, methods and licenses in the USTECH Portal</h1>
+<p style="margin: 24px 0 0; max-width: 680px; font-size: 18px; color: #c9cedb">Review results from your NIR analyzers in the browser, open the spectra behind them, generate reports, and see which method is licensed for which device.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 36px">
+<a href="contact.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 8px; background: #1e40af; color: #ffffff; font-weight: 600; text-decoration: none">Request Portal Access</a>
+<a href="https://portal.ustechinnovations.com" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 28px; border-radius: 8px; border: 1px solid #4a505e; color: #ffffff; font-weight: 600; text-decoration: none">Sign In to the Portal</a>
+</div>
+<img src="images/portal/en/portal-olcumler.webp" alt="USTECH Portal measurements screen: measurement list with protein, fat, moisture and ash columns" width="1038" height="592" style="display: block; width: 100%; max-width: 1038px; height: auto; margin-top: 64px; border-radius: 12px 12px 0 0">
 </div>
 </section>
-<!-- What is the Portal -->
-<section class="section">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">What is USTECH Portal?</span>
-<p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; margin-top: 1rem;">USTECH Portal is a cloud-based platform that connects your spectroscopy devices, calibration models, and process data into one centralized workspace. Whether you manage a single analyzer or a global fleet, the Portal gives you full visibility and control from any browser.</p>
-</div>
-<div class="grid grid-3" style="margin-top: 3rem;">
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">📊</div>
-<h3>Remote Monitoring</h3>
-<p>View real-time measurement data, device health status, and prediction outputs from all connected analyzers through a live dashboard, with no VPN or on-site access required.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">🔄</div>
-<h3>Calibration Management</h3>
-<p>Upload, version, and deploy calibration models to devices remotely. Track model performance over time and push updates across your entire analyzer fleet in seconds.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 2rem;">📈</div>
-<h3>Data Analytics</h3>
-<p>Aggregate spectral and prediction data from multiple sites. Generate trend reports, export datasets for offline analysis, and identify process deviations before they impact quality.</p>
-</div>
+<section style="padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 72px; align-items: flex-start">
+<h2 style="flex: 1 1 360px; margin: 0; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">From a reading on the device to a company record</h2>
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px; color: #4a505e; font-size: 17px">
+<p style="margin: 0">The USTECH Portal is the web-based management platform we developed for NIR spectrometers. It keeps measurement records, calibration methods, devices, licenses and users under one account.</p>
+<p style="margin: 0">Each record is stored with its method, device, date and measurement temperature. When you return to a result months later, you can also see how it was obtained.</p>
 </div>
 </div>
 </section>
-<!-- Key Features -->
-<section class="section" style="background-color: var(--bg-secondary);">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">Key Features</span>
+<section style="padding: 0 32px 104px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">See the spectrum behind the result</h3>
+<p style="margin: 0 0 20px; color: #4a505e">Absorbance, reflectance and raw spectral data each open in their own tab. You can look into an unexpected value without going back to the sample.</p>
+<ul style="margin: 0; padding-inline-start: 20px; color: #12141d; display: flex; flex-direction: column; gap: 8px">
+<li>Quantitative, qualitative and scan measurements</li>
+<li>Filters for date, method, product, device and user</li>
+<li>Single measurement reports and a merged Excel report</li>
+</ul>
 </div>
-<div class="grid grid-2" style="gap: 2rem; margin-top: 2rem;">
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">01</div>
-<h3>Fleet Management</h3>
-<p>Register and organize all your USTECH analyzers in one place. Monitor connectivity, firmware versions, and operational status across multiple production sites and facilities.</p>
+<img src="images/portal/en/portal-spektrum.webp" alt="Absorbance spectrum of a measurement from 908 to 1677 nm" width="1060" height="590" style="flex: 1 1 520px; min-width: 0; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
 </div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">02</div>
-<h3>Secure Access Control</h3>
-<p>Role-based permissions ensure that operators, engineers, and managers see exactly what they need. Multi-factor authentication and encrypted data transfer protect your proprietary process information.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">03</div>
-<h3>Automated Alerts &amp; Notifications</h3>
-<p>Configure threshold-based alerts for any measured parameter. Receive instant email or SMS notifications when a device goes offline, a prediction exceeds limits, or maintenance is due.</p>
-</div>
-<div class="card">
-<div class="card-icon" style="font-size: 1.5rem; font-weight: bold; color: var(--accent-gold-text);">04</div>
-<h3>Historical Data &amp; Audit Trail</h3>
-<p>Access complete measurement history with full traceability. Every calibration change, prediction result, and device event is logged for compliance reporting and continuous improvement.</p>
+<div style="display: flex; flex-wrap: wrap-reverse; gap: 40px 64px; align-items: center">
+<img src="images/portal/en/portal-sonuclar.webp" alt="Results table with parameter, value, GH, NH and lab value columns" width="872" height="572" style="flex: 1 1 520px; min-width: 0; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Know how far you can trust a prediction</h3>
+<p style="margin: 0 0 20px; color: #4a505e">The Portal shows GH and NH next to every parameter: the distance of the measurement from the center of the calibration set and from its nearest samples. Values outside the method's limits are marked in red.</p>
+<ul style="margin: 0; padding-inline-start: 20px; color: #12141d; display: flex; flex-direction: column; gap: 8px">
+<li>Out-of-limit flag for each parameter</li>
+<li>Lab values saved alongside the NIR result</li>
+<li>Measurement and calibration temperature</li>
+</ul>
 </div>
 </div>
+<div style="display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px 72px; align-items: flex-start">
+<h3 style="flex: 1 1 340px; margin: 0; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Manage methods by version and license</h3>
+<p style="flex: 1 1 480px; margin: 0; color: #4a505e">Methods are organized by analysis type and device model, with each version kept separately. You can see how long every license runs and which device it is assigned to. You can also define your own methods alongside those from USTECH.</p>
 </div>
-</section>
-<!-- How It Works -->
-<section class="section">
-<div class="container">
-<div class="section-header" style="max-width: 850px;">
-<span class="section-subtitle">How It Works</span>
-<p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.75; margin-top: 1rem;">Getting started with USTECH Portal is simple. Connect your devices and start gaining insights within minutes.</p>
-</div>
-<div class="grid grid-3" style="margin-top: 3rem;">
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">1</div>
-<h3>Connect</h3>
-<p>Register your USTECH analyzers via ethernet or Wi-Fi. Each device automatically syncs with the Portal upon first connection.</p>
-</div>
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">2</div>
-<h3>Monitor</h3>
-<p>Access real-time dashboards showing live measurements, device health, and prediction outputs across your entire fleet.</p>
-</div>
-<div class="card" style="text-align: center;">
-<div class="card-icon" style="font-size: 2.5rem; color: var(--accent-gold-text);">3</div>
-<h3>Optimize</h3>
-<p>Use built-in analytics to identify trends, deploy updated calibrations remotely, and drive continuous process improvement.</p>
-</div>
+<img src="images/portal/en/portal-metotlar.webp" alt="Methods screen: BARLEY and CORN methods for MasterLine17EC with version details" width="1028" height="286" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
 </div>
 </div>
 </section>
-<!-- CTA Section -->
-<section class="section" style="background: var(--accent-black); text-align: center; padding: 5rem 2rem;">
-<div class="container" style="max-width: 700px;">
-<h2 style="color: #fff; font-size: 2.2rem; margin-bottom: 1rem; letter-spacing: -0.5px;">Ready to Connect Your Fleet?</h2>
-<p style="color: rgba(255,255,255,0.7); font-size: 1rem; line-height: 1.75; margin-bottom: 2rem;">Contact our team to set up your USTECH Portal account and start monitoring your spectroscopy devices from anywhere in the world.</p>
-<a href="contact.html" class="btn btn-primary" style="background: #fff; color: var(--accent-black); font-weight: 700; padding: 1rem 2.5rem; border-radius: 8px; text-decoration: none; display: inline-block; transition: all 0.3s ease;">Request Portal Access</a>
+<section style="background: #f8f9fa; padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 48px; max-width: 640px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">All your company's records in one account</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px 48px">
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Devices</h3><p style="margin: 0; color: #4a505e">Your analyzers are listed with model, serial number, purchase date and assigned methods.</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Licenses</h3><p style="margin: 0; color: #4a505e">Start date, end date and current status of every method license appear in one list.</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Users</h3><p style="margin: 0; color: #4a505e">People on your team sign in with their own account and role.</p></div>
+<div style="border-top: 2px solid #12141d; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Purchases</h3><p style="margin: 0; color: #4a505e">Your device, method and measurement package purchases are kept with their dates.</p></div>
+</div>
 </div>
 </section>
+<section style="padding: 104px 32px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 999 1 560px; min-width: 0">
+<h2 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Connect your own system through the API</h2>
+<p style="margin: 0 0 28px; max-width: 600px; color: #4a505e">Your server can send remote analysis requests to the Portal with its own API key. Usage is tracked separately for each key.</p>
+<img src="images/portal/en/portal-entegrasyon.webp" alt="Integration screen: API keys tab" width="1028" height="448" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+</div>
+<div style="flex: 1 1 260px; min-width: 0">
+<h2 style="margin: 0 0 14px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.25">Interface in nine languages</h2>
+<p style="margin: 0 0 28px; color: #4a505e">Teams in different countries can work with the same records in their own language.</p>
+<img src="images/portal/en/portal-diller.webp" alt="Language menu: Turkish, English, German, Spanish, French, Italian, Russian, Japanese, Chinese" width="227" height="463" style="display: block; width: 227px; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #dee2e6">
+</div>
+</div>
+</section>
+<section style="background: #12141d; color: #ffffff; padding: 96px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 14px; max-width: 700px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">Works with USTECH software</h2>
+<p style="margin: 0 0 48px; max-width: 640px; color: #c9cedb">The Portal also manages USTECH software versions by device model.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 48px">
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">caliX</h3><p style="margin: 0; color: #c9cedb">Chemometrics workspace for building and validating calibration models. Desktop.</p></div>
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">ProChem Desktop</h3><p style="margin: 0; color: #c9cedb">Measurement software for ProLine and MasterLine devices. Desktop.</p></div>
+<div><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 22px; color: #d5b279">ProChem Mobile</h3><p style="margin: 0; color: #c9cedb">Mobile app for field measurements with TrueLine 17EC. iOS and Android.</p></div>
+</div>
+</div>
+</section>
+<section style="padding: 104px 32px">
+<div style="max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0 0 48px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px">Getting started</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px 48px">
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">1</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Request access</h3><p style="margin: 0; color: #4a505e">Contact us and we will set up accounts for your company and users.</p></li>
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">2</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">We add your devices</h3><p style="margin: 0; color: #4a505e">Your analyzers and method licenses are added to your account.</p></li>
+<li><p style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 32px; line-height: 1; color: #866630">3</p><h3 style="margin: 0 0 8px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-size: 20px">Measure and review</h3><p style="margin: 0; color: #4a505e">Open, filter and report your results in the Portal.</p></li>
+</ol>
+</div>
+</section>
+<section style="background: #000000; color: #ffffff; padding: 88px 32px; text-align: center">
+<div style="max-width: 700px; margin: 0 auto">
+<h2 style="margin: 0 0 16px; font-family: Outfit, 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 36px; line-height: 1.2; letter-spacing: -0.5px; text-wrap: balance">See the Portal with your own samples</h2>
+<p style="margin: 0 0 32px; color: #c9cedb">Tell us about your application and we will show you the right device, the methods and the Portal together.</p>
+<a href="contact.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; border-radius: 8px; background: #ffffff; color: #000000; font-weight: 700; text-decoration: none">Request Portal Access</a>
+</div>
+</section>
+</div>
 </main>
     <!-- Footer -->
     <footer>
@@ -358,6 +376,6 @@
             <p>Designed for scientific and industrial precision.</p>
         </div>
     </footer>
-<script src="app.js?v=1.0.43"></script>
+<script src="app.js?v=1.0.44"></script>
 </body>
 </html>
