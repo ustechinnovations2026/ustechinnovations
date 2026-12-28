@@ -3326,7 +3326,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // 15.5. AJAX Form Submission via Web3Forms
     const leadForm = document.getElementById('lead-form');
     // Otomatik yanit servisi (form-servisi/). Bos oldugu surece form Web3Forms ile calisir.
-    const FORM_SERVISI = '';
+    const FORM_SERVISI = 'https://ustech-form.icy-snowflake-60cc.workers.dev/';
     if (leadForm) {
         leadForm.addEventListener('submit', (e) => {
             e.preventDefault();
