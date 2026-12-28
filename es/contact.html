@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="Contacte con los especialistas en aplicaciones de USTECH para presupuestos, soporte técnico o colaboraciones sobre analizadores NIR, software quimiométrico y calibraciones.">
 <title>Contacto: presupuestos de analizadores NIR y soporte | USTECH</title>
-<link rel="stylesheet" href="../index.css?v=1.3.2">
+<link rel="stylesheet" href="../index.css?v=1.3.3">
 <!-- Organization + WebSite Schema -->
 <script type="application/ld+json">
 {
@@ -212,61 +212,89 @@
 <input type="hidden" id="form-type" name="inquiry_type" value="sales">
 <div class="form-group">
 <label for="form-name">Nombre completo</label>
-<input type="text" id="form-name" name="name" autocomplete="name" class="form-input" placeholder="Juan Pérez" required>
+<input type="text" id="form-name" name="name" autocomplete="name" class="form-input" placeholder="Juan Pérez" maxlength="80" required>
 </div>
 <div class="form-group">
 <label for="form-email">Correo electrónico del trabajo</label>
 <input type="email" id="form-email" name="email" autocomplete="email" class="form-input" placeholder="juan@empresa.com" required>
 </div>
 <div class="form-group">
-<label for="form-company">nombre de empresa</label>
-<input type="text" id="form-company" name="company" autocomplete="organization" class="form-input" placeholder="Procesamiento Acme" required>
+<label for="form-company">Nombre de la empresa (opcional)</label>
+<input type="text" id="form-company" name="company" autocomplete="organization" class="form-input" placeholder="Procesamiento Acme" maxlength="120">
+</div>
+<div class="form-group">
+<label for="form-country">País / Región</label>
+<select id="form-country" name="country" autocomplete="country" class="form-input" required>
+<option value="" disabled selected>Seleccione su país</option>
+</select>
+</div>
+<div class="form-tuzak" aria-hidden="true">
+<label for="form-website">Deje este campo vacío</label>
+<input type="text" id="form-website" name="website" tabindex="-1" autocomplete="off">
 </div>
 <!-- Sales Only Fields -->
 <div class="form-group sales-field">
 <label for="form-industry">Sector industrial</label>
 <select id="form-industry" name="industry" class="form-input" required>
 <option value="" disabled selected>Seleccione su industria</option>
-<option value="Food & Feed">Alimentos y Piensos</option>
-<option value="Dairy">Lácteos</option>
-<option value="Chemical & Pharma">Química y Farmacéutica</option>
-<option value="Other">Otro</option>
+<option value="food_feed">Alimentos y Piensos</option>
+<option value="dairy">Lácteos</option>
+<option value="chem_pharma">Química y Farmacéutica</option>
+<option value="other">Otro</option>
 </select>
 </div>
 <div class="form-group sales-field">
 <label for="form-product">Interés del producto</label>
-<select id="form-product" name="product_interest" class="form-input">
+<select id="form-product" name="product" class="form-input" required>
 <option value="" disabled selected>Seleccione un instrumento o solución</option>
-<option value="MasterLine17EC">MasterLine17EC (NIR multiparámetro at-line / de sobremesa)</option>
-<option value="ProLine 2550">ProLine2550 (Analizador de procesos FT-NIR en línea de alta velocidad)</option>
-<option value="ProLine 17EC">ProLine17EC (Analizador de procesos NIR en línea)</option>
-<option value="ProLine 17ECS">ProLine17ECS (Analizador NIR en línea de doble carcasa)</option>
-<option value="TrueLine 17EC">TrueLine 17EC (analizador NIR portátil)</option>
-<option value="StarchQC">StarchQC (Analizador de almidón dañado en harina)</option>
-<option value="Tornado+">Tornado+ (Molino de laboratorio para preparación de muestras)</option>
-<option value="caliX">Software de calibración de espectroscopia caliX</option>
-<option value="ProChem">Software de automatización de procesos ProChem</option>
-<option value="Portal" hidden disabled>Portal USTECH (Gestión de flotas y análisis en la nube)</option>
-<option value="Calibration Models" hidden disabled>Modelos de calibración quimiométrica listos para usar</option>
-<option value="Complete NIR Solution">Solución analítica completa llave en mano</option>
+<option value="masterline_17ec">MasterLine17EC (NIR multiparámetro at-line / de sobremesa)</option>
+<option value="proline_2550">ProLine2550 (Analizador de procesos FT-NIR en línea de alta velocidad)</option>
+<option value="proline_17ec">ProLine17EC (Analizador de procesos NIR en línea)</option>
+<option value="proline_17ecs">ProLine17ECS (Analizador NIR en línea de doble carcasa)</option>
+<option value="trueline_17ec">TrueLine 17EC (analizador NIR portátil)</option>
+<option value="starchqc">StarchQC (Analizador de almidón dañado en harina)</option>
+<option value="tornado">Tornado+ (Molino de laboratorio para preparación de muestras)</option>
+<option value="calix">Software de calibración de espectroscopia caliX</option>
+<option value="prochem">Software de automatización de procesos ProChem</option>
+<option value="portal" hidden disabled>Portal USTECH (Gestión de flotas y análisis en la nube)</option>
+<option value="calibration_models" hidden disabled>Modelos de calibración quimiométrica listos para usar</option>
+<option value="turnkey">Solución analítica completa llave en mano</option>
 </select>
 </div>
 <div class="form-group sales-field">
 <label for="form-budget">Cronograma de implementación / Presupuesto</label>
-<select id="form-budget" name="budget" class="form-input">
-<option value="Immediate (< 1 month)">Inmediato (menos de 1 mes)</option>
-<option value="Q1-Q2 (1-6 months)">1 - 6 meses</option>
-<option value="Budgetary / Exploratory">Planificación Presupuestaria / Exploratoria</option>
+<select id="form-budget" name="timeline" class="form-input">
+<option value="" selected>Seleccione un plazo</option>
+<option value="immediate">Inmediato (menos de 1 mes)</option>
+<option value="1_6_months">1 - 6 meses</option>
+<option value="exploratory">Planificación Presupuestaria / Exploratoria</option>
 </select>
 </div>
 <!-- Support Only Fields -->
 <div class="form-group support-field" style="display: none;">
+<label for="form-support-product">Producto que requiere soporte</label>
+<select id="form-support-product" name="support_product" class="form-input" required>
+<option value="" disabled selected>Seleccione el producto</option>
+<option value="masterline_17ec">MasterLine17EC (NIR multiparámetro at-line / de sobremesa)</option>
+<option value="proline_2550">ProLine2550 (Analizador de procesos FT-NIR en línea de alta velocidad)</option>
+<option value="proline_17ec">ProLine17EC (Analizador de procesos NIR en línea)</option>
+<option value="proline_17ecs">ProLine17ECS (Analizador NIR en línea de doble carcasa)</option>
+<option value="trueline_17ec">TrueLine 17EC (analizador NIR portátil)</option>
+<option value="starchqc">StarchQC (Analizador de almidón dañado en harina)</option>
+<option value="tornado">Tornado+ (Molino de laboratorio para preparación de muestras)</option>
+<option value="calix">Software de calibración de espectroscopia caliX</option>
+<option value="prochem">Software de automatización de procesos ProChem</option>
+<option value="other_product">Otro / no aparece en la lista</option>
+</select>
+</div>
+<div class="form-group support-field" style="display: none;">
 <label for="form-serial">Número de serie del instrumento</label>
-<input type="text" id="form-serial" name="serial_number" class="form-input" placeholder="US-2550-XXXX">
+<input type="text" id="form-serial" name="serial_number" class="form-input" placeholder="US-2550-XXXX" maxlength="40">
 </div>
 <div class="form-group support-field" style="display: none;">
 <label for="form-support-category">Categoría de problema</label>
 <select id="form-support-category" name="support_category" class="form-input">
+<option value="" selected>Seleccione una categoría de problema</option>
 <option value="hardware">Mal funcionamiento del hardware</option>
 <option value="software">software/cali<span class="calix-x" style="color: #38b6ff !important;">X</span> Asistencia</option>
 <option value="calibration">Deriva de calibración/Afinación del modelo</option>
@@ -277,12 +305,21 @@
 <!-- General/Partner Only Fields -->
 <div class="form-group general-field" style="display: none;">
 <label for="form-partner-type">Tipo de consulta</label>
-<select id="form-partner-type" name="partner_inquiry_type" class="form-input">
+<select id="form-partner-type" name="partner_inquiry_type" class="form-input" required>
+<option value="" selected>Seleccione un tipo de consulta</option>
 <option value="distributor">Consulta sobre distribución/asociación</option>
 <option value="careers">Carreras / Ofertas de empleo</option>
 <option value="pr">Consultas de medios y relaciones públicas</option>
 <option value="other">Otra consulta general</option>
 </select>
+</div>
+<div class="form-group partner-extra" hidden>
+<label for="form-territory">Territorio de ventas (opcional)</label>
+<input type="text" id="form-territory" name="sales_territory" class="form-input" maxlength="200" placeholder="Países o regiones que atiende">
+</div>
+<div class="form-group partner-extra" hidden>
+<label for="form-lines">Líneas de productos actuales (opcional)</label>
+<input type="text" id="form-lines" name="current_lines" class="form-input" maxlength="300" placeholder="Marcas o grupos de productos que representa">
 </div>
 <div class="form-group">
 <label for="form-message" id="message-label">Detalles de la aplicación/Mensaje</label>
@@ -560,7 +597,7 @@ Síguenos en LinkedIn
             <p>Diseñado para la precisión científica e industrial.</p>
         </div>
     </footer>
-<script src="../app.js?v=1.0.41"></script>
+<script src="../app.js?v=1.0.42"></script>
 <script>
 // Contacto Page ROI Calculator (mirrors homepage logic with c- prefixed IDs)
 (function() {

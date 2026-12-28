@@ -8874,3 +8874,5 @@ html { scroll-padding-top: 90px; }
 [dir="rtl"] .ya-galeri-ok svg { transform: none !important; }
 .hardware-grid > * { min-width: 0; }
 @media (min-width: 993px) { [dir="rtl"] .nav-links { margin-right: 1.5rem; } }
+.form-tuzak { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.partner-extra[hidden] { display: none; }

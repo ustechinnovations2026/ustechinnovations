@@ -129,6 +129,9 @@ var UI_I18N = {
     form_sending: "Sending...",
     form_failed: "Submission failed:",
     form_error: "An error occurred during submission. Please try again later or email us at info@ustechinnovations.com.",
+    form_err_field: "Please check the highlighted field and try again.",
+    form_err_link: "Please enter this field without links or web addresses.",
+    form_err_rate: "Too many submissions from your connection. Please try again in an hour or email us at info@ustechinnovations.com.",
     open_search: "Open Search",
     locale: "en-US"
   },
@@ -165,6 +168,9 @@ var UI_I18N = {
     form_sending: "Gönderiliyor...",
     form_failed: "Gönderim başarısız oldu:",
     form_error: "Gönderim sırasında bir hata oluştu. Lütfen daha sonra tekrar deneyin ya da info@ustechinnovations.com adresine e-posta gönderin.",
+    form_err_field: "Lütfen işaretlenen alanı kontrol edip tekrar deneyin.",
+    form_err_link: "Lütfen bu alana bağlantı veya web adresi yazmayın.",
+    form_err_rate: "Bağlantınızdan çok fazla gönderim yapıldı. Lütfen bir saat sonra tekrar deneyin ya da info@ustechinnovations.com adresine yazın.",
     open_search: "Aramayı aç",
     locale: "tr-TR"
   },
@@ -201,6 +207,9 @@ var UI_I18N = {
     form_sending: "Envoi en cours...",
     form_failed: "Échec de l'envoi :",
     form_error: "Une erreur s'est produite lors de l'envoi. Veuillez réessayer plus tard ou nous écrire à info@ustechinnovations.com.",
+    form_err_field: "Veuillez vérifier le champ indiqué et réessayer.",
+    form_err_link: "Veuillez remplir ce champ sans lien ni adresse web.",
+    form_err_rate: "Trop d'envois depuis votre connexion. Veuillez réessayer dans une heure ou nous écrire à info@ustechinnovations.com.",
     open_search: "Ouvrir la recherche",
     locale: "fr-FR"
   },
@@ -237,6 +246,9 @@ var UI_I18N = {
     form_sending: "Wird gesendet ...",
     form_failed: "Senden fehlgeschlagen:",
     form_error: "Beim Senden ist ein Fehler aufgetreten. Bitte versuchen Sie es später erneut oder schreiben Sie uns an info@ustechinnovations.com.",
+    form_err_field: "Bitte prüfen Sie das markierte Feld und versuchen Sie es erneut.",
+    form_err_link: "Bitte geben Sie in diesem Feld keine Links oder Webadressen ein.",
+    form_err_rate: "Zu viele Anfragen über Ihre Verbindung. Bitte versuchen Sie es in einer Stunde erneut oder schreiben Sie uns an info@ustechinnovations.com.",
     open_search: "Suche öffnen",
     locale: "de-DE"
   },
@@ -273,6 +285,9 @@ var UI_I18N = {
     form_sending: "Enviando...",
     form_failed: "Error en el envío:",
     form_error: "Se produjo un error durante el envío. Inténtelo de nuevo más tarde o escríbanos a info@ustechinnovations.com.",
+    form_err_field: "Revise el campo indicado e inténtelo de nuevo.",
+    form_err_link: "Rellene este campo sin enlaces ni direcciones web.",
+    form_err_rate: "Demasiados envíos desde su conexión. Inténtelo de nuevo en una hora o escríbanos a info@ustechinnovations.com.",
     open_search: "Abrir búsqueda",
     locale: "es-ES"
   },
@@ -309,6 +324,9 @@ var UI_I18N = {
     form_sending: "جارٍ الإرسال...",
     form_failed: "تعذّر الإرسال:",
     form_error: "حدث خطأ أثناء الإرسال. يرجى المحاولة لاحقًا أو مراسلتنا على info@ustechinnovations.com.",
+    form_err_field: "يرجى مراجعة الحقل المحدد والمحاولة مرة أخرى.",
+    form_err_link: "يرجى ملء هذا الحقل دون روابط أو عناوين مواقع.",
+    form_err_rate: "تم إرسال عدد كبير من الطلبات من اتصالك. يرجى المحاولة بعد ساعة أو مراسلتنا على info@ustechinnovations.com.",
     open_search: "فتح البحث",
     locale: "ar-u-nu-latn"
   },
@@ -345,6 +363,9 @@ var UI_I18N = {
     form_sending: "正在发送……",
     form_failed: "提交失败：",
     form_error: "提交时出错。请稍后重试，或发送邮件至 info@ustechinnovations.com。",
+    form_err_field: "请检查标出的字段后重试。",
+    form_err_link: "请勿在此字段中填写链接或网址。",
+    form_err_rate: "您的网络提交次数过多。请一小时后重试，或发送邮件至 info@ustechinnovations.com。",
     open_search: "打开搜索",
     locale: "zh-CN"
   }
@@ -3215,6 +3236,28 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         zorunluluguAyarla((formTypeInput && formTypeInput.value) || 'sales');
 
+        // 28.12.2026: bayilik secilince istege bagli iki alan acilir
+        const partnerSelect = document.getElementById('form-partner-type');
+        function partnerEkAlan() {
+            const ac = formTypeInput.value === 'general' && partnerSelect.value === 'distributor';
+            document.querySelectorAll('.partner-extra').forEach(el => { el.hidden = !ac; });
+        }
+        if (partnerSelect) {
+            partnerSelect.addEventListener('change', partnerEkAlan);
+            partnerSelect.form.addEventListener('reset', () => setTimeout(partnerEkAlan, 0));
+        }
+
+        // Ulke listesi: deger ISO kodu, ad sayfanin dilinde
+        const countrySelect = document.getElementById('form-country');
+        if (countrySelect && window.Intl && Intl.DisplayNames) {
+            const sayfaDili = document.documentElement.lang || 'en';
+            const adlar = new Intl.DisplayNames([sayfaDili], { type: 'region' });
+            ('AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI KH CM CA CV CF TD CL CN CO KM CG CD CR CI HR CU CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HK HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI KP KR KW KG LA LV LB LS LR LY LI LT LU MO MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG MK NO OM PK PW PS PA PG PY PE PH PL PT PR QA RO RU RW KN LC VC WS SM ST SA SN RS SC SL SG SK SI SB SO ZA SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TV UG UA AE GB US UY UZ VU VA VE VN YE ZM ZW XK')
+                .split(' ').map(k => [k, adlar.of(k)])
+                .sort((x, y) => x[1].localeCompare(y[1], sayfaDili))
+                .forEach(([k, ad]) => countrySelect.add(new Option(ad, k)));
+        }
+
         contactTabs.forEach(btn => {
             btn.addEventListener('click', () => {
                 const target = btn.dataset.tab;
@@ -3257,6 +3300,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     if (messageLabel) messageLabel.textContent = ui('form_general_lbl');
                     if (messageTextarea) messageTextarea.placeholder = ui('form_general_ph');
                 }
+                if (partnerSelect) partnerEkAlan();
             });
         });
     }
@@ -3268,10 +3312,10 @@ document.addEventListener('DOMContentLoaded', () => {
         let productSlug = '';
         try { productSlug = (new URLSearchParams(window.location.search).get('product') || '').toLowerCase(); } catch (e) {}
         const PRODUCT_BY_SLUG = {
-            'calix': 'caliX', 'prochem': 'ProChem', 'masterline': 'MasterLine17EC',
-            'proline-17ec': 'ProLine 17EC', 'proline-17ecs': 'ProLine 17ECS',
-            'proline-2550': 'ProLine 2550', 'proline-2550-essential': 'ProLine 2550', 'proline-2550-advanced': 'ProLine 2550',
-            'starchqc': 'StarchQC', 'tornado': 'Tornado+', 'trueline-17ec': 'TrueLine 17EC'
+            'calix': 'calix', 'prochem': 'prochem', 'masterline': 'masterline_17ec',
+            'proline-17ec': 'proline_17ec', 'proline-17ecs': 'proline_17ecs',
+            'proline-2550': 'proline_2550', 'proline-2550-essential': 'proline_2550', 'proline-2550-advanced': 'proline_2550',
+            'starchqc': 'starchqc', 'tornado': 'tornado', 'trueline-17ec': 'trueline_17ec'
         };
         const productValue = PRODUCT_BY_SLUG[productSlug];
         if (productValue && Array.from(productSelect.options).some(o => o.value === productValue)) {
@@ -3281,6 +3325,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 15.5. AJAX Form Submission via Web3Forms
     const leadForm = document.getElementById('lead-form');
+    // Otomatik yanit servisi (form-servisi/). Bos oldugu surece form Web3Forms ile calisir.
+    const FORM_SERVISI = '';
     if (leadForm) {
         leadForm.addEventListener('submit', (e) => {
             e.preventDefault();
@@ -3308,65 +3354,82 @@ document.addEventListener('DOMContentLoaded', () => {
             submitBtn.textContent = ui('form_sending');
             showFormError('');
 
-            const formData = new FormData(leadForm);
-            
-            // =========================================================================
-            // Web3Forms Configuration:
-            // Key configured for info@ustechinnovations.com
-            // =========================================================================
-            const web3FormsAccessKey = "2791c5d7-ecdd-4b3e-90fa-f6e33964a84d"; 
-            
-            formData.append("access_key", web3FormsAccessKey);
+            // 28.12.2026: secenek degerleri dilden bagimsiz sabit kodlardir; okunur adlari burada.
+            const ETIKET = {
+                industry: { food_feed: 'Food & Feed', dairy: 'Dairy', chem_pharma: 'Chemical & Pharma', other: 'Other' },
+                product: { masterline_17ec: 'MasterLine17EC', proline_2550: 'ProLine 2550', proline_17ec: 'ProLine 17EC', proline_17ecs: 'ProLine 17ECS', trueline_17ec: 'TrueLine 17EC', starchqc: 'StarchQC', tornado: 'Tornado+', calix: 'caliX', prochem: 'ProChem', turnkey: 'Complete NIR Solution', other_product: 'Other / not listed' },
+                timeline: { immediate: 'Immediate (< 1 month)', '1_6_months': '1 - 6 months', exploratory: 'Budgetary / Exploratory' },
+                support_category: { hardware: 'Hardware', software: 'Software', calibration: 'Calibration', maintenance: 'Maintenance', other: 'Other' },
+                partner_inquiry_type: { distributor: 'Distributor / Partnership', careers: 'Careers', pr: 'Media / PR', other: 'Other' }
+            };
+            const fd = new FormData(leadForm);
+            const g = (k) => String(fd.get(k) || '').trim();
+            const tur = g('inquiry_type') || 'sales';
+            const distributor = tur === 'general' && g('partner_inquiry_type') === 'distributor';
+            const talep = {
+                id: (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : '',
+                inquiry_type: tur, name: g('name'), email: g('email'), company: g('company'), country: g('country'),
+                product: tur === 'sales' ? g('product') : tur === 'support' ? g('support_product') : '',
+                industry: tur === 'sales' ? g('industry') : '', timeline: tur === 'sales' ? g('timeline') : '',
+                serial_number: tur === 'support' ? g('serial_number') : '', support_category: tur === 'support' ? g('support_category') : '',
+                partner_inquiry_type: tur === 'general' ? g('partner_inquiry_type') : '',
+                sales_territory: distributor ? g('sales_territory') : '', current_lines: distributor ? g('current_lines') : '',
+                message: g('message'), consent_privacy: fd.has('consent_privacy'), consent_marketing: fd.has('consent_marketing'),
+                website: g('website'), lang: (document.documentElement.lang || 'en').slice(0, 2).toLowerCase(), page: location.origin + location.pathname
+            };
+            const etiket = (k) => (ETIKET[k][talep[k]] || talep[k]);
 
-            // 13.11.2026: e-posta konu satiri (kullanici istegi). Gelen kutusunda talep turu,
-            // urun/konu, kisi ve sayfa dili gorunur; Zoho'da konuya gore filtre kurulabilir.
-            // Bicim: "USTECH Web – Sales: ProLine 2550 (Ad, Firma) [TR]"
-            (function () {
-                const g = (k) => String(formData.get(k) || '').trim();
-                const tur = g('inquiry_type') || 'sales';
-                const KAT = { hardware: 'Hardware', software: 'Software', calibration: 'Calibration', maintenance: 'Maintenance', other: 'Other' };
-                const GEN = { distributor: 'Distributor / Partnership', careers: 'Careers', pr: 'Media / PR', other: 'Other' };
-                let konu;
-                if (tur === 'support') konu = 'Support: ' + (KAT[g('support_category')] || 'Other');
-                else if (tur === 'general') konu = 'General: ' + (GEN[g('partner_inquiry_type')] || 'Other');
-                else konu = 'Sales: ' + (g('product_interest') || 'Product not specified');
-                const kisi = [g('name'), g('company')].filter(Boolean).join(', ');
-                const dil = (document.documentElement.lang || 'en').slice(0, 2).toUpperCase();
-                formData.append('subject', 'USTECH Web – ' + konu + (kisi ? ' (' + kisi + ')' : '') + ' [' + dil + ']');
-                formData.append('page_language', dil);
-            })();
+            // Yedek (ve FORM_SERVISI bosken asil) yol: Web3Forms, anahtar info@ustechinnovations.com adresine tanimli.
+            function web3Gonder() {
+                if (talep.website) return Promise.resolve();   // tuzak alani dolu: bot
+                const o = { access_key: '2791c5d7-ecdd-4b3e-90fa-f6e33964a84d' };
+                ['inquiry_type', 'name', 'email', 'company', 'country', 'serial_number', 'sales_territory', 'current_lines', 'message', 'page'].forEach(k => { if (talep[k]) o[k] = talep[k]; });
+                Object.keys(ETIKET).forEach(k => { if (talep[k]) o[k] = etiket(k); });
+                o.consent_privacy = talep.consent_privacy ? 'Yes' : 'No';
+                o.consent_marketing = talep.consent_marketing ? 'Yes' : 'No';
+                o.request_id = talep.id;
+                o.page_language = talep.lang.toUpperCase();
+                // Konu bicimi (13.11.2026, kullanici istegi): "USTECH Web – Sales: ProLine 2550 (Ad, Firma) [TR]"
+                const konu = tur === 'support' ? 'Support: ' + (etiket('support_category') || 'Other')
+                    : tur === 'general' ? 'General: ' + (etiket('partner_inquiry_type') || 'Other') : 'Sales: ' + (etiket('product') || 'Product not specified');
+                o.subject = 'USTECH Web – ' + konu + ' (' + [talep.name, talep.company].filter(Boolean).join(', ') + ') [' + o.page_language + ']';
+                return fetch('https://api.web3forms.com/submit', {
+                    method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(o)
+                }).then(r => r.json().catch(() => ({})).then(res => {
+                    if (r.status !== 200) throw { mesaj: ui('form_failed') + ' ' + (res.message || ui('form_error')) };
+                }));
+            }
 
-            // Convert to JSON object for sending
-            const object = Object.fromEntries(formData);
-            const json = JSON.stringify(object);
+            // Kendi servisimiz: 4xx = ziyaretci duzeltmeli; ulasilamazsa veya 5xx ise yedek yol.
+            function servisGonder() {
+                const iptal = new AbortController();
+                const zaman = setTimeout(() => iptal.abort(), 12000);
+                return fetch(FORM_SERVISI, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(talep), signal: iptal.signal })
+                    .then(r => r.json().catch(() => ({})).then(res => {
+                        if (r.ok && res.ok) return;
+                        if ([400, 413, 429].includes(r.status)) {
+                            const alan = res.field === 'product' && tur === 'support' ? 'support_product' : res.field;
+                            throw { mesaj: ui(r.status === 429 ? 'form_err_rate' : res.error === 'link' ? 'form_err_link' : 'form_err_field'), alan: alan };
+                        }
+                        throw new Error('servis ' + r.status);
+                    }))
+                    .finally(() => clearTimeout(zaman))
+                    .catch(h => { if (h && h.mesaj) throw h; return web3Gonder(); });
+            }
 
-            fetch('https://api.web3forms.com/submit', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    'Accept': 'application/json'
-                },
-                body: json
-            })
-            .then(async (response) => {
-                let res = await response.json();
-                if (response.status === 200) {
-                    trackEvent('generate_lead', { form_type: object.inquiry_type || '', product: object.product_interest || '' });
-                    // Success modal trigger
-                    const successModal = document.getElementById('contact-success-modal');
-                    if (successModal) {
-                        successModal.style.display = 'flex';
-                        document.body.style.overflow = 'hidden';
-                    }
-                    leadForm.reset();
-                } else {
-                    console.log(res);
-                    showFormError(ui('form_failed') + ' ' + (res.message || ui('form_error')));
+            (FORM_SERVISI ? servisGonder() : web3Gonder()).then(() => {
+                trackEvent('generate_lead', { form_type: tur, product: etiket('product') || '' });
+                const successModal = document.getElementById('contact-success-modal');
+                if (successModal) {
+                    successModal.style.display = 'flex';
+                    document.body.style.overflow = 'hidden';
                 }
+                leadForm.reset();
             })
             .catch(error => {
-                console.log(error);
-                showFormError(ui('form_error'));
+                showFormError((error && error.mesaj) || ui('form_error'));
+                const hatali = error && error.alan && leadForm.elements[error.alan];
+                if (hatali && hatali.focus) hatali.focus();
             })
             .finally(() => {
                 // Restore button state

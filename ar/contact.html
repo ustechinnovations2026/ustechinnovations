@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="تواصلوا مع أخصائيي التطبيقات في USTECH للحصول على عرض سعر أو دعم فني أو شراكة بشأن محللات NIR وبرامج القياسات الكيميائية والمعايرات.">
 <title>اتصل بنا: عروض أسعار محللات NIR والدعم الفني | USTECH</title>
-<link rel="stylesheet" href="../index.css?v=1.3.2">
+<link rel="stylesheet" href="../index.css?v=1.3.3">
 <!-- Organization + WebSite Schema -->
 <script type="application/ld+json">
 {
@@ -213,61 +213,89 @@
 <input type="hidden" id="form-type" name="inquiry_type" value="sales">
 <div class="form-group">
 <label for="form-name">الاسم الكامل</label>
-<input type="text" id="form-name" name="name" autocomplete="name" class="form-input" placeholder="أحمد محمد" required>
+<input type="text" id="form-name" name="name" autocomplete="name" class="form-input" placeholder="أحمد محمد" maxlength="80" required>
 </div>
 <div class="form-group">
 <label for="form-email">البريد الإلكتروني للعمل</label>
 <input type="email" id="form-email" name="email" autocomplete="email" class="form-input" placeholder="ahmed@company.com" required>
 </div>
 <div class="form-group">
-<label for="form-company">اسم الشركة</label>
-<input type="text" id="form-company" name="company" autocomplete="organization" class="form-input" placeholder="أكمي للمعالجة" required>
+<label for="form-company">اسم الشركة (اختياري)</label>
+<input type="text" id="form-company" name="company" autocomplete="organization" class="form-input" placeholder="أكمي للمعالجة" maxlength="120">
+</div>
+<div class="form-group">
+<label for="form-country">البلد / المنطقة</label>
+<select id="form-country" name="country" autocomplete="country" class="form-input" required>
+<option value="" disabled selected>اختر بلدك</option>
+</select>
+</div>
+<div class="form-tuzak" aria-hidden="true">
+<label for="form-website">اترك هذا الحقل فارغًا</label>
+<input type="text" id="form-website" name="website" tabindex="-1" autocomplete="off">
 </div>
 <!-- Sales Only Fields -->
 <div class="form-group sales-field">
 <label for="form-industry">قطاع الصناعة</label>
 <select id="form-industry" name="industry" class="form-input" required>
 <option value="" disabled selected>حدد مجال عملك</option>
-<option value="Food & Feed">الأغذية والأعلاف</option>
-<option value="Dairy">الألبان</option>
-<option value="Chemical & Pharma">الكيمياء والأدوية</option>
-<option value="Other">أخرى</option>
+<option value="food_feed">الأغذية والأعلاف</option>
+<option value="dairy">الألبان</option>
+<option value="chem_pharma">الكيمياء والأدوية</option>
+<option value="other">أخرى</option>
 </select>
 </div>
 <div class="form-group sales-field">
 <label for="form-product">المنتج الذي يهمك</label>
-<select id="form-product" name="product_interest" class="form-input">
+<select id="form-product" name="product" class="form-input" required>
 <option value="" disabled selected>حدد أداة أو حلاً</option>
-<option value="MasterLine17EC">MasterLine17EC (متعدد المعلمات على الخط / سطح المكتب NIR)</option>
-<option value="ProLine 2550">ProLine2550 (محلل عمليات FT-NIR عالي السرعة مضمن)</option>
-<option value="ProLine 17EC">ProLine17EC (محلل عمليات NIR مدمج في الخط)</option>
-<option value="ProLine 17ECS">ProLine17ECS (محلل NIR مدمج في الخط بهيكل مزدوج)</option>
-<option value="TrueLine 17EC">TrueLine 17EC (محلل NIR محمول باليد)</option>
-<option value="StarchQC">StarchQC (محلل النشا التالف في الدقيق)</option>
-<option value="Tornado+">Tornado+ (مطحنة مختبرية لتحضير العينات)</option>
-<option value="caliX">برنامج معايرة التحليل الطيفي caliX</option>
-<option value="ProChem">برنامج أتمتة العمليات ProChem</option>
-<option value="Portal" hidden disabled>بوابة USTECH (إدارة الأسطول والتحليلات السحابية)</option>
-<option value="Calibration Models" hidden disabled>نماذج المعايرة الكيميائية الجاهزة للاستخدام</option>
-<option value="Complete NIR Solution">حل تحليلي متكامل وجاهز</option>
+<option value="masterline_17ec">MasterLine17EC (متعدد المعلمات بجانب الخط / سطح المكتب NIR)</option>
+<option value="proline_2550">ProLine2550 (محلل عمليات FT-NIR عالي السرعة مضمن)</option>
+<option value="proline_17ec">ProLine17EC (محلل عمليات NIR مدمج في الخط)</option>
+<option value="proline_17ecs">ProLine17ECS (محلل NIR مدمج في الخط بهيكل مزدوج)</option>
+<option value="trueline_17ec">TrueLine 17EC (محلل NIR محمول باليد)</option>
+<option value="starchqc">StarchQC (محلل النشا التالف في الدقيق)</option>
+<option value="tornado">Tornado+ (مطحنة مختبرية لتحضير العينات)</option>
+<option value="calix">برنامج معايرة التحليل الطيفي caliX</option>
+<option value="prochem">برنامج أتمتة العمليات ProChem</option>
+<option value="portal" hidden disabled>بوابة USTECH (إدارة الأسطول والتحليلات السحابية)</option>
+<option value="calibration_models" hidden disabled>نماذج المعايرة الكيميائية الجاهزة للاستخدام</option>
+<option value="turnkey">حل تحليلي متكامل وجاهز</option>
 </select>
 </div>
 <div class="form-group sales-field">
 <label for="form-budget">الجدول الزمني للتنفيذ / الميزانية</label>
-<select id="form-budget" name="budget" class="form-input">
-<option value="Immediate (< 1 month)">فوري (أقل من شهر)</option>
-<option value="Q1-Q2 (1-6 months)">1 - 6 أشهر</option>
-<option value="Budgetary / Exploratory">التخطيط الميزاني / الاستكشافي</option>
+<select id="form-budget" name="timeline" class="form-input">
+<option value="" selected>اختر الإطار الزمني</option>
+<option value="immediate">فوري (أقل من شهر)</option>
+<option value="1_6_months">1 - 6 أشهر</option>
+<option value="exploratory">التخطيط الميزاني / الاستكشافي</option>
 </select>
 </div>
 <!-- Support Only Fields -->
 <div class="form-group support-field" style="display: none;">
+<label for="form-support-product">المنتج المطلوب دعمه</label>
+<select id="form-support-product" name="support_product" class="form-input" required>
+<option value="" disabled selected>اختر المنتج</option>
+<option value="masterline_17ec">MasterLine17EC (متعدد المعلمات بجانب الخط / سطح المكتب NIR)</option>
+<option value="proline_2550">ProLine2550 (محلل عمليات FT-NIR عالي السرعة مضمن)</option>
+<option value="proline_17ec">ProLine17EC (محلل عمليات NIR مدمج في الخط)</option>
+<option value="proline_17ecs">ProLine17ECS (محلل NIR مدمج في الخط بهيكل مزدوج)</option>
+<option value="trueline_17ec">TrueLine 17EC (محلل NIR محمول باليد)</option>
+<option value="starchqc">StarchQC (محلل النشا التالف في الدقيق)</option>
+<option value="tornado">Tornado+ (مطحنة مختبرية لتحضير العينات)</option>
+<option value="calix">برنامج معايرة التحليل الطيفي caliX</option>
+<option value="prochem">برنامج أتمتة العمليات ProChem</option>
+<option value="other_product">أخرى / غير مدرج</option>
+</select>
+</div>
+<div class="form-group support-field" style="display: none;">
 <label for="form-serial">الرقم التسلسلي للأداة</label>
-<input type="text" id="form-serial" name="serial_number" class="form-input" placeholder="US-2550-XXXX">
+<input type="text" id="form-serial" name="serial_number" class="form-input" placeholder="US-2550-XXXX" maxlength="40">
 </div>
 <div class="form-group support-field" style="display: none;">
 <label for="form-support-category">فئة المشكلة</label>
 <select id="form-support-category" name="support_category" class="form-input">
+<option value="" selected>اختر فئة المشكلة</option>
 <option value="hardware">عطل في الأجهزة</option>
 <option value="software">البرمجيات / cali<span class="calix-x" style="color: #38b6ff !important;">X</span> مساعدة</option>
 <option value="calibration">انحراف المعايرة / ضبط النموذج</option>
@@ -278,12 +306,21 @@
 <!-- General/Partner Only Fields -->
 <div class="form-group general-field" style="display: none;">
 <label for="form-partner-type">نوع الاستفسار</label>
-<select id="form-partner-type" name="partner_inquiry_type" class="form-input">
+<select id="form-partner-type" name="partner_inquiry_type" class="form-input" required>
+<option value="" selected>اختر نوع الاستفسار</option>
 <option value="distributor">استفسار عن التوزيع / الشراكة</option>
 <option value="careers">الوظائف / فرص العمل</option>
 <option value="pr">استفسارات وسائل الإعلام / العلاقات العامة</option>
 <option value="other">استفسار عام آخر</option>
 </select>
+</div>
+<div class="form-group partner-extra" hidden>
+<label for="form-territory">منطقة المبيعات (اختياري)</label>
+<input type="text" id="form-territory" name="sales_territory" class="form-input" maxlength="200" placeholder="البلدان أو المناطق التي تخدمونها">
+</div>
+<div class="form-group partner-extra" hidden>
+<label for="form-lines">خطوط المنتجات الحالية (اختياري)</label>
+<input type="text" id="form-lines" name="current_lines" class="form-input" maxlength="300" placeholder="العلامات التجارية أو مجموعات المنتجات التي تمثلونها">
 </div>
 <div class="form-group">
 <label for="form-message" id="message-label">تفاصيل التطبيق / الرسالة</label>
@@ -561,7 +598,7 @@
             <p>مصمم للدقة العلمية والصناعية.</p>
         </div>
     </footer>
-<script src="../app.js?v=1.0.41"></script>
+<script src="../app.js?v=1.0.42"></script>
 <script>
 // اتصال Page ROI Calculator (mirrors homepage logic with c- prefixed IDs)
 (function() {
