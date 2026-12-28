@@ -1926,7 +1926,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!dar.matches || !/\/(product-|knowledge-technology)[^/]*$/.test(location.pathname)) return;
         const kisalt = () => {
             [...document.querySelectorAll('main > section')].slice(1).forEach((s) => {
-                if (s.matches('#specifications, #software-portal') || s.querySelector('h1') || s.offsetHeight < 1000 || s.getBoundingClientRect().top + 660 < window.innerHeight) return;
+                if (s.matches('#specifications, #software-portal') || s.querySelector('.comparison-table') && !/knowledge-technology/.test(location.pathname) || s.querySelector('h1') || s.offsetHeight < 1000 || s.getBoundingClientRect().top + 660 < window.innerHeight) return;
                 const b = dugme(ui('show_more'));
                 const kap = document.createElement('div');
                 kap.className = 'devam-perde'; kap.appendChild(b);
@@ -3381,6 +3381,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function setupAllSliders() {
         const blogContainer = document.getElementById('home-blog-slider-container');
+        const yonK = document.documentElement.dir === 'rtl' ? -1 : 1;   // 28.12.2026: Arapcada kaydirma ekseni ters
         const blogPrevBtn = document.getElementById('blog-slider-prev');
         const blogNextBtn = document.getElementById('blog-slider-next');
 
@@ -3481,20 +3482,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
             blogPrevBtn.addEventListener('click', () => {
                 blogContainer.style.scrollBehavior = 'smooth';
-                blogContainer.scrollLeft -= getCardWidth();
+                blogContainer.scrollLeft -= yonK * getCardWidth();
             });
 
             blogNextBtn.addEventListener('click', () => {
                 blogContainer.style.scrollBehavior = 'smooth';
-                blogContainer.scrollLeft += getCardWidth();
+                blogContainer.scrollLeft += yonK * getCardWidth();
             });
 
             const toggleBlogButtons = () => {
                 const maxScroll = blogContainer.scrollWidth - blogContainer.clientWidth;
-                blogPrevBtn.style.opacity = blogContainer.scrollLeft <= 5 ? '0.4' : '1';
-                blogPrevBtn.style.pointerEvents = blogContainer.scrollLeft <= 5 ? 'none' : 'auto';
-                blogNextBtn.style.opacity = blogContainer.scrollLeft >= maxScroll - 5 ? '0.4' : '1';
-                blogNextBtn.style.pointerEvents = blogContainer.scrollLeft >= maxScroll - 5 ? 'none' : 'auto';
+                blogPrevBtn.style.opacity = Math.abs(blogContainer.scrollLeft) <= 5 ? '0.4' : '1';
+                blogPrevBtn.style.pointerEvents = Math.abs(blogContainer.scrollLeft) <= 5 ? 'none' : 'auto';
+                blogNextBtn.style.opacity = Math.abs(blogContainer.scrollLeft) >= maxScroll - 5 ? '0.4' : '1';
+                blogNextBtn.style.pointerEvents = Math.abs(blogContainer.scrollLeft) >= maxScroll - 5 ? 'none' : 'auto';
             };
 
             blogContainer.addEventListener('scroll', toggleBlogButtons);
@@ -3586,7 +3587,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const activeContainer = document.querySelector('.home-blog-slider-container.active-panel');
                 if (activeContainer) {
                     activeContainer.style.scrollBehavior = 'smooth';
-                    activeContainer.scrollLeft -= getShowcaseCardWidth(activeContainer);
+                    activeContainer.scrollLeft -= yonK * getShowcaseCardWidth(activeContainer);
                 }
             });
 
@@ -3594,7 +3595,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const activeContainer = document.querySelector('.home-blog-slider-container.active-panel');
                 if (activeContainer) {
                     activeContainer.style.scrollBehavior = 'smooth';
-                    activeContainer.scrollLeft += getShowcaseCardWidth(activeContainer);
+                    activeContainer.scrollLeft += yonK * getShowcaseCardWidth(activeContainer);
                 }
             });
 
@@ -3604,10 +3605,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (!activeContainer) return;
                 const maxScroll = activeContainer.scrollWidth - activeContainer.clientWidth;
                 
-                showcasePrevBtn.style.opacity = activeContainer.scrollLeft <= 5 ? '0.4' : '1';
-                showcasePrevBtn.style.pointerEvents = activeContainer.scrollLeft <= 5 ? 'none' : 'auto';
-                showcaseNextBtn.style.opacity = activeContainer.scrollLeft >= maxScroll - 5 ? '0.4' : '1';
-                showcaseNextBtn.style.pointerEvents = activeContainer.scrollLeft >= maxScroll - 5 ? 'none' : 'auto';
+                showcasePrevBtn.style.opacity = Math.abs(activeContainer.scrollLeft) <= 5 ? '0.4' : '1';
+                showcasePrevBtn.style.pointerEvents = Math.abs(activeContainer.scrollLeft) <= 5 ? 'none' : 'auto';
+                showcaseNextBtn.style.opacity = Math.abs(activeContainer.scrollLeft) >= maxScroll - 5 ? '0.4' : '1';
+                showcaseNextBtn.style.pointerEvents = Math.abs(activeContainer.scrollLeft) >= maxScroll - 5 ? 'none' : 'auto';
             };
 
             if (hwContainer) hwContainer.addEventListener('scroll', window.updateShowcaseButtonsState);

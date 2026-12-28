@@ -8828,3 +8828,49 @@ html { scroll-padding-top: 90px; }
 /* 25.12.2026: mobil menude bayragin yaninda dil adi */
 .lang-ad { display: none; }
 @media (max-width: 768px) { .nav-item .nav-link .lang-ad, .nav-item.active .nav-link .lang-ad { display: inline; margin-inline-start: 0.6rem; transform: none !important; } }
+
+/* 28.12.2026: mobil denetim, ucuncu tur */
+@media (max-width: 600px) {
+    /* 3 sutunlu karsilastirma tablosu ekrana sigar (Advanced sutunu ekran disinda kaliyordu) */
+    .comparison-table:not(:has(th:nth-child(4))) { min-width: 0 !important; width: 100% !important; table-layout: fixed; }
+    .comparison-table:not(:has(th:nth-child(4))) th { font-size: 0.68rem !important; letter-spacing: 0 !important; text-transform: none !important; }
+    .comparison-table:not(:has(th:nth-child(4))) th,
+    .comparison-table:not(:has(th:nth-child(4))) td { min-width: 0 !important; padding: 0.6rem 0.45rem !important; white-space: normal !important; hyphens: auto; overflow-wrap: break-word; }
+    .comparison-table:not(:has(th:nth-child(4))) th:first-child { width: 31%; }
+}
+@media (max-width: 768px) {
+    /* yazilim sayfasi: capraz serit bosluk birakiyordu -> duz dugme */
+    .product-detail-info { padding-top: 0; }
+    .product-detail-info .download-ribbon, [dir="rtl"] .product-detail-info .download-ribbon {
+        position: static; display: block; width: 100%; box-sizing: border-box; transform: none; margin: 0 0 1.5rem;
+        padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.85rem; letter-spacing: 0; text-transform: none; box-shadow: none;
+    }
+    /* indirme bolumu: e-posta adresi ortadan bolunuyordu, ".exe" etiketi kopuk duruyordu */
+    #software-portal a[href^="mailto"] { white-space: nowrap; }
+    #software-portal div:has(> p > a[href^="mailto"]) { padding: 1.25rem 0.9rem !important; }
+    #software-portal a[href*="/download"] { padding: 1.25rem !important; }
+    #software-portal a[href*="/download"] div[style*="flex-wrap"] { gap: 0.4rem 0.75rem !important; }
+    /* ilgili yazilar: yazilim sayfalarinda kart arasi 40 px'ti */
+    .iy-izgara { gap: .75rem !important; }
+    /* metin ile liste arasindaki cift bosluk */
+    .section .grid.grid-2:has(> div > ul:first-child) { gap: 1.25rem !important; }
+    .section .grid.grid-2 > div > ul:first-child { margin-top: 0 !important; }
+}
+/* Arapca: oklar okuma yonune bakar, "<20" isareti ters donmez */
+[dir="rtl"] svg:has(> line[x1="5"][y1="12"][x2="19"]), [dir="rtl"] svg:has(> line[x1="19"][y1="12"][x2="5"]) { transform: scaleX(-1); }
+[dir="rtl"] #showcase-slider-prev { left: auto !important; right: -24px !important; }
+[dir="rtl"] #showcase-slider-next { right: auto !important; left: -24px !important; }
+@media (max-width: 768px) {
+    [dir="rtl"] #showcase-slider-prev { right: calc(50% - 50px) !important; }
+    [dir="rtl"] #showcase-slider-next { left: calc(50% - 50px) !important; }
+}
+[dir="rtl"] .bento-metric-val { direction: ltr; }
+/* tablet: dar uc sutunlu kartlarda uzun Almanca kelime tasiyordu */
+.hardware-grid h3, .hardware-grid p { overflow-wrap: break-word; hyphens: auto; }
+/* resim galerileri Arapcada da soldan saga ilerler (ters eksende goruntu bos kaliyordu) */
+[dir="rtl"] #proline-gallery-track { direction: ltr; }
+/* slayt genisligi gorselin oranindan geliyordu (telefonda 571 px): ok sonraki fotografi ortalamiyordu */
+#proline-gallery-track > div { width: 100%; }
+[dir="rtl"] .ya-galeri-ok svg { transform: none !important; }
+.hardware-grid > * { min-width: 0; }
+@media (min-width: 993px) { [dir="rtl"] .nav-links { margin-right: 1.5rem; } }
