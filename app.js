@@ -15,28 +15,7 @@ try {
 (function() {
     document.addEventListener('DOMContentLoaded', function() {
 
-        // 1. Hide Portal & Calibration Models links from ALL nav dropdowns and footers
-        var linksToHide = [
-            'products-portal.html',
-            'products-calibration-models.html'
-        ];
-        document.querySelectorAll('a.dropdown-item, .footer-links a').forEach(function(link) {
-            var href = link.getAttribute('href');
-            if (href && linksToHide.some(function(h) { return href.indexOf(h) !== -1; })) {
-                link.style.display = 'none';
-            }
-        });
-
-        // 2. Hide Portal & Calibration columns on products.html split page
-        var portalCol = document.querySelector('.product-column-panel.portal');
-        var calibCol = document.querySelector('.product-column-panel.calibration');
-        if (portalCol) portalCol.style.display = 'none';
-        if (calibCol) calibCol.style.display = 'none';
-        // Revert grid to 2 columns if on products page
-        var splitContainer = document.querySelector('.products-split-container');
-        if (splitContainer && (portalCol || calibCol)) {
-            splitContainer.style.gridTemplateColumns = 'repeat(2, 1fr)';
-        }
+        // 1-2. Portal ve Kalibrasyon Modelleri 29.12.2026 kullanici karariyla acildi (menu, alt bilgi, products.html sutunlari).
 
         // 3. Hide "Download ... Brochure/Guide" buttons on industry pages
         document.querySelectorAll('a.btn').forEach(function(btn) {
@@ -842,6 +821,70 @@ var SEARCH_I18N = {
       "t": "caliX 与 ProChem：化学计量学与 PAT 软件",
       "s": "使用 caliX AutoML 化学计量学建立 NIR 定标，再通过 ProChem 在产线上运行：实时结果、报告和 PLC 连接。",
       "k": "calix 与 prochem 化学计量学与 pat 软件 使用 calix automl 化学计量学建立 nir 定标 再通过 prochem 在产线上运行 实时结果 报告和 plc 连接 软件系统 化学计量学 自动化 过程控制"
+    }
+  },
+  "products-portal.html": {
+    "tr": {
+      "t": "USTECH Portalı: Ölçüm, Metot ve Lisans Yönetimi",
+      "s": "NIR analizörlerinizin ölçümlerini, kalibrasyon metotlarını, lisanslarını ve kullanıcılarını USTECH Portalı ile tarayıcınızdan yönetin.",
+      "k": "ustech portalı ölçüm metot ve lisans yönetimi nir analizörlerinizin ölçümlerini kalibrasyon metotlarını lisanslarını ve kullanıcılarını ustech portalı ile tarayıcınızdan yönetin portal bulut platformu ölçüm olcum spektrum metot lisans kullanıcı api rapor"
+    },
+    "fr": {
+      "t": "Portail USTECH : mesures, méthodes et licences",
+      "s": "Gérez les mesures, méthodes d’étalonnage, licences et utilisateurs de vos analyseurs NIR dans votre navigateur avec le portail USTECH.",
+      "k": "portail ustech mesures méthodes et licences gérez les mesures méthodes d étalonnage licences et utilisateurs de vos analyseurs nir dans votre navigateur avec le portail ustech portail cloud mesures spectres méthodes licences utilisateurs api rapports"
+    },
+    "de": {
+      "t": "USTECH Portal: Messungen, Methoden und Lizenzen",
+      "s": "Verwalten Sie Messungen, Kalibriermethoden, Lizenzen und Benutzer Ihrer NIR-Analysatoren im Browser mit dem USTECH Portal.",
+      "k": "ustech portal messungen methoden und lizenzen verwalten sie messungen kalibriermethoden lizenzen und benutzer ihrer nir-analysatoren im browser mit dem ustech portal portal cloud messungen spektren methoden lizenzen benutzer api berichte"
+    },
+    "es": {
+      "t": "Portal USTECH: mediciones, métodos y licencias",
+      "s": "Gestione en el navegador las mediciones, los métodos de calibración, las licencias y los usuarios de sus analizadores NIR con el Portal USTECH.",
+      "k": "portal ustech mediciones métodos y licencias gestione en el navegador las mediciones los métodos de calibración las licencias y los usuarios de sus analizadores nir con el portal ustech portal nube mediciones espectros métodos licencias usuarios api informes"
+    },
+    "ar": {
+      "t": "بوابة USTECH: إدارة القياسات والطرق والتراخيص",
+      "s": "أدر قياسات أجهزة تحليل NIR وطرق المعايرة والتراخيص والمستخدمين من المتصفح عبر بوابة USTECH.",
+      "k": "بوابة ustech إدارة القياسات والطرق والتراخيص أدر قياسات أجهزة تحليل nir وطرق المعايرة والتراخيص والمستخدمين من المتصفح عبر بوابة ustech بوابة سحابة قياسات أطياف طرق تراخيص مستخدمون api تقارير portal"
+    },
+    "zh": {
+      "t": "USTECH 门户：测量、方法与许可证管理",
+      "s": "使用 USTECH 门户，在浏览器中管理 NIR 分析仪的测量记录、校准方法、许可证和用户。",
+      "k": "ustech 门户 测量 方法与许可证管理 使用 ustech 门户 在浏览器中管理 nir 分析仪的测量记录 校准方法 许可证和用户 门户 云端 测量 光谱 方法 许可证 用户 报告 api portal"
+    }
+  },
+  "products-calibration-models.html": {
+    "tr": {
+      "t": "Ürüne ve Parametreye Göre NIR Kalibrasyon Modelleri",
+      "s": "Tahıl, yem hammaddesi, küspe, karma yem, silaj, süt, maya ve melas için NIR kalibrasyon modelleri ve her modelin kapsadığı parametreler.",
+      "k": "ürüne ve parametreye göre nir kalibrasyon modelleri tahıl yem hammaddesi küspe karma yem silaj süt maya ve melas için nir kalibrasyon modelleri ve her modelin kapsadığı parametreler kalibrasyon modelleri nir tahıl tahil yem küspe kuspe silaj süt sut maya melas mısır misir buğday bugday arpa soya protein nem yağ"
+    },
+    "fr": {
+      "t": "Modèles d'étalonnage NIR par produit et par paramètre",
+      "s": "Modèles d'étalonnage NIR pour céréales, matières premières, tourteaux, aliments composés, ensilage, lait, levure et mélasse, avec les paramètres couverts.",
+      "k": "modèles d étalonnage nir par produit et par paramètre modèles d étalonnage nir pour céréales matières premières tourteaux aliments composés ensilage lait levure et mélasse avec les paramètres couverts modèles d étalonnage nir céréales aliments tourteaux ensilage lait levure mélasse maïs blé orge soja protéines humidité"
+    },
+    "de": {
+      "t": "NIR-Kalibriermodelle nach Produkt und Parameter",
+      "s": "NIR-Kalibriermodelle für Getreide, Futterrohstoffe, Extraktionsschrote, Mischfutter, Silage, Milch, Hefe und Melasse mit den jeweils erfassten Parametern.",
+      "k": "nir-kalibriermodelle nach produkt und parameter nir-kalibriermodelle für getreide futterrohstoffe extraktionsschrote mischfutter silage milch hefe und melasse mit den jeweils erfassten parametern kalibriermodelle kalibrierung nir getreide futter schrot silage milch hefe melasse mais weizen gerste soja protein feuchte"
+    },
+    "es": {
+      "t": "Modelos de calibración NIR por producto y parámetro",
+      "s": "Modelos de calibración NIR para cereales, materias primas, harinas oleaginosas, piensos, ensilado, leche, levadura y melaza, con los parámetros que cubren.",
+      "k": "modelos de calibración nir por producto y parámetro modelos de calibración nir para cereales materias primas harinas oleaginosas piensos ensilado leche levadura y melaza con los parámetros que cubren modelos de calibración nir cereales piensos harinas ensilado leche levadura melaza maíz trigo cebada soja proteína humedad"
+    },
+    "ar": {
+      "t": "نماذج معايرة NIR حسب المنتج والمعلمة",
+      "s": "نماذج معايرة NIR للحبوب وخامات الأعلاف وكسب البذور الزيتية والأعلاف المركبة والسيلاج والحليب والخميرة والمولاس، مع المعلمات التي يغطيها كل نموذج.",
+      "k": "نماذج معايرة nir حسب المنتج والمعلمة نماذج معايرة nir للحبوب وخامات الأعلاف وكسب البذور الزيتية والأعلاف المركبة والسيلاج والحليب والخميرة والمولاس، مع المعلمات التي يغطيها كل نموذج نماذج معايرة nir حبوب أعلاف كسب سيلاج حليب خميرة مولاس ذرة قمح شعير صويا بروتين رطوبة"
+    },
+    "zh": {
+      "t": "按产品和参数分类的 NIR 定标模型",
+      "s": "适用于谷物、饲料原料、油籽粕、配合饲料、青贮、牛奶、酵母和糖蜜的 NIR 定标模型，并列出每个模型涵盖的参数。",
+      "k": "按产品和参数分类的 nir 定标模型 适用于谷物 饲料原料 油籽粕 配合饲料 青贮 牛奶 酵母和糖蜜的 nir 定标模型 并列出每个模型涵盖的参数 定标模型 校准 nir 谷物 饲料 粕 青贮 牛奶 酵母 糖蜜 玉米 小麦 大麦 大豆 蛋白质 水分"
     }
   },
   "product-calix.html": {
@@ -2212,6 +2255,20 @@ document.addEventListener('DOMContentLoaded', () => {
             category: "Products",
             keywords: "software prochem viewer calix chemometrics solo eigen vector model converter",
             snippet: "Build NIR calibrations with caliX AutoML chemometrics, then run them on the line with ProChem: live results, reports and PLC links."
+            },
+            {
+            title: "USTECH Portal",
+            url: "products-portal.html",
+            category: "Products",
+            keywords: "portal cloud platform measurements spectra methods licenses users api reports",
+            snippet: "Manage NIR analyzer measurements, calibration methods, licenses and users in your browser with the USTECH Portal."
+            },
+            {
+            title: "NIR Calibration Models",
+            url: "products-calibration-models.html",
+            category: "Products",
+            keywords: "calibration models nir grain feed meal silage milk yeast molasses corn wheat barley soybean protein moisture fat",
+            snippet: "NIR calibration models for grains, feed materials, oilseed meals, compound feed, silage, milk, yeast and molasses, with the parameters each one covers."
             },
             {
             title: "caliX Spectral Intelligence System",

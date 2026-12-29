@@ -2295,12 +2295,12 @@ input:checked + .slider:before {
 }
 
 /* ==========================================================================
-   Products Split Page Layout (3 sutun; Portal 03.11.2026'da cikti)
+   Products Split Page Layout (4 sutun; Portal ve Kalibrasyon 29.12.2026'da acildi)
    ========================================================================== */
 
 .products-split-container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     min-height: calc(100vh - 124px);
     width: 100%;
     overflow: hidden;
@@ -8871,3 +8871,13 @@ html { scroll-padding-top: 90px; }
 @media (min-width: 993px) { [dir="rtl"] .nav-links { margin-right: 1.5rem; } }
 .form-tuzak { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .partner-extra[hidden] { display: none; }
+
+/* 29.12.2026: Urunler sayfasi 4 sutun (Cihazlar, Yazilim, Portal, Kalibrasyon). Dar ekranda 2x2, telefonda alt alta. */
+@media (min-width: 769px) {
+    .product-column-panel { padding: 4.5rem 2.25rem; }
+    .product-column-panel .product-column-title { font-size: clamp(1.7rem, 2.1vw, 2.75rem) !important; line-height: 1.15; }
+}
+@media (min-width: 769px) and (max-width: 1200px) {
+    .products-split-container { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .product-column-panel { min-height: 380px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+}
