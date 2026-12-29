@@ -5,8 +5,8 @@
    - Durust kimlik: otomatik asistan; sahte temsilci / "yaziyor..." yok.
    - Yanitlar yalniz sitenin kendi icerigi: SSS (faq.html JSON-LD, ziyaretci
      dilinde), arama dizini (SEARCH_I18N / searchDb), urun aciklamalari.
-   - Gizli urunler (SamplePrep, ProLine17ES, Portal, Kalibrasyon
-     Modelleri) hicbir kosulda onerilmez: IZINLI_SAYFALAR beyaz listesi.
+   - Gizli urunler (SamplePrep, ProLine17ES) hicbir kosulda onerilmez:
+     IZINLI_SAYFALAR beyaz listesi. Portal ve Kalibrasyon Modelleri 29.12.2026'da acildi.
    - Yerel deneme kipinde (localhost) e-posta GONDERILMEZ; gercek gonderim
      icin adrese ?asistan_gercek=1 eklenir.
    - Yukleyici app.js icinde (bolum 18); canliya alirken oradaki localhost
@@ -48,7 +48,10 @@
             pf_inline: 'Continuous measurement on the production line (inline)',
             pf_lab: 'Lab analysis of grain, feed or forage',
             pf_field: 'Handheld on-site measurement in the field', pf_mill: 'Grind samples before analysis', pf_starch: 'Measure damaged starch in flour',
-            pf_model: 'Build calibration models (software)', pf_plc: 'Connect analyzer results to PLC/SCADA',
+            pf_model: 'Build calibration models (software)', pf_ready: 'See calibration models by product', pf_portal: 'Manage measurements and licenses online (Portal)',
+            pg_kalib: 'Our calibration models are listed by product, with the parameters each one covers. If your product is not on the list, we can develop a model with your samples:',
+            pg_portal: 'The USTECH Portal keeps your measurement records, calibration methods, devices, licenses and users under one account:', pg_giris: 'Sign In to the Portal',
+            pf_plc: 'Connect analyzer results to PLC/SCADA',
             pf_unsure: "I'm not sure, show me by industry",
             pf_res: 'These products may fit your needs:',
             pf_inline_note: 'We have three inline analyzers. Which one fits depends on your product and line, so tell us about your application and our experts will recommend one.',
@@ -97,7 +100,10 @@
             pf_inline: 'Üretim hattında sürekli (hat içi) ölçüm',
             pf_lab: 'Laboratuvarda tahıl, yem veya kaba yem analizi',
             pf_field: 'Sahada, numunenin başında el tipi ölçüm', pf_mill: 'Analiz öncesi numune öğütme', pf_starch: 'Undaki hasarlı nişastayı ölçme',
-            pf_model: 'Kalibrasyon modeli geliştirme (yazılım)', pf_plc: 'Analizör sonuçlarını PLC/SCADA\'ya bağlama',
+            pf_model: 'Kalibrasyon modeli geliştirme (yazılım)', pf_ready: 'Ürüne göre kalibrasyon modelleri', pf_portal: 'Ölçümleri ve lisansları tarayıcıdan yönetme (Portal)',
+            pg_kalib: 'Kalibrasyon modellerimiz, kapsadıkları parametrelerle birlikte ürüne göre listelenir. Ürününüz listede yoksa numunelerinizle bir model geliştirebiliriz:',
+            pg_portal: 'USTECH Portalı ölçüm kayıtlarınızı, kalibrasyon metotlarınızı, cihazlarınızı, lisanslarınızı ve kullanıcılarınızı tek hesapta toplar:', pg_giris: 'Portala Giriş Yapın',
+            pf_plc: 'Analizör sonuçlarını PLC/SCADA\'ya bağlama',
             pf_unsure: 'Emin değilim, sektörüme göre bakalım',
             pf_res: 'Şu ürünler ihtiyacınıza uygun olabilir:',
             pf_inline_note: 'Üç hat içi analizörümüz var. Hangisinin uygun olduğu ürününüze ve hattınıza bağlı; uygulamanızı yazarsanız uzmanlarımız öneride bulunur.',
@@ -146,7 +152,10 @@
             pf_inline: 'Mesure continue sur la ligne de production (en ligne)',
             pf_lab: 'Analyse en laboratoire de céréales, d’aliments pour animaux ou de fourrages',
             pf_field: 'Mesure portable sur site, sur le terrain', pf_mill: 'Broyer les échantillons avant analyse', pf_starch: 'Mesurer l’amidon endommagé dans la farine',
-            pf_model: 'Développer des modèles d’étalonnage (logiciel)', pf_plc: 'Relier les résultats de l’analyseur à un API/SCADA',
+            pf_model: 'Développer des modèles d’étalonnage (logiciel)', pf_ready: 'Voir les modèles d’étalonnage par produit', pf_portal: 'Gérer les mesures et les licences en ligne (Portail)',
+            pg_kalib: 'Nos modèles d’étalonnage sont classés par produit, avec les paramètres couverts par chacun. Si votre produit ne figure pas dans la liste, nous pouvons développer un modèle avec vos échantillons :',
+            pg_portal: 'Le portail USTECH réunit vos mesures, méthodes d’étalonnage, appareils, licences et utilisateurs dans un seul compte :', pg_giris: 'Se connecter au portail',
+            pf_plc: 'Relier les résultats de l’analyseur à un API/SCADA',
             pf_unsure: 'Je ne sais pas, voyons par secteur',
             pf_res: 'Ces produits peuvent répondre à vos besoins :',
             pf_inline_note: 'Nous proposons trois analyseurs en ligne. Le choix dépend de votre produit et de votre ligne ; décrivez votre application et nos experts vous conseilleront.',
@@ -195,7 +204,10 @@
             pf_inline: 'Kontinuierliche Messung in der Produktionslinie (inline)',
             pf_lab: 'Laboranalyse von Getreide, Futtermitteln oder Grundfutter',
             pf_field: 'Mobile Vor-Ort-Messung mit dem Handgerät', pf_mill: 'Proben vor der Analyse mahlen', pf_starch: 'Beschädigte Stärke im Mehl messen',
-            pf_model: 'Kalibriermodelle entwickeln (Software)', pf_plc: 'Analysatorergebnisse an SPS/SCADA anbinden',
+            pf_model: 'Kalibriermodelle entwickeln (Software)', pf_ready: 'Kalibriermodelle nach Produkt ansehen', pf_portal: 'Messungen und Lizenzen online verwalten (Portal)',
+            pg_kalib: 'Unsere Kalibriermodelle sind nach Produkt aufgeführt, jeweils mit den erfassten Parametern. Steht Ihr Produkt nicht auf der Liste, können wir mit Ihren Proben ein Modell entwickeln:',
+            pg_portal: 'Das USTECH Portal führt Ihre Messungen, Kalibriermethoden, Geräte, Lizenzen und Benutzer in einem Konto zusammen:', pg_giris: 'Im Portal anmelden',
+            pf_plc: 'Analysatorergebnisse an SPS/SCADA anbinden',
             pf_unsure: 'Nicht sicher – nach Branche suchen',
             pf_res: 'Diese Produkte könnten zu Ihrem Bedarf passen:',
             pf_inline_note: 'Wir bieten drei Inline-Analysatoren an. Welcher passt, hängt von Ihrem Produkt und Ihrer Linie ab; beschreiben Sie Ihre Anwendung, und unsere Experten geben eine Empfehlung.',
@@ -244,7 +256,10 @@
             pf_inline: 'Medición continua en la línea de producción (en línea)',
             pf_lab: 'Análisis de laboratorio de cereales, piensos o forrajes',
             pf_field: 'Medición portátil in situ, en campo', pf_mill: 'Moler muestras antes del análisis', pf_starch: 'Medir el almidón dañado en la harina',
-            pf_model: 'Desarrollar modelos de calibración (software)', pf_plc: 'Conectar los resultados del analizador a PLC/SCADA',
+            pf_model: 'Desarrollar modelos de calibración (software)', pf_ready: 'Ver modelos de calibración por producto', pf_portal: 'Gestionar mediciones y licencias en línea (Portal)',
+            pg_kalib: 'Nuestros modelos de calibración se muestran por producto, con los parámetros que cubre cada uno. Si su producto no está en la lista, podemos desarrollar un modelo con sus muestras:',
+            pg_portal: 'El Portal USTECH reúne sus mediciones, métodos de calibración, equipos, licencias y usuarios en una sola cuenta:', pg_giris: 'Iniciar sesión en el portal',
+            pf_plc: 'Conectar los resultados del analizador a PLC/SCADA',
             pf_unsure: 'No estoy seguro, veamos por sector',
             pf_res: 'Estos productos pueden ajustarse a sus necesidades:',
             pf_inline_note: 'Tenemos tres analizadores en línea. Cuál es el adecuado depende de su producto y su línea; describa su aplicación y nuestros expertos le harán una recomendación.',
@@ -293,7 +308,10 @@
             pf_inline: 'قياس مستمر على خط الإنتاج (مضمّن)',
             pf_lab: 'تحليل الحبوب أو الأعلاف أو العلف الخشن في المختبر',
             pf_field: 'قياس ميداني بجهاز محمول باليد', pf_mill: 'طحن العينات قبل التحليل', pf_starch: 'قياس النشا التالف في الدقيق',
-            pf_model: 'بناء نماذج المعايرة (برنامج)', pf_plc: 'ربط نتائج المحلل بـ PLC/SCADA',
+            pf_model: 'بناء نماذج المعايرة (برنامج)', pf_ready: 'عرض نماذج المعايرة حسب المنتج', pf_portal: 'إدارة القياسات والتراخيص عبر المتصفح (البوابة)',
+            pg_kalib: 'نماذج المعايرة لدينا مدرجة حسب المنتج مع المعلمات التي يغطيها كل نموذج. إذا لم يكن منتجك في القائمة، يمكننا تطوير نموذج باستخدام عيناتك:',
+            pg_portal: 'تجمع بوابة USTECH سجلات القياس وطرق المعايرة والأجهزة والتراخيص والمستخدمين في حساب واحد:', pg_giris: 'تسجيل الدخول إلى البوابة',
+            pf_plc: 'ربط نتائج المحلل بـ PLC/SCADA',
             pf_unsure: 'لست متأكداً، لنبحث حسب القطاع',
             pf_res: 'قد تناسب هذه المنتجات احتياجاتك:',
             pf_inline_note: 'لدينا ثلاثة محللات مضمّنة. يعتمد اختيار المناسب منها على منتجك وخط إنتاجك؛ صف لنا تطبيقك وسيقدم خبراؤنا توصيتهم.',
@@ -342,7 +360,10 @@
             pf_inline: '在生产线上连续测量（在线）',
             pf_lab: '在实验室分析谷物、饲料或粗饲料',
             pf_field: '在现场使用手持式设备测量', pf_mill: '分析前研磨样品', pf_starch: '测量面粉中的破损淀粉',
-            pf_model: '建立校准模型（软件）', pf_plc: '将分析仪结果接入 PLC/SCADA',
+            pf_model: '建立校准模型（软件）', pf_ready: '按产品查看定标模型', pf_portal: '在线管理测量和许可证（门户）',
+            pg_kalib: '我们的定标模型按产品列出，并注明每个模型涵盖的参数。如果您的产品不在列表中，我们可以用您的样品开发模型：',
+            pg_portal: 'USTECH 门户将您的测量记录、校准方法、设备、许可证和用户集中在一个账户中：', pg_giris: '登录门户',
+            pf_plc: '将分析仪结果接入 PLC/SCADA',
             pf_unsure: '不确定，按行业查看',
             pf_res: '以下产品可能符合您的需求：',
             pf_inline_note: '我们有三款在线分析仪。哪一款合适取决于您的产品和产线；请描述您的应用，我们的专家会为您推荐。',
@@ -413,9 +434,14 @@
         prochem: { ad: 'ProChem', sayfa: 'product-prochem.html', form: 'ProChem',
             en: 'Shows USTECH analyzer results in real time, exports reports and passes results to your plant PLC over an Ethernet-based interface.' }
     };
+    // 29.12.2026: cihaz olmayan iki sayfa; karsilastirma, brosur ve urun listelerine girmez
+    var TANITIM = {
+        portal: { sayfa: 'products-portal.html', x: 'pg_portal' },
+        kalib: { sayfa: 'products-calibration-models.html', x: 'pg_kalib', form: 'NIR Calibration Models' }
+    };
     var URUN_SIRASI = ['p17ec', 'p17ecs', 'p2550', 'master', 'trueline', 'tornado', 'starch', 'calix', 'prochem'];
     var SEKTORLER = { sec_food: 'industry-food-feed.html', sec_dairy: 'industry-dairy.html', sec_chem: 'industry-chemical-pharma.html' };
-    var IZINLI_SAYFALAR = /^(index|about|contact|faq|industries|industry-food-feed|industry-dairy|industry-chemical-pharma|products|products-devices|products-software|product-proline-17ec|product-proline-17ecs|product-proline-2550|product-masterline|product-trueline-17ec|product-tornado|product-starchqc|product-calix|product-prochem|knowledge|knowledge-technology|knowledge-blogs|blog-[a-z0-9-]+)\.html$/;
+    var IZINLI_SAYFALAR = /^(index|about|contact|faq|industries|industry-food-feed|industry-dairy|industry-chemical-pharma|products|products-devices|products-software|products-portal|products-calibration-models|product-proline-17ec|product-proline-17ecs|product-proline-2550|product-masterline|product-trueline-17ec|product-tornado|product-starchqc|product-calix|product-prochem|knowledge|knowledge-technology|knowledge-blogs|blog-[a-z0-9-]+)\.html$/;
 
     /* 25.12.2026: karsilastirma tablosu. Degerler urun sayfalarindan ve brosurlerden (catalogs/*.pdf); orada olmayan '' birakilir, tahmin yazilmaz.
        Urun sayfasinda bir deger degisirse burada da degistirin. */
@@ -435,6 +461,7 @@
         URUN_SIRASI.forEach(function (k) { if (URUNLER[k].sayfa === SAYFA) b.urun = k; });
         Object.keys(SEKTORLER).forEach(function (k) { if (SEKTORLER[k] === SAYFA) b.sektor = k; });
         if (/^blog-/.test(SAYFA)) b.blog = true;
+        if (TANITIM.kalib.sayfa === SAYFA) b.kalib = true;
         return b;
     })();
 
@@ -758,7 +785,7 @@
         secenekler(ozel.concat([
             { t: t('m_product'), f: urunBulucu }
         ], OZELLIK[BAGLAM.urun] ? [] : [{ t: t('m_compare'), f: function () { karsilastir([]); } }], BAGLAM.urun ? [] : [
-            { t: t('m_quote'), f: function () { teklifAkisi(); } }], [
+            { t: t('m_quote'), f: function () { teklifAkisi(BAGLAM.kalib ? 'kalib' : undefined, undefined, undefined, true); } }], [
             { t: t('m_support'), f: destekAkisi },
             { t: t('m_software'), f: yazilim },
             { t: t('m_faq'), f: sss },
@@ -799,6 +826,14 @@
             { n: 'iletisim', k: [{ t: t('contact'), u: sayfaUrl('contact.html') }] });
         secenekler([uzmanSecenegi(), menuSecenegi()]);
     }
+    /* 29.12.2026: Portal ve Kalibrasyon Modelleri sayfalarini tanitir */
+    function tanit(k, bas) {
+        var s = TANITIM[k], b = sayfaBilgi(s.sayfa), kart = [{ t: b.t, u: sayfaUrl(s.sayfa), d: b.s }];
+        akis = null; kaydet();
+        if (k === 'portal') kart.push({ t: t('pg_giris'), u: 'https://portal.ustechinnovations.com', d: 'portal.ustechinnovations.com', y: 1 });
+        bot(t(s.x), { k: kart });
+        secenekler((k === 'kalib' ? [{ t: t('m_quote'), f: function () { teklifAkisi('kalib', bas, undefined, true); } }] : []).concat([uzmanSecenegi(), menuSecenegi()]));
+    }
     function urunBulucu() {
         akisBaslat('bulucu');
         bot(t('pf_q'));
@@ -809,6 +844,8 @@
             { t: t('pf_mill'), f: function () { sonuc(['tornado'], '', 'tornado'); } },
             { t: t('pf_starch'), f: function () { sonuc(['starch'], '', 'starch'); } },
             { t: t('pf_model'), f: function () { sonuc(['calix'], '', 'calix'); } },
+            { t: t('pf_ready'), f: function () { tanit('kalib'); } },
+            { t: t('pf_portal'), f: function () { tanit('portal'); } },
             { t: t('pf_plc'), f: function () { sonuc(['prochem'], '', 'prochem'); } },
             { t: t('pf_unsure'), f: sektor },
             menuSecenegi()
@@ -865,7 +902,7 @@
             secenekler([menuSecenegi()]);
             girdi.focus();
         }
-        if (onSecili) { if (!sessiz) kullanici(URUNLER[onSecili].ad); uygulama(URUNLER[onSecili].form); }
+        if (onSecili) { var u = URUNLER[onSecili] || TANITIM[onSecili]; if (!sessiz && u.ad) kullanici(u.ad); uygulama(u.form); }
         else urunSecimi(t('q_prod'), uygulama);
     }
     function formdanUrun(ad) { return URUN_SIRASI.filter(function (k) { return URUNLER[k].form === ad; })[0]; }
@@ -1062,7 +1099,11 @@
     var NIYET_ACILMIYOR = /(turn(s|ing)? on|power(s|ing)? on|start(s|ing)? up|(does|do|did|is|are|was|has)(n.?t| not) (work|start|turn|respond|power|boot)|won.?t (start|turn|boot|work)|no power|not respond|acilmiyor|calismiyor|ne fonctionne pas|ne demarre pas|funktioniert nicht|startet nicht|geht nicht an|schaltet.{0,12}nicht|ne s.allume pas|(won.?t|can.?t|cannot|not) connect|baglan(mi|ami)yor|ne se connecte pas|verbindet sich nicht|keine verbindung|no se conecta|لا يتصل|连不上|连接不上|无法连接|no funciona|no (se )?(enciende|prende|arranca)|لا يعمل|لا تعمل|لا يشتغل|لا تشتغل|不工作|无法开机|打不开)/;
     /* 25.12.2026: gunluk dildeki sorular -> SSS maddesi. f = faq.html'deki sira (0'dan; 7 dilde ayni). YENI SSS HEP SONA EKLENIR;
        araya eklenirse buradaki numaralar da degisir. Dogrulama: node _kontrol/asistan_test/test.js. Desenler normal() cikisina gore (aksansiz, kucuk harf). */
-    var KALIB = 'calibrat|kalibr|etalonn|معاير|校准|标定';
+    var KALIB = 'calibrat|calibrac|kalibr|etalonn|معاير|校准|标定|定标';
+    // 29.12.2026: "hazir kalibrasyon modeli var mi" -> model listesi; model KURMA sorulari (caliX) aramada kalir
+    var NIYET_PORTAL = /portal|portail|بواب|门户/;
+    var NIYET_KALIB = [new RegExp(KALIB), /model|modell|librar|kutuphane|bibliot|list|hazir|ready|pre-?built|available|var mi|vorhanden|disponib|\bhay\b|\bhave\b|نموذج|نماذج|قايم|متوفر|متاح|جاهز|模型|现成|列表|有没有/];
+    var MODEL_KUR = /\b(build|creat|develop|train|make|olustur|gelistir|kur(mak|ma|ar|ul|up)|erstell|entwick|bauen|cree|construi|desarroll|crear)|software|yazilim|logiciel|programa|calix|انشا|بناء|تطوير|برنامج|建立|开发|创建|软件/;
     var KONULAR = [
         [10, /warrant|guarante|garanti|garantia|gewahrleist|\bcovered\b|coverage period|ضمان|مضمون|保修|质保|包修/],
         [28, /atex|explos|ex-?proof|patlayici|patlama|antideflagr|\bex[- ]?(bereich|zone|area|ortam|schutz)|hazardous area|انفجار|防爆|爆炸/],
@@ -1160,7 +1201,7 @@
         // Fiyat sitede yazmiyor: aramada zayif eslesmeler ("kac" -> "kacinir") yerine dogrudan teklif yolu
         if (NIYET_TEKLIF.test(n) || (urunler.length && /ne kadar[\s?]*$/.test(n))) {
             bot(t('price'), { n: 'teklif' });
-            secenekler([{ t: t('m_quote'), f: function () { teklifAkisi(urunler[0], bas); } }, menuSecenegi()]); return;
+            secenekler([{ t: t('m_quote'), f: function () { teklifAkisi(urunler[0] || (NIYET_KALIB[0].test(n) ? 'kalib' : undefined), bas); } }, menuSecenegi()]); return;
         }
         if (CANLI.test(n)) { insan(); return; }
         if (NIYET_MOBIL.test(n)) { mobilBilgi(); return; }
@@ -1173,6 +1214,8 @@
         if (!konu.length) {
             if (NIYET_INSAN.test(n)) { insan(); return; }
             if (NIYET_ILETISIM.test(n)) { akis = null; iletisim(); return; }
+            if (!urunler.length && NIYET_PORTAL.test(n)) { tanit('portal', bas); return; }
+            if (!urunler.length && NIYET_KALIB[0].test(n) && NIYET_KALIB[1].test(n) && !MODEL_KUR.test(n) && !NIYET_KARSILASTIR.test(n)) { tanit('kalib', bas); return; }
             if (NIYET_KARSILASTIR.test(n) && (urunler.length || CIHAZ.test(n))) { akis = null; karsilastir(urunler.filter(function (k) { return OZELLIK[k]; })); return; }
             var cozum = /solution|cozum|losung|solucion|industr|sektor|sector|secteur|branche|fabrik|factory|plant\b|usine|حل|قطاع|مصنع|مصانع|行业|方案|工厂/.test(n);
             if (cozum && !urunler.length) for (var s = 0; s < SEKTOR_TARIF.length; s++) if (SEKTOR_TARIF[s][1].test(n)) { sektorOner(SEKTOR_TARIF[s][0]); return; }
@@ -1207,7 +1250,7 @@
             }
             var gorulen = {};
             sayfalar = sayfalar.filter(function (r) { return r.p >= 2; }).sort(function (a, b) { return b.p - a.p; })
-                .filter(function (r) { if (gorulen[r.url]) return false; gorulen[r.url] = 1; return true; }).slice(0, kesin.length ? 1 : 3);
+                .filter(function (r) { if (kesin.length && r.url === TANITIM.kalib.sayfa && !NIYET_KALIB[0].test(n)) return false; if (gorulen[r.url]) return false; gorulen[r.url] = 1; return true; }).slice(0, kesin.length ? 1 : 3);
             var yazilar = bloglar.map(function (b) { return { b: b, p: puan(p, [{ m: normal(b.t), w: 3 }, { m: normal(b.s), w: 0.9 }]) }; })
                 .filter(function (r) { return r.p >= 2.3; }).sort(function (a, b) { return b.p - a.p; }).slice(0, 2);
 
