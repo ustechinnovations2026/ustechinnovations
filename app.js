@@ -425,6 +425,7 @@ var TRANSLATED_PAGES = {};
  'blog-petfood-extrusion-moisture.html',
  'blog-pharma-granulation-moisture.html',
  'blog-pharma-raw-material-id.html',
+ 'blog-tablet-content-uniformity-nir.html',
  'blog-plastic-recycling-polymer-id.html',
  'blog-plc-scada-integration.html',
  'blog-pls-calibration-explained.html',
@@ -2611,6 +2612,13 @@ document.addEventListener('DOMContentLoaded', () => {
             snippet: "How near-infrared spectroscopy identifies PE, PP, PET, PS and PVC for plastic recycling, why black plastics defeat it, and how classifiers are built."
             },
             {
+            title: "NIR for Tablet Content Uniformity: Guidance, Methods and Limits",
+            url: "blog-tablet-content-uniformity-nir.html",
+            category: "Knowledge",
+            keywords: "nir for tablet content uniformity guidance methods and limits how tablet content uniformity is tested under the harmonised pharmacopoeial chapter and how nir transmission and reflectance methods fit and their limits",
+            snippet: "How tablet content uniformity is tested under the harmonised pharmacopoeial chapter and how NIR transmission and reflectance methods fit, and their limits."
+            },
+            {
             title: "Incoming Raw Material Identification in Pharmaceutical Warehouses",
             url: "blog-pharma-raw-material-id.html",
             category: "Knowledge",
@@ -3765,6 +3773,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Master blog database
         const BLOG_POSTS = [
+            {
+            url: "blog-tablet-content-uniformity-nir.html",
+            title: "NIR for Tablet Content Uniformity: Guidance, Methods and Limits",
+            image: "images/blog-tablet-content-uniformity-nir.webp",
+            industry: "chemical-pharma",
+            type: "ARTICLE",
+            snippet: "What the harmonised uniformity-of-dosage-units test requires, how NIR guidance frames tablet content methods, and what published studies show about transmission, reflectance, coating and low doses."
+            },
             {
             url: "blog-oilseed-oil-content.html",
             title: "NIR for Oil and Moisture Content in Oilseeds at Receiving",
