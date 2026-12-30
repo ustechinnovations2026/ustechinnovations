@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="NIR-Kalibriermodelle für Getreide, Futterrohstoffe, Extraktionsschrote, Mischfutter, Silage, Milch, Hefe und Melasse mit den jeweils erfassten Parametern.">
 <title>NIR-Kalibriermodelle nach Produkt und Parameter | USTECH</title>
-<link rel="stylesheet" href="../index.css?v=1.3.5">
+<link rel="stylesheet" href="../index.css?v=1.3.6">
 <!-- Organization + WebSite Schema -->
 <script type="application/ld+json">
 {
@@ -83,7 +83,8 @@
 <style id="km-stil">
 .km-ara{max-width:520px;margin:2rem auto 0}
 .km-ara .form-input{width:100%}
-.km-grup{margin-top:3rem}
+.km-gruplar{display:none}
+.km-grup{margin-top:3rem;scroll-margin-top:12px}
 .km-grup h3{font-size:1.4rem;margin:0 0 .5rem;padding-bottom:.75rem;border-bottom:2px solid var(--border-color)}
 .km-liste{display:grid;grid-template-columns:1fr 1fr;column-gap:3rem;align-items:start}
 .km-satir{border-bottom:1px solid var(--border-color)}
@@ -104,7 +105,7 @@
 .km-kunye{margin:0;padding:.5rem 1rem;font-size:.625rem!important;line-height:1.5!important;text-align:center;background:var(--accent-black);color:rgba(255,255,255,.6)!important}
 .km-kunye a{color:inherit;text-decoration:underline}
 .km-grup[hidden],.km-satir[hidden],.km-yok[hidden]{display:none}
-@media (max-width:900px){.km-liste{grid-template-columns:1fr}}
+@media (max-width:900px){.km-liste{grid-template-columns:1fr}.km-gruplar{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:1.25rem}.km-gruplar button{min-height:44px;padding:.5rem .95rem;border:1px solid #b9bec9;border-radius:999px;background:#fff;color:var(--text-primary);font:600 .875rem/1.25 inherit;font-family:inherit;cursor:pointer}.km-gruplar button:active,.km-gruplar button:focus-visible{border-color:var(--accent-gold-text);color:var(--accent-gold-text)}.km-gruplar button[hidden]{display:none}.km-kunye{font-size:.75rem!important}}
 @media (max-width:480px){.km-satir summary{grid-template-columns:92px minmax(0,1fr) 1rem;gap:.2rem .9rem}.km-gorsel{width:92px;height:92px}.km-satir[open] summary{grid-template-columns:120px minmax(0,1fr) 1rem}.km-satir[open] .km-gorsel{width:120px;height:120px}}
 </style>
     <link rel="canonical" href="https://www.ustechinnovations.com/de/products-calibration-models.html" />
@@ -593,6 +594,13 @@
 (function(){
 var kutu=document.getElementById('km-kutu'),yok=document.getElementById('km-yok');
 if(!kutu)return;
+var gruplar=document.createElement('div');gruplar.className='km-gruplar';
+document.querySelectorAll('.km-grup').forEach(function(g){
+var d=document.createElement('button');d.type='button';d.textContent=g.querySelector('h3').textContent;
+d.addEventListener('click',function(){var az=window.matchMedia('(prefers-reduced-motion: reduce)').matches;g.scrollIntoView({behavior:az?'auto':'smooth',block:'start'});});
+g.kmDugme=d;gruplar.appendChild(d);
+});
+kutu.parentNode.after(gruplar);
 var dil=document.documentElement.lang||'en';
 function sade(m){return m.toLocaleLowerCase(dil).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\u0131/g,'i').trim();}
 kutu.addEventListener('input',function(){
@@ -603,7 +611,7 @@ g.querySelectorAll('.km-satir').forEach(function(r){
 var metin=sade(r.querySelector('summary').textContent),uyar=kelimeler.every(function(k){return metin.indexOf(k)!==-1;});
 r.hidden=!uyar;if(uyar)n++;
 });
-g.hidden=n===0;toplam+=n;
+g.hidden=n===0;g.kmDugme.hidden=n===0;toplam+=n;
 });
 yok.hidden=toplam!==0;
 });
@@ -712,6 +720,6 @@ yok.hidden=toplam!==0;
             <p>Entwickelt für wissenschaftliche und industrielle Präzision.</p>
         </div>
     </footer>
-<script src="../app.js?v=1.0.46"></script>
+<script src="../app.js?v=1.0.47"></script>
 </body>
 </html>

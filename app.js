@@ -2124,6 +2124,15 @@ document.addEventListener('DOMContentLoaded', () => {
         acceptAllBtn.addEventListener('click', () => cerezBitir(true, ui('cookie_all')));
         document.getElementById('reject-all-cookies-btn').addEventListener('click', () => cerezBitir(false, ui('cookie_rejected')));
 
+        // 29.12.2026: telefonda asagi kaydirirken yuvarlak dugmeler cekilir, yukari kaydirinca ya da sayfa basinda gelir (index.css .asagi-iniyor)
+        let sonY = window.scrollY;
+        window.addEventListener('scroll', () => {
+            const y = Math.max(0, window.scrollY);
+            if (Math.abs(y - sonY) < 8) return;
+            document.body.classList.toggle('asagi-iniyor', y > sonY && y > 200);
+            sonY = y;
+        }, { passive: true });
+
         if (backToTopBtn) {
             window.addEventListener('scroll', () => {
                 if (window.scrollY > 300) {
