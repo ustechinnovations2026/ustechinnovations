@@ -1361,7 +1361,7 @@ document.addEventListener('click', function (e) {
     var kok = (s && s.src) ? s.src.replace(/[^\/]*(\?.*)?$/, '') : '/';
     var css = document.createElement('link');
     css.rel = 'stylesheet';
-    var surum = '1.0.7'; // ASISTAN_SURUM
+    var surum = '1.0.8'; // ASISTAN_SURUM
     css.href = kok + 'assistant.css?v=' + surum;
     document.head.appendChild(css);
     var js = document.createElement('script');
@@ -3379,6 +3379,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const leadForm = document.getElementById('lead-form');
     // Otomatik yanit servisi (form-servisi/). Bos oldugu surece form Web3Forms ile calisir.
     const FORM_SERVISI = 'https://ustech-form.icy-snowflake-60cc.workers.dev/';
+    window.USTECH_FORM_SERVISI = FORM_SERVISI;   // asistan formu da ayni servisi kullanir
     if (leadForm) {
         leadForm.addEventListener('submit', (e) => {
             e.preventDefault();

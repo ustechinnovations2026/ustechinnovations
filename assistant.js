@@ -1382,17 +1382,26 @@
             setTimeout(function () { olcum(); cb(true, true); }, 500);
             return;
         }
-        // Baglanti takilirsa "Gonderiliyor..." sonsuza kadar kalmasin: 15 sn sonra hata goster
-        var bitti = false;
-        function sonuclan(ok) { if (bitti) return; bitti = true; clearTimeout(zaman); if (ok) olcum(); cb(ok, false); }
-        var iptal = (typeof AbortController === 'function') ? new AbortController() : null;
-        var zaman = setTimeout(function () { if (iptal) iptal.abort(); sonuclan(false); }, 15000);
-        fetch('https://api.web3forms.com/submit', {
-            method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-            body: JSON.stringify(govde), signal: iptal ? iptal.signal : undefined
-        }).then(function (r) { return r.json().then(function (j) { return r.status === 200 && j && j.success !== false; }); })
-            .then(function (ok) { sonuclan(!!ok); })
-            .catch(function () { sonuclan(false); });
+        // Once kendi servisimiz (otomatik yanit + kayit). Ulasilamazsa ya da talebi kabul etmezse Web3Forms yedegi: musteri mesaji kaybolmasin.
+        // Yalniz siniri asan (429) ve hatali e-posta / adda baglanti (400) ziyaretciye doner. Her deneme en cok 12 sn surer.
+        function yolla(adres, veri) {
+            var iptal = (typeof AbortController === 'function') ? new AbortController() : null;
+            var zaman, sure = new Promise(function (_, red) { zaman = setTimeout(function () { red(new Error('sure')); if (iptal) iptal.abort(); }, 12000); });
+            var istek = fetch(adres, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(veri), signal: iptal ? iptal.signal : undefined })
+                .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { d: r.status, j: j || {} }; }); });
+            return Promise.race([istek, sure]).then(function (s) { clearTimeout(zaman); return s; }, function (h) { clearTimeout(zaman); throw h; });
+        }
+        function yedek() { return yolla('https://api.web3forms.com/submit', govde).then(function (s) { return s.d === 200 && s.j.success !== false; }); }
+        var servis = window.USTECH_FORM_SERVISI;
+        (servis ? yolla(servis, {
+            id: (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : '', inquiry_type: 'assistant', assistant_type: tur, product_name: v.urun || '',
+            name: kisi.ad, email: kisi.eposta, company: kisi.sirket, country: kisi.ulke, message: satirlar.join('\n').slice(0, 12000),
+            consent_privacy: true, lang: LANG, page: location.origin + location.pathname
+        }).then(function (s) {
+            if (s.d === 200 && s.j.ok) return true;
+            if (s.d === 429 || (s.d === 400 && (s.j.field === 'email' || s.j.error === 'link'))) return false;
+            return yedek();
+        }, yedek) : yedek()).then(function (ok) { if (ok) olcum(); cb(!!ok, false); }, function () { cb(false, false); });
     }
 
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', kur);
